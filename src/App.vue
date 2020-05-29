@@ -2,7 +2,7 @@
   <div id="app">
     <img alt="Vue logo" src="./assets/logo.png">
     <HelloWorld msg="Welcome to Your Vue.js App"/>
-    <div>{{dataDisplay}}</div>
+    <div>dataDisplay = {{dataDisplay}}</div>
   </div>
 </template>
 
@@ -16,7 +16,7 @@ export default {
   name: 'app',
   data: function () {
     return {
-      dataDisplay: ''
+      dataDisplay: 'this is initialized'
     }
   },
   components: {
@@ -34,11 +34,15 @@ export default {
             const $ = cheerio.load(html);
             const siteHeading = $('body');
             //console.log(siteHeading.text());
-            this.dataDisplay = siteHeading.text();
+            //this.dataDisplay = siteHeading.text();
+            let dataText = siteHeading.text();
+            this.textAnalytics(dataText);
         }
       }
     )},
-    textAnalytics: function(){
+    textAnalytics: function(dataText){
+      //console.log("dataText="+dataText);
+      
       let https = require('https');
 
       const subscription_key = "28dd4057bf51403aa028d42d5cfbf19b";
@@ -55,9 +59,11 @@ export default {
               let body_ = JSON.parse(body);
               let body__ = JSON.stringify(body_, null, '  ');
               console.log(body__);
+              this.dataDisplay = "hello world";
           });
           response.on('error', function (e) {
               console.log('Error: ' + e.message);
+              this.dataDisplay = 'Error: ' + e.message;
           });
       };
 
@@ -78,7 +84,8 @@ export default {
           req.end();
       }
 
-      let scrapings = "Bolinas Frank Design is now and the future."
+      //let scrapings = "Bolinas Frank Design is now and the future."
+      let scrapings = dataText;
 
       let documents = {
           'documents': [
@@ -97,7 +104,6 @@ export default {
   mounted: function () {
     //console.log("url="+this.url);
     this.getData();
-    this.textAnalytics();
   }
 }
 </script>

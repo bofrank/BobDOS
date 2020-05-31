@@ -1,8 +1,8 @@
 <template>
   <div id="app">
+    <div>dataDisplay = {{dataDisplay}}</div>
     <img alt="Vue logo" src="./assets/logo.png">
     <HelloWorld msg="Welcome to Your Vue.js App"/>
-    <div>dataDisplay = {{dataDisplay}}</div>
   </div>
 </template>
 
@@ -16,7 +16,10 @@ export default {
   name: 'app',
   data: function () {
     return {
-      dataDisplay: 'this is initialized'
+      dataDisplay: 'this is initialized',
+      endpoint: 'https://artintelligence.cognitiveservices.azure.com/',
+      path: '/text/analytics/v2.1/entities',
+      subscription_key: '28dd4057bf51403aa028d42d5cfbf19b'
     }
   },
   components: {
@@ -37,12 +40,18 @@ export default {
             //this.dataDisplay = siteHeading.text();
             let dataText = siteHeading.text();
             this.textAnalytics(dataText);
+            //this.dataDisplay = "hello";
         }
       }
     )},
     textAnalytics: function(dataText){
       //console.log("dataText="+dataText);
-      
+      /*
+        function displayData(dataToDisplay){
+          console.log("this is displayed data = "+dataToDisplay);
+        }
+      */
+      /*
       let https = require('https');
 
       const subscription_key = "28dd4057bf51403aa028d42d5cfbf19b";
@@ -52,6 +61,7 @@ export default {
 
       let response_handler = function (response) {
           let body = '';
+          
           response.on('data', function (d) {
               body += d;
           });
@@ -59,14 +69,17 @@ export default {
               let body_ = JSON.parse(body);
               let body__ = JSON.stringify(body_, null, '  ');
               console.log(body__);
-              this.dataDisplay = "hello world";
+              //this.dataDisplay = "hello world";
+              //this.displayData(body__);
+              //return body__;
+              //return "hello";
           });
           response.on('error', function (e) {
               console.log('Error: ' + e.message);
               this.dataDisplay = 'Error: ' + e.message;
           });
-      };
-
+      };*/
+/*
       let get_entities = function (documents) {
           let body = JSON.stringify(documents);
 
@@ -83,7 +96,7 @@ export default {
           req.write(body);
           req.end();
       }
-
+*/
       //let scrapings = "Bolinas Frank Design is now and the future."
       let scrapings = dataText;
 
@@ -93,7 +106,51 @@ export default {
           ]
       };
 
-      get_entities(documents);
+      this.get_entities(documents);
+    },
+    get_entities: function(documents){
+      let https = require('https');
+
+      let body = JSON.stringify(documents);
+
+      let request_params = {
+          method: 'POST',
+          hostname: (new URL(this.endpoint)).hostname,
+          path: this.path,
+          headers: {
+              'Ocp-Apim-Subscription-Key': this.subscription_key,
+          }
+      };
+
+      let req = https.request(request_params, this.response_handler);
+      req.write(body);
+      //let body_ = JSON.parse(body);
+      //let body__ = JSON.stringify(body_, null, '  ');
+      this.dataDisplay = req.end();
+      console.log("req.end()"+req.end());
+      //req.end();
+      //console.log("test="+test);
+    },
+    response_handler: function(response){
+      let body = '';
+      //let dataDisplay = 'from response_handler';
+      response.on('data', function (d) {
+          body += d;
+      });
+      response.on('end', function () {
+          let body_ = JSON.parse(body);
+          let body__ = JSON.stringify(body_, null, '  ');
+          //console.log("from the response "+body__);
+          //dataDisplay = "hello world = "+body__;
+          //this.displayData(body__);
+          return body__;
+          //return "hello";
+      });
+      response.on('error', function (e) {
+          //console.log('Error: ' + e.message);
+          this.dataDisplay = 'Error: ' + e.message;
+      });
+      //this.dataDisplay = dataDisplay;
     }
   },
   computed: {

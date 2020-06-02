@@ -1,0 +1,107 @@
+{
+    "documents": [
+        {
+            "id": "1",
+            "entities": [
+                {
+                    "name": "Software testing",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.17745240795189554,
+                            "entityTypeScore": 0.8,
+                            "text": "Test",
+                            "offset": 5,
+                            "length": 4
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Software testing",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Software_testing",
+                    "bingId": "be076b4d-c739-bc47-072b-110f7bb55d5a",
+                    "type": "Other"
+                },
+                {
+                    "name": "Test Azure Cognitive Services Text Analytics for Software Development",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.59705436229705811,
+                            "text": "Test Azure Cognitive Services Text Analytics for Software Development",
+                            "offset": 5,
+                            "length": 69
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Microsoft Azure",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.78911678516701822,
+                            "entityTypeScore": 0.8,
+                            "text": "Azure",
+                            "offset": 10,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Microsoft Azure",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Microsoft_Azure",
+                    "bingId": "cf3abf7d-e379-2693-f765-6da6b9fa9149",
+                    "type": "Other"
+                },
+                {
+                    "name": "Cognitive computing",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.73033382155798732,
+                            "entityTypeScore": 0.8,
+                            "text": "Cognitive Services",
+                            "offset": 16,
+                            "length": 18
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Cognitive computing",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Cognitive_computing",
+                    "bingId": "d73f7d5f-fddb-0908-27b0-74c7db81cd8d",
+                    "type": "Other"
+                },
+                {
+                    "name": "Text mining",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.7374150006926381,
+                            "entityTypeScore": 0.8,
+                            "text": "Text Analytics",
+                            "offset": 35,
+                            "length": 14
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Text mining",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Text_mining",
+                    "bingId": "469d594a-5725-d7e0-977c-99789a11eadc",
+                    "type": "Other"
+                },
+                {
+                    "name": "Software development",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.16247422122627619,
+                            "entityTypeScore": 0.8,
+                            "text": "Software Development",
+                            "offset": 54,
+                            "length": 20
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Software development",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Software_development",
+                    "bingId": "49ee7ac4-7d24-1e0c-d868-c72ff2277301",
+                    "type": "Other"
+                }
+            ]
+        }
+    ],
+    "errors": []
+}

@@ -6,6 +6,9 @@
     <div>
       Data = {{ document }}
     </div>
+    <div>
+      Results = {{ results }}
+    </div>
   </div>
 </template>
 
@@ -17,7 +20,8 @@
       return {
         heroes: [],
         count: count,
-        document: ''
+        document: '',
+        results: null
       }
     },
     methods: {
@@ -53,19 +57,23 @@
       },
       response_handler: function(response) {
           let body = '';
+          //let results = this.results;
           response.on('data', function (d) {
               body += d;
           });
           response.on('end', function () {
               let body_ = JSON.parse(body);
-              let body__ = JSON.stringify(body_, null, '  ');
-              //console.log(body__);
+              let body__ = JSON.stringify(body_, null, null);
               alert(body__);
+              callback(null,body);
           });
           response.on('error', function (e) {
-              //console.log('Error: ' + e.message);
               alert('Error: ' + e.message);
           });
+          let callback = (whatever,body) => {
+            alert("callback = " + body);
+            this.results = body;
+          };
       }
     }
   }

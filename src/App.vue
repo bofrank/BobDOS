@@ -1,5 +1,8 @@
 <template>
   <div id="app">
+    <div>
+        <text-analytics></text-analytics>
+    </div>
     <div>dataDisplay = {{dataDisplay}}</div>
     <img alt="Vue logo" src="./assets/logo.png">
     <HelloWorld msg="Welcome to Your Vue.js App"/>
@@ -7,7 +10,8 @@
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+  import HelloWorld from './components/HelloWorld.vue'
+  import TextAnalytics from './components/TextAnalytics.vue'
 
 const request = require('request');
 const cheerio = require('cheerio');
@@ -23,7 +27,8 @@ export default {
     }
   },
   components: {
-    HelloWorld
+    HelloWorld,
+    TextAnalytics
   },
   methods: {
     randomString: function(length, chars) {
@@ -127,7 +132,8 @@ export default {
       //let body_ = JSON.parse(body);
       //let body__ = JSON.stringify(body_, null, '  ');
       this.dataDisplay = req.end();
-      console.log("req.end()"+req.end());
+      //console.log("req.end()"+req.end());
+      alert("req.end()"+req.end());
       //req.end();
       //console.log("test="+test);
     },
@@ -160,7 +166,7 @@ export default {
   },
   mounted: function () {
     //console.log("url="+this.url);
-    this.getData();
+    //this.getData();
   }
 }
 </script>

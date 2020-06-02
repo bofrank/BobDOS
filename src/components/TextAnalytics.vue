@@ -1,0 +1,72 @@
+<template>
+  <div>
+    <button v-on:click="count++">You clicked me {{ count }} times.</button>
+    <br />
+    <button v-on:click="getData">Get Data</button>
+    <div>
+      Data = {{ document }}
+    </div>
+  </div>
+</template>
+
+<script>
+  const count = 0;
+  export default {
+    name: 'ButtonCounter',
+    data() {
+      return {
+        heroes: [],
+        count: count,
+        document: ''
+      }
+    },
+    methods: {
+      getData: function() {
+        let https = require('https');
+        const subscription_key = "28dd4057bf51403aa028d42d5cfbf19b";
+        const endpoint = "https://artintelligence.cognitiveservices.azure.com/";
+        let path = '/text/analytics/v2.1/entities';
+        this.count = 100;
+        let scrapings = '<div>Test Azure Cognitive Services Text Analytics for Software Development and other stuff</div>';
+
+        this.document = {
+            'documents': [
+                { 'id': '1', 'language': 'en', 'text': scrapings.substr(0, 5000) }
+            ]
+        };
+
+        let body = JSON.stringify(this.document);
+
+        let request_params = {
+            method: 'POST',
+            hostname: (new URL(endpoint)).hostname,
+            path: path,
+            headers: {
+                'Ocp-Apim-Subscription-Key': subscription_key,
+            }
+        };
+
+        let req = https.request(request_params, this.response_handler);
+        req.write(body);
+        req.end();
+
+      },
+      response_handler: function(response) {
+          let body = '';
+          response.on('data', function (d) {
+              body += d;
+          });
+          response.on('end', function () {
+              let body_ = JSON.parse(body);
+              let body__ = JSON.stringify(body_, null, '  ');
+              //console.log(body__);
+              alert(body__);
+          });
+          response.on('error', function (e) {
+              //console.log('Error: ' + e.message);
+              alert('Error: ' + e.message);
+          });
+      }
+    }
+  }
+</script>

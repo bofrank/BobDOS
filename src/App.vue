@@ -3,9 +3,7 @@
     <div>
         <scrape-site></scrape-site>
     </div>
-    <div>
-        <text-analytics></text-analytics>
-    </div>
+    
     <div>dataDisplay = {{dataDisplay}}</div>
     <img alt="Vue logo" src="./assets/logo.png">
     <HelloWorld msg="Welcome to Your Vue.js App"/>
@@ -15,7 +13,6 @@
 <script>
   import HelloWorld from './components/HelloWorld.vue'
   import ScrapeSite from './components/ScrapeSite.vue'
-  import TextAnalytics from './components/TextAnalytics.vue'
 
 const request = require('request');
 const cheerio = require('cheerio');
@@ -32,8 +29,7 @@ export default {
   },
   components: {
     HelloWorld,
-    ScrapeSite,
-    TextAnalytics
+    ScrapeSite
   },
   methods: {
     randomString: function(length, chars) {

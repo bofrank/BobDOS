@@ -1,5 +1,8 @@
 <template>
   <div>
+    <div>
+      initialCounter = {{ initialCounter }}
+    </div>
     <button v-on:click="count++">You clicked me {{ count }} times.</button>
     <br />
     <button v-on:click="getData">Get Data</button>
@@ -26,13 +29,15 @@
 
   const count = 0;
   export default {
-    name: 'ButtonCounter',
+    name: 'TextAnalytics',
+    props: ['initialCounter'],
     data() {
       return {
         heroes: [],
         count: count,
         document: '',
-        results: null
+        results: null,
+        counter: this.initialCounter
       }
     },
     methods: {

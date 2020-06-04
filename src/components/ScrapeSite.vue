@@ -4,18 +4,26 @@
     <div>
       scrapings = {{ scrapings }}
     </div>
+    <div>
+        <text-analytics :initialCounter="initialCounter"></text-analytics>
+    </div>
   </div>
 </template>
 
 <script>
+    import TextAnalytics from './TextAnalytics.vue'
     const request = require('request');
     const cheerio = require('cheerio');
     export default {
         name: 'ScrapeSite',
+        components: {
+            TextAnalytics
+        },
         data() {
             return {
                 document: '',
-                scrapings: null
+                scrapings: 'this is from the parent',
+                initialCounter: 'this is also from the parent'
             }
         },
         methods: {

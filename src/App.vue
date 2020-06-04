@@ -1,6 +1,9 @@
 <template>
   <div id="app">
     <div>
+        <scrape-site></scrape-site>
+    </div>
+    <div>
         <text-analytics></text-analytics>
     </div>
     <div>dataDisplay = {{dataDisplay}}</div>
@@ -11,6 +14,7 @@
 
 <script>
   import HelloWorld from './components/HelloWorld.vue'
+  import ScrapeSite from './components/ScrapeSite.vue'
   import TextAnalytics from './components/TextAnalytics.vue'
 
 const request = require('request');
@@ -28,6 +32,7 @@ export default {
   },
   components: {
     HelloWorld,
+    ScrapeSite,
     TextAnalytics
   },
   methods: {

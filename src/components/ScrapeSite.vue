@@ -1,8 +1,8 @@
 <template>
   <div>
-    <button v-on:click="getData">Scrape Random Site</button>
+    <button v-on:click="getSiteData">Scrape Random Site</button>
     <div>
-      siteData = {{ getSiteData }}
+      scrapings = {{ scrapings }}
     </div>
   </div>
 </template>
@@ -15,16 +15,17 @@
         data() {
             return {
                 document: '',
-                results: null
+                scrapings: null
             }
         },
         methods: {
             getSiteData: function() {
 
-                request('http://bofrank.com', (error, response, html) => {
+                request('https://cors-anywhere.herokuapp.com/http://bofrank.com', (error, response, html) => {
                     if (!error && response.statusCode == 200) {
                         const $ = cheerio.load(html);
                         const siteHeading = $('body');
+                        this.scrapings = siteHeading.text();
 
                         alert(siteHeading.text());
 

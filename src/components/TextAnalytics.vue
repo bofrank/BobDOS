@@ -8,11 +8,22 @@
     </div>
     <div>
       Results = {{ results }}
+      <br />
+      <br />
+      <br />
+      <div v-if="results">
+        <div v-for="entity in results[0].entities" :key="entity">
+
+            type = {{ entity.type }} -------------------- name={{ entity.name }}
+
+        </div>
+      </div>
     </div>
   </div>
 </template>
 
 <script>
+
   const count = 0;
   export default {
     name: 'ButtonCounter',
@@ -63,16 +74,16 @@
           });
           response.on('end', function () {
               let body_ = JSON.parse(body);
-              let body__ = JSON.stringify(body_, null, null);
-              alert(body__);
-              callback(null,body);
+              //let body__ = JSON.stringify(body_, null, null);
+              alert(body_);
+              callback(null,body_);
           });
           response.on('error', function (e) {
               alert('Error: ' + e.message);
           });
           let callback = (whatever,body) => {
             alert("callback = " + body);
-            this.results = body;
+            this.results = body.documents;
           };
       }
     }

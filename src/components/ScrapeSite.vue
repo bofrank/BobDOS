@@ -1,6 +1,6 @@
 <template>
   <div>
-    <button v-on:click="getSiteData">Scrape Random Site</button>
+    <button v-on:click="findSite">Find a Site</button>
     <div>
       scrapings = {{ this.scrapings }}
     </div>
@@ -27,39 +27,23 @@
             }
         },
         methods: {
-            /*
-            getSiteData: function() {
-
-                request('https://cors-anywhere.herokuapp.com/http://bofrank.com', (error, response, html) => {
-                    if (!error && response.statusCode == 200) {
-                        const $ = cheerio.load(html);
-                        const siteHeading = $('body');
-                        this.scrapings = siteHeading.text().substr(0, 5000);
-
-                        alert(siteHeading.text());
-
-                    }
-                });
-
-            }
-            */
-            getSiteData: function() {
-/*
-                request('https://cors-anywhere.herokuapp.com/http://bofrank.com', (error, response, html) => {
-                    if (!error && response.statusCode == 200) {
-                        const $ = cheerio.load(html);
-                        callback(error, function () {
-                            const siteHeading = $('body');
-                            this.scrapings = siteHeading.text().substr(0, 5000);
-                            alert(siteHeading.text());
-                        });
-                    }
-                });
-*/
+            findSite: function() {
+                var address = "http://www." + this.randomString(3, 'abcdefghijklmnopqrstuvwxyz') + ".com";
+                //document.getElementById("randomURL").href = url;
+                //document.getElementById("randomURL").innerHTML = url;
+                this.getSiteData(address);
+            },
+            randomString: function(length, chars) {
+                var result = '';
+                for (var i = length; i > 0; --i) result += chars[Math.floor(Math.random() * chars.length)];
+                return result;
+            },
+            getSiteData: function(address) {
 
                 request({
                     method: 'GET',
-                    url: 'https://cors-anywhere.herokuapp.com/http://bofrank.com'
+                    //url: 'https://cors-anywhere.herokuapp.com/http://bofrank.com'
+                    url: 'https://cors-anywhere.herokuapp.com/'+address
                 }, (err, res, body) => {
 
                     if (err) return console.error(err);
@@ -73,48 +57,6 @@
                     this.scrapings = title.text().substr(0, 5000);
                 });
 
-
-                //function getFull(id, callback) {
-                    /*
-                    request.get(`https://cors-anywhere.herokuapp.com/http://bofrank.com`, function(
-                        error,
-                        response,
-                        data
-                    ) {
-                        const $ = cheerio.load(data);
-                        let siteHeading = $('body');
-                        alert("siteHeading = " + siteHeading);
-                        //let siteHeading = '';
-                        let callback = (null,body) => {
-                            alert("body = " + body);
-                            //this.scrapings = siteHeading.text().substr(0, 5000);
-                        };
-                        callback(error, function () {
-                            //let siteHeading = $('body');
-                            this.scrapings = siteHeading.text().substr(0, 5000);
-                            //alert(siteHeading.text());
-                        });
-                        
-                    });*/
-                //}
-
-/*
-                let recipeUrl = `https://cors-anywhere.herokuapp.com/http://bofrank.com`;
-
-                fetch(recipeUrl)
-                .then(response => {
-                    return response.json();
-                })
-                .then(function () {
-                    const $ = cheerio.load(response);
-                    const siteHeading = $('body');
-                    this.scrapings = siteHeading.text().substr(0, 5000);
-                    //alert(siteHeading.text());
-                })
-                .catch(function () {
-                    alert("fetch failed");
-                });
-*/
             }
 
         }

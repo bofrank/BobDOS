@@ -30,14 +30,16 @@
   const count = 0;
   export default {
     name: 'TextAnalytics',
-    props: ['initialCounter'],
+    props: ['initialCounter','siteData'],
     data() {
       return {
         heroes: [],
         count: count,
         document: '',
         results: null,
-        counter: this.initialCounter
+        counter: this.initialCounter,
+        scrapings: this.siteData,
+        //scrapings: '<div>Apples, oranges, and fruit are all high in sugars that are good for the glucose suystem in animals.</div>'
       }
     },
     methods: {
@@ -47,11 +49,11 @@
         const endpoint = "https://artintelligence.cognitiveservices.azure.com/";
         let path = '/text/analytics/v2.1/entities';
         this.count = 100;
-        let scrapings = '<div>Test Azure Cognitive Services Text Analytics for Software Development and other stuff</div>';
+        //let scrapings = '<div>Test Azure Cognitive Services Text Analytics for Software Development and other stuff</div>';
 
         this.document = {
             'documents': [
-                { 'id': '1', 'language': 'en', 'text': scrapings.substr(0, 5000) }
+                { 'id': '1', 'language': 'en', 'text': this.siteData }
             ]
         };
 

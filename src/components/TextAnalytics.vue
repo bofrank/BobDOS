@@ -20,6 +20,7 @@
             type = {{ entity.type }} -------------------- name={{ entity.name }}
 
         </div>
+        <div>title = {{ title }}</div>
       </div>
     </div>
   </div>
@@ -39,7 +40,7 @@
         results: null,
         counter: this.initialCounter,
         scrapings: this.siteData,
-        //scrapings: '<div>Apples, oranges, and fruit are all high in sugars that are good for the glucose suystem in animals.</div>'
+        title: ''
       }
     },
     methods: {
@@ -91,7 +92,67 @@
           let callback = (whatever,body) => {
             alert("callback = " + body);
             this.results = body.documents;
+            this.constructTitle();
           };
+      },
+      constructTitle: function(){
+          //let tempStr = 'hello there';
+          //console.log('tempStr='+tempStr);
+
+          //TODO:
+          //push into array with this order:
+          //find all persons
+          //find all locations
+          //find all times
+          //find all others
+          //find all orgs
+          //then contruct title
+
+          let tempTitle ='';
+
+          for(let i = 0;i<this.results[0].entities.length;i++){
+
+            if((this.results[0].entities[i].type === 'Person')&&(tempTitle.length == 0)){
+              tempTitle += this.results[0].entities[i].name;
+            } else if(this.results[0].entities[i].type === 'Location'){
+              if(tempTitle.length > 0){
+                tempTitle += ' in ' + this.results[0].entities[i].name;
+                break; 
+              } else {
+                tempTitle += ' in ' + this.results[0].entities[i].name;
+              }
+            } else if(this.results[0].entities[i].type === 'DateTime'){
+              tempTitle += this.results[0].entities[i].name;
+              if(tempTitle.length > 0){
+                tempTitle += ' in ' + this.results[0].entities[i].name;
+                break; 
+              } else {
+                tempTitle += ' in ' + this.results[0].entities[i].name;
+              }
+              break;
+            } else if(this.results[0].entities[i].type === 'Other'){
+              tempTitle = this.results[0].entities[i].name;
+              break;
+            } else if(this.results[0].entities[i].type === 'Organization'){
+              tempTitle = this.results[0].entities[i].name;
+              break;
+            } else if (tempTitle.length == 0){
+                tempTitle = this.results[0].entities[i].name;
+            }
+
+          }
+
+          this.title = tempTitle;
+
+          //TODO:
+          //get vector file
+          //send to blender
+          //post to cgtrader
+          //get stats
+          //ML
+          //schedule
+
+
       }
     }
   }

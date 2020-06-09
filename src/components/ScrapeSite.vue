@@ -55,8 +55,19 @@
                     console.log(title.text());
 
                     this.scrapings = title.text().substr(0, 5000);
+
+                    this.evaluateScrapings(this.scrapings);
+
+
                 });
 
+            },
+            evaluateScrapings: function(html){
+                //if the site is useless then find a different site
+                //TODO: put useless site in db to avoid next time
+                if((html === '') || (html === '\n')){
+                    this.findSite();
+                }
             }
 
         }

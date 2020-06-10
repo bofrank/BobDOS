@@ -46,13 +46,13 @@
                     url: 'https://cors-anywhere.herokuapp.com/'+address
                 }, (err, res, body) => {
 
-                    if (err) return console.error(err);
+                    if (err) alert(err);
 
                     let $ = cheerio.load(body);
 
                     let title = $('body');
 
-                    console.log(title.text());
+                    //console.log(title.text());
 
                     this.scrapings = title.text().substr(0, 5000);
 

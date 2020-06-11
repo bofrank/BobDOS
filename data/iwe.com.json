@@ -1,0 +1,48 @@
+{
+    "documents": [
+        {
+            "id": "1",
+            "entities": [
+                {
+                    "name": "中心",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.88797867298126221,
+                            "text": "中心",
+                            "offset": 1119,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "2017-2018",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "2017-2018",
+                            "offset": 1490,
+                            "length": 9
+                        }
+                    ],
+                    "type": "DateTime",
+                    "subType": "DateRange"
+                },
+                {
+                    "name": "-2",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "-2",
+                            "offset": 1577,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                }
+            ]
+        }
+    ],
+    "errors": []
+}

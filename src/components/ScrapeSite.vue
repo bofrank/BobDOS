@@ -67,6 +67,8 @@
                 //TODO: put useless site in db to avoid next time
                 if((html === '') || (html === '\n')){
                     this.findSite();
+                } else if (html.search("proxy error")>0) {
+                    this.findSite();
                 }
             }
 

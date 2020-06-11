@@ -119,10 +119,9 @@
                 tempTitle += ' in ' + this.results[0].entities[i].name;
                 break; 
               } else {
-                tempTitle += ' in ' + this.results[0].entities[i].name;
+                tempTitle += this.results[0].entities[i].name;
               }
             } else if(this.results[0].entities[i].type === 'DateTime'){
-              tempTitle += this.results[0].entities[i].name;
               if(tempTitle.length > 0){
                 tempTitle += ' in ' + this.results[0].entities[i].name;
                 break; 
@@ -145,10 +144,10 @@
           this.title = tempTitle;
 
           //TODO:
-          //get vector file
-          //send to blender
-          //post to cgtrader
-          //get stats
+          //get vector file images.google.com
+          //process in blender 
+          //post to cgtrader https://www.cgtrader.com/profile/upload/model
+          //get stats https://www.cgtrader.com/profile/analytics
           //ML
           //schedule
 

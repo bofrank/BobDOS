@@ -1,0 +1,46 @@
+{
+    "documents": [
+        {
+            "id": "1",
+            "entities": [
+                {
+                    "name": "Social Media.",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.73712879419326782,
+                            "text": "Social Media.",
+                            "offset": 47,
+                            "length": 13
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "sdd",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.52684998512268066,
+                            "text": "sdd",
+                            "offset": 75,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "sdd.com",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.9,
+                            "text": "sdd.com",
+                            "offset": 75,
+                            "length": 7
+                        }
+                    ],
+                    "type": "Organization"
+                }
+            ]
+        }
+    ],
+    "errors": []
+}

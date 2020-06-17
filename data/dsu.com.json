@@ -1,0 +1,221 @@
+{
+    "documents": [
+        {
+            "id": "1",
+            "entities": [
+                {
+                    "name": "DSU.com",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.9,
+                            "text": "DSU.com",
+                            "offset": 0,
+                            "length": 7
+                        },
+                        {
+                            "entityTypeScore": 0.9,
+                            "text": "DSU.com",
+                            "offset": 8,
+                            "length": 7
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Gregg Freeman",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.99795740842819214,
+                            "text": "Gregg Freeman",
+                            "offset": 71,
+                            "length": 13
+                        }
+                    ],
+                    "type": "Person"
+                },
+                {
+                    "name": "201-227-8800",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "201-227-8800",
+                            "offset": 86,
+                            "length": 12
+                        }
+                    ],
+                    "type": "Phone_Number"
+                },
+                {
+                    "name": "-  2",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "-  2",
+                            "offset": 153,
+                            "length": 4
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "1",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 186,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 190,
+                            "length": 1
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "-3334",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "-3334",
+                            "offset": 242,
+                            "length": 5
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "-3334",
+                            "offset": 595,
+                            "length": 5
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "https://px.srvcs.tumblr.com/impixu?",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "https://px.srvcs.tumblr.com/impixu?",
+                            "offset": 290,
+                            "length": 35
+                        }
+                    ],
+                    "type": "URL"
+                },
+                {
+                    "name": "1592350211",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1592350211",
+                            "offset": 327,
+                            "length": 10
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1592350211",
+                            "offset": 680,
+                            "length": 10
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "1592350211",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1592350211",
+                            "offset": 327,
+                            "length": 10
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1592350211",
+                            "offset": 680,
+                            "length": 10
+                        }
+                    ],
+                    "type": "Phone_Number"
+                },
+                {
+                    "name": "1c",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1c",
+                            "offset": 456,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Temperature"
+                },
+                {
+                    "name": "2F",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "2F",
+                            "offset": 531,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "2F",
+                            "offset": 553,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "2F",
+                            "offset": 976,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "2F",
+                            "offset": 998,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Temperature"
+                },
+                {
+                    "name": "https://px.srvcs.tumblr.com/impixu?T=1592350211&J=eyJ0eXBlIjoicG9zdCIsInVybCI6Imh0dHA6Ly9kc3UuY29tLyIsInJlcXR5cGUiOjAsInJvdXRlIjoiLyIsInBvc3RzIjpbeyJwb3N0aWQiOiI4NTIyODc5OTc2NCIsImJsb2dpZCI6MTg1Mjg4MTQyLCJzb3VyY2UiOjMzfV0sIm5vc2NyaXB0IjoxfQ==&U=GBHEHOKBLH&K=01f5f41e0b205deba327e3a6cdef7570806ac42b8e62e62f312c9bb07bae7b84&R=http%3A%2F",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "https://px.srvcs.tumblr.com/impixu?T=1592350211&J=eyJ0eXBlIjoicG9zdCIsInVybCI6Imh0dHA6Ly9kc3UuY29tLyIsInJlcXR5cGUiOjAsInJvdXRlIjoiLyIsInBvc3RzIjpbeyJwb3N0aWQiOiI4NTIyODc5OTc2NCIsImJsb2dpZCI6MTg1Mjg4MTQyLCJzb3VyY2UiOjMzfV0sIm5vc2NyaXB0IjoxfQ==&U=GBHEHOKBLH&K=01f5f41e0b205deba327e3a6cdef7570806ac42b8e62e62f312c9bb07bae7b84&R=http%3A%2F",
+                            "offset": 643,
+                            "length": 335
+                        }
+                    ],
+                    "type": "URL"
+                },
+                {
+                    "name": "01f",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "01f",
+                            "offset": 901,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Temperature"
+                }
+            ]
+        }
+    ],
+    "errors": []
+}

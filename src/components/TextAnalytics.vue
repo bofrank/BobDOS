@@ -144,6 +144,7 @@
           this.title = tempTitle;
 
           //TODO:
+          //get image (prioritize figures) from drawing
           //get vector file images.google.com
           //process in blender 
           //post to cgtrader https://www.cgtrader.com/profile/upload/model

@@ -1,0 +1,334 @@
+{
+	"documents": [{
+		"id": "1",
+		"entities": [{
+			"name": "https://www.googletagmanager.com/ns.html?id=GTM-NS8JDQ",
+			"matches": [{
+				"entityTypeScore": 0.8,
+				"text": "https://www.googletagmanager.com/ns.html?id=GTM-NS8JDQ",
+				"offset": 13,
+				"length": 54
+			}],
+			"type": "URL"
+		}, {
+			"name": "0\"",
+			"matches": [{
+				"entityTypeScore": 0.8,
+				"text": "0\"",
+				"offset": 77,
+				"length": 2
+			}, {
+				"entityTypeScore": 0.8,
+				"text": "0\"",
+				"offset": 87,
+				"length": 2
+			}],
+			"type": "Quantity",
+			"subType": "Dimension"
+		}, {
+			"name": ".be",
+			"matches": [{
+				"wikipediaScore": 0.10637847608880957,
+				"entityTypeScore": 0.8,
+				"text": "Be",
+				"offset": 836,
+				"length": 2
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": ".be",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/.be",
+			"bingId": "ae017fba-76eb-d88e-147d-d706d36cc48b",
+			"type": "Other"
+		}, {
+			"name": "First Name",
+			"matches": [{
+				"entityTypeScore": 0.53974771499633789,
+				"text": "First Name",
+				"offset": 997,
+				"length": 10
+			}],
+			"type": "Organization"
+		}, {
+			"name": "First",
+			"matches": [{
+				"entityTypeScore": 0.8,
+				"text": "First",
+				"offset": 997,
+				"length": 5
+			}],
+			"type": "Quantity",
+			"subType": "Ordinal"
+		}, {
+			"name": ".name",
+			"matches": [{
+				"wikipediaScore": 0.39108820491860974,
+				"entityTypeScore": 0.8,
+				"text": "Name",
+				"offset": 1010,
+				"length": 4
+			}, {
+				"wikipediaScore": 0.39108820491860974,
+				"entityTypeScore": 0.8,
+				"text": "Name",
+				"offset": 1060,
+				"length": 4
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": ".name",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/.name",
+			"bingId": "04f32e22-01d9-bf69-2b89-7b335838463f",
+			"type": "Other"
+		}, {
+			"name": "MarkMonitor",
+			"matches": [{
+				"wikipediaScore": 0.72410707046829859,
+				"entityTypeScore": 0.8,
+				"text": "MarkMonitor",
+				"offset": 1279,
+				"length": 11
+			}, {
+				"wikipediaScore": 0.72410707046829859,
+				"entityTypeScore": 0.8,
+				"text": "MarkMonitor",
+				"offset": 3487,
+				"length": 11
+			}, {
+				"wikipediaScore": 0.72410707046829859,
+				"entityTypeScore": 0.8,
+				"text": "MarkMonitor",
+				"offset": 3517,
+				"length": 11
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": "MarkMonitor",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/MarkMonitor",
+			"bingId": "72101ada-ad7a-6d2d-def7-1a2f897cde62",
+			"type": "Organization"
+		}, {
+			"name": "Q2",
+			"matches": [{
+				"entityTypeScore": 0.8,
+				"text": "Q2",
+				"offset": 1707,
+				"length": 2
+			}],
+			"type": "DateTime",
+			"subType": "DateRange"
+		}, {
+			"name": "BLOG",
+			"matches": [{
+				"entityTypeScore": 0.93570959568023682,
+				"text": "BLOG",
+				"offset": 1846,
+				"length": 4
+			}],
+			"type": "Organization"
+		}, {
+			"name": "Blog",
+			"matches": [{
+				"wikipediaScore": 0.70133512599723558,
+				"entityTypeScore": 0.8,
+				"text": "BLOG",
+				"offset": 1853,
+				"length": 4
+			}, {
+				"wikipediaScore": 0.70133512599723558,
+				"entityTypeScore": 0.8,
+				"text": "Blog",
+				"offset": 2386,
+				"length": 4
+			}, {
+				"wikipediaScore": 0.70133512599723558,
+				"entityTypeScore": 0.8,
+				"text": "Blog",
+				"offset": 2766,
+				"length": 4
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": "Blog",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/Blog",
+			"bingId": "b2324da4-6f5e-7b33-e20d-d97605929ef7",
+			"type": "Other"
+		}, {
+			"name": "NeXT",
+			"matches": [{
+				"wikipediaScore": 0.1107430612144833,
+				"entityTypeScore": 0.8,
+				"text": "Next",
+				"offset": 1957,
+				"length": 4
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": "NeXT",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/NeXT",
+			"bingId": "40a27c15-dcf9-c31d-64b9-0f12bf7a41e7",
+			"type": "Organization"
+		}, {
+			"name": "ICANN Board Approves EPDP",
+			"matches": [{
+				"entityTypeScore": 0.51770186424255371,
+				"text": "ICANN Board Approves EPDP",
+				"offset": 1966,
+				"length": 25
+			}],
+			"type": "Organization"
+		}, {
+			"name": "WHOIS",
+			"matches": [{
+				"wikipediaScore": 0.76613135909594288,
+				"entityTypeScore": 0.8,
+				"text": "WHOIS",
+				"offset": 1966,
+				"length": 5
+			}, {
+				"wikipediaScore": 0.76613135909594288,
+				"entityTypeScore": 0.8,
+				"text": "WHOIS",
+				"offset": 2425,
+				"length": 5
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": "WHOIS",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/WHOIS",
+			"bingId": "b3ca7c02-962d-06d1-7c39-ee10dec822d9",
+			"type": "Other"
+		}, {
+			"name": "ICANN",
+			"matches": [{
+				"wikipediaScore": 0.82236211655307034,
+				"entityTypeScore": 0.8,
+				"text": "ICANN",
+				"offset": 1973,
+				"length": 5
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": "ICANN",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/ICANN",
+			"bingId": "81380398-fce2-af13-4bf5-f609c452a3f8",
+			"type": "Organization"
+		}, {
+			"name": "Board of directors",
+			"matches": [{
+				"wikipediaScore": 0.1729368813713057,
+				"entityTypeScore": 0.8,
+				"text": "Board",
+				"offset": 1979,
+				"length": 5
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": "Board of directors",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/Board_of_directors",
+			"bingId": "764480bf-1f42-e1b4-e138-9351b756a52a",
+			"type": "Other"
+		}, {
+			"name": "1",
+			"matches": [{
+				"entityTypeScore": 0.8,
+				"text": "1",
+				"offset": 1998,
+				"length": 1
+			}],
+			"type": "Quantity",
+			"subType": "Number"
+		}, {
+			"name": "Domain Name System",
+			"matches": [{
+				"wikipediaScore": 0.54521267910328364,
+				"entityTypeScore": 0.8,
+				"text": "DNS",
+				"offset": 2047,
+				"length": 3
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": "Domain Name System",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/Domain_Name_System",
+			"bingId": "fbb4f53f-d25e-1f2c-146c-871780836320",
+			"type": "Other"
+		}, {
+			"name": "2020",
+			"matches": [{
+				"entityTypeScore": 0.8,
+				"text": "2020",
+				"offset": 2211,
+				"length": 4
+			}],
+			"type": "DateTime",
+			"subType": "DateRange"
+		}, {
+			"name": "Abuse Policy\n          Privacy Policy",
+			"matches": [{
+				"entityTypeScore": 0.52122914791107178,
+				"text": "Abuse Policy\n          Privacy Policy",
+				"offset": 2236,
+				"length": 37
+			}],
+			"type": "Organization"
+		}, {
+			"name": "Substance abuse",
+			"matches": [{
+				"wikipediaScore": 0.13280378945504245,
+				"entityTypeScore": 0.8,
+				"text": "Abuse",
+				"offset": 2243,
+				"length": 5
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": "Substance abuse",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/Substance_abuse",
+			"bingId": "9d544b9b-47e0-439c-45e0-442fb5d83a2b",
+			"type": "Other"
+		}, {
+			"name": "T & C - Domain Management",
+			"matches": [{
+				"entityTypeScore": 0.96967703104019165,
+				"text": "T & C - Domain Management",
+				"offset": 2324,
+				"length": 25
+			}],
+			"type": "Organization"
+		}, {
+			"name": "Business",
+			"matches": [{
+				"wikipediaScore": 0.598712898750946,
+				"entityTypeScore": 0.8,
+				"text": "Management",
+				"offset": 2346,
+				"length": 10
+			}],
+			"wikipediaLanguage": "en",
+			"wikipediaId": "Business",
+			"wikipediaUrl": "https://en.wikipedia.org/wiki/Business",
+			"bingId": "68dd4230-d0f9-3a2c-ca94-326c0ce7dcd4",
+			"type": "Other"
+		}, {
+			"name": "Derwent\n                  World",
+			"matches": [{
+				"entityTypeScore": 0.70034241676330566,
+				"text": "Derwent\n                  World",
+				"offset": 3281,
+				"length": 31
+			}],
+			"type": "Organization"
+		}, {
+			"name": "One",
+			"matches": [{
+				"entityTypeScore": 0.8,
+				"text": "One",
+				"offset": 3744,
+				"length": 3
+			}],
+			"type": "Quantity",
+			"subType": "Number"
+		}, {
+			"name": "Science Group\n                  Organizing",
+			"matches": [{
+				"entityTypeScore": 0.87776964902877808,
+				"text": "Science Group\n                  Organizing",
+				"offset": 3950,
+				"length": 42
+			}],
+			"type": "Organization"
+		}]
+	}],
+	"errors": []
+}

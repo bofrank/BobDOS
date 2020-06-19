@@ -100,48 +100,51 @@
           //console.log('tempStr='+tempStr);
 
           //TODO:
-          //push into array with this order:
+          //put key and endpoint in .env
+          //push into array or rank with this order:
           //find all persons
           //find all locations
           //find all times
           //find all others
           //find all orgs
           //then contruct title
+          //use bing image search
 
           let tempTitle ='';
+          let tempArray = [];
 
           for(let i = 0;i<this.results[0].entities.length;i++){
 
             if((this.results[0].entities[i].type === 'Person')&&(tempTitle.length == 0)){
-              tempTitle += this.results[0].entities[i].name;
+              tempArray.splice(0, 0, this.results[0].entities[i].name);
             } else if(this.results[0].entities[i].type === 'Location'){
               if(tempTitle.length > 0){
-                tempTitle += ' in ' + this.results[0].entities[i].name;
+                tempArray.splice(1, 0, ' in '+this.results[0].entities[i].name);
                 break; 
               } else {
-                tempTitle += this.results[0].entities[i].name;
+                tempArray.splice(0, 0, this.results[0].entities[i].name);
               }
             } else if(this.results[0].entities[i].type === 'DateTime'){
               if(tempTitle.length > 0){
-                tempTitle += ' in ' + this.results[0].entities[i].name;
+                tempArray.splice(1, 0, ' in '+this.results[0].entities[i].name);
                 break; 
               } else {
-                tempTitle += ' in ' + this.results[0].entities[i].name;
+                tempArray.splice(0, 0, this.results[0].entities[i].name);
               }
               break;
             } else if(this.results[0].entities[i].type === 'Other'){
-              tempTitle = this.results[0].entities[i].name;
+              tempArray.push(this.results[0].entities[i].name);
               break;
-            } else if(this.results[0].entities[i].type === 'Organization'){
-              tempTitle = this.results[0].entities[i].name;
-              break;
-            } else if (tempTitle.length == 0){
-                tempTitle = this.results[0].entities[i].name;
-            }
-
+            } else if ((tempTitle.length == 0)&&(this.results[0].entities.length == 1)){
+                tempArray.push(this.results[0].entities[i].name);
+            } 
           }
 
-          this.title = tempTitle;
+          if(tempArray.length>1){
+            this.title = tempArray[0]+tempArray[1];
+          }else {
+            this.title = tempArray[0];
+          }
 
           //TODO:
           //get image (prioritize figures) from drawing

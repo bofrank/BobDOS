@@ -83,14 +83,14 @@
           response.on('end', function () {
               let body_ = JSON.parse(body);
               //let body__ = JSON.stringify(body_, null, null);
-              alert(body_);
+              //alert(body_);
               callback(null,body_);
           });
           response.on('error', function (e) {
               alert('Error: ' + e.message);
           });
           let callback = (whatever,body) => {
-            alert("callback = " + body);
+            //alert("callback = " + body);
             this.results = body.documents;
             this.constructTitle();
           };
@@ -101,6 +101,7 @@
 
           //TODO:
           //put key and endpoint in .env
+          //exclude previous sites
           //push into array or rank with this order:
           //find all persons
           //find all locations
@@ -118,24 +119,19 @@
             if((this.results[0].entities[i].type === 'Person')&&(tempTitle.length == 0)){
               tempArray.splice(0, 0, this.results[0].entities[i].name);
             } else if(this.results[0].entities[i].type === 'Location'){
-              if(tempTitle.length > 0){
+              if(tempArray.length > 0){
                 tempArray.splice(1, 0, ' in '+this.results[0].entities[i].name);
                 break; 
               } else {
                 tempArray.splice(0, 0, this.results[0].entities[i].name);
               }
             } else if(this.results[0].entities[i].type === 'DateTime'){
-              if(tempTitle.length > 0){
-                tempArray.splice(1, 0, ' in '+this.results[0].entities[i].name);
-                break; 
-              } else {
-                tempArray.splice(0, 0, this.results[0].entities[i].name);
-              }
+              tempArray.splice(0, 0, this.results[0].entities[i].name)+' in ';
               break;
             } else if(this.results[0].entities[i].type === 'Other'){
               tempArray.push(this.results[0].entities[i].name);
               break;
-            } else if ((tempTitle.length == 0)&&(this.results[0].entities.length == 1)){
+            } else if ((tempArray.length == 0)&&(this.results[0].entities.length == 1)){
                 tempArray.push(this.results[0].entities[i].name);
             } 
           }

@@ -1,0 +1,618 @@
+{
+    "documents": [
+        {
+            "id": "1",
+            "entities": [
+                {
+                    "name": "Registration\nTraining Information",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.99365729093551636,
+                            "text": "Registration\nTraining Information",
+                            "offset": 10,
+                            "length": 33
+                        },
+                        {
+                            "entityTypeScore": 0.99365729093551636,
+                            "text": "Registration\nTraining Information",
+                            "offset": 360,
+                            "length": 33
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "NDT Training – Birring\n\tTWC",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.59592574834823608,
+                            "text": "NDT Training – Birring\n\tTWC",
+                            "offset": 46,
+                            "length": 27
+                        },
+                        {
+                            "entityTypeScore": 0.59592574834823608,
+                            "text": "NDT Training – Birring\n\tTWC",
+                            "offset": 396,
+                            "length": 27
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Information technology",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.17400505530870625,
+                            "entityTypeScore": 0.8,
+                            "text": "Information",
+                            "offset": 50,
+                            "length": 11
+                        },
+                        {
+                            "wikipediaScore": 0.17400505530870625,
+                            "entityTypeScore": 0.8,
+                            "text": "Information",
+                            "offset": 400,
+                            "length": 11
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Information technology",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Information_technology",
+                    "bingId": "e64c19da-5e18-892d-b025-4b7a0738c9b5",
+                    "type": "Other"
+                },
+                {
+                    "name": "Nondestructive testing",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 64,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 110,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 184,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 414,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 460,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 534,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "Non Destructive Testing",
+                            "offset": 722,
+                            "length": 23
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 795,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 969,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 1028,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 2209,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.757906989695863,
+                            "entityTypeScore": 0.8,
+                            "text": "NDT",
+                            "offset": 2338,
+                            "length": 3
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Nondestructive testing",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nondestructive_testing",
+                    "bingId": "c69aedd1-f356-3a6f-1def-794981e1aa31",
+                    "type": "Other"
+                },
+                {
+                    "name": "III\n\tVideos\n\tHotels\n\tPhotos",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.76338785886764526,
+                            "text": "III\n\tVideos\n\tHotels\n\tPhotos",
+                            "offset": 110,
+                            "length": 27
+                        },
+                        {
+                            "entityTypeScore": 0.76338785886764526,
+                            "text": "III\n\tVideos\n\tHotels\n\tPhotos",
+                            "offset": 460,
+                            "length": 27
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Storey",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.54614268884813133,
+                            "entityTypeScore": 0.8,
+                            "text": "Levels",
+                            "offset": 114,
+                            "length": 6
+                        },
+                        {
+                            "wikipediaScore": 0.54614268884813133,
+                            "entityTypeScore": 0.8,
+                            "text": "Levels",
+                            "offset": 464,
+                            "length": 6
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Storey",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Storey",
+                    "bingId": "99332802-de14-1d25-fae8-559d616ff427",
+                    "type": "Location"
+                },
+                {
+                    "name": "Music video",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.1806240191289572,
+                            "entityTypeScore": 0.8,
+                            "text": "Videos",
+                            "offset": 133,
+                            "length": 6
+                        },
+                        {
+                            "wikipediaScore": 0.1806240191289572,
+                            "entityTypeScore": 0.8,
+                            "text": "Videos",
+                            "offset": 483,
+                            "length": 6
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Music video",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Music_video",
+                    "bingId": "b9af1d50-5338-8aa5-3e6c-0d7431a5f0c5",
+                    "type": "Other"
+                },
+                {
+                    "name": "NDT Technologies – Birring\n\tNotable",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.51378285884857178,
+                            "text": "NDT Technologies – Birring\n\tNotable",
+                            "offset": 166,
+                            "length": 35
+                        },
+                        {
+                            "entityTypeScore": 0.51378285884857178,
+                            "text": "NDT Technologies – Birring\n\tNotable",
+                            "offset": 516,
+                            "length": 35
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Technology",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.570945521304699,
+                            "entityTypeScore": 0.8,
+                            "text": "Technologies",
+                            "offset": 188,
+                            "length": 12
+                        },
+                        {
+                            "wikipediaScore": 0.570945521304699,
+                            "entityTypeScore": 0.8,
+                            "text": "Technologies",
+                            "offset": 538,
+                            "length": 12
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Technology",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Technology",
+                    "bingId": "ebf1abd7-9ec4-7875-6a41-a8aaa77bdbb2",
+                    "type": "Other"
+                },
+                {
+                    "name": "Non Destructive Testing",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.957868218421936,
+                            "text": "Non Destructive Testing",
+                            "offset": 704,
+                            "length": 23
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "NDE Center\nBirring NDE Center",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.63726049661636353,
+                            "text": "NDE Center\nBirring NDE Center",
+                            "offset": 744,
+                            "length": 29
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Houston",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.96573448181152344,
+                            "text": "Houston",
+                            "offset": 804,
+                            "length": 7
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "Greater Houston",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.63202405227732639,
+                            "entityTypeScore": 0.8,
+                            "text": "Houston area",
+                            "offset": 822,
+                            "length": 12
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Greater Houston",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Greater_Houston",
+                    "bingId": "a97a80f1-314b-4cd9-3e4d-bd9e8b1aff83",
+                    "type": "Location"
+                },
+                {
+                    "name": "Student financial aid (United States)",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.12792393336428542,
+                            "entityTypeScore": 0.8,
+                            "text": "Financial Aid",
+                            "offset": 904,
+                            "length": 13
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Student financial aid (United States)",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Student_financial_aid_(United_States)",
+                    "bingId": "ec7c8663-6252-4880-962d-f775c297a054",
+                    "type": "Other"
+                },
+                {
+                    "name": "NDT",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.73334801197052,
+                            "text": "NDT",
+                            "offset": 951,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Schedule\nCourses\nFees\nNDT Services",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.97292280197143555,
+                            "text": "Schedule\nCourses\nFees\nNDT Services",
+                            "offset": 988,
+                            "length": 34
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "National Register of Historic Places",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.43783722827824323,
+                            "entityTypeScore": 0.8,
+                            "text": "Register",
+                            "offset": 1041,
+                            "length": 8
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "National Register of Historic Places",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places",
+                    "bingId": "042c7076-b0d0-3b3f-a61e-887e760ad2ae",
+                    "type": "Organization"
+                },
+                {
+                    "name": "NDE",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.52231705188751221,
+                            "text": "NDE",
+                            "offset": 2135,
+                            "length": 3
+                        },
+                        {
+                            "entityTypeScore": 0.52187025547027588,
+                            "text": "NDE",
+                            "offset": 2978,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "Eddy-current testing",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.27676040562381066,
+                            "entityTypeScore": 0.8,
+                            "text": "ECT",
+                            "offset": 2401,
+                            "length": 3
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Eddy-current testing",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eddy-current_testing",
+                    "bingId": "603586d1-a3a5-1135-d41d-bab9905a6934",
+                    "type": "Other"
+                },
+                {
+                    "name": "UT",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.60601258277893066,
+                            "text": "UT",
+                            "offset": 2412,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "515",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "515",
+                            "offset": 2989,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "515 Tristar Drive",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.5,
+                            "text": "515 Tristar Drive",
+                            "offset": 2989,
+                            "length": 17
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "Webster",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.45858052372932434,
+                            "text": "Webster",
+                            "offset": 3007,
+                            "length": 7
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "TriStar Pictures",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.15043294272059993,
+                            "entityTypeScore": 0.8,
+                            "text": "Tristar",
+                            "offset": 3011,
+                            "length": 7
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "TriStar Pictures",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/TriStar_Pictures",
+                    "bingId": "d2030232-c12f-d827-831f-ba7125471d00",
+                    "type": "Organization"
+                },
+                {
+                    "name": "TX",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.59571951627731323,
+                            "text": "TX",
+                            "offset": 3016,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "Drive (band)",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.573143754658304,
+                            "entityTypeScore": 0.8,
+                            "text": "Drive",
+                            "offset": 3019,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Drive (band)",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Drive_(band)",
+                    "bingId": "c949fbe1-2797-0b32-0da3-69208b0ceaaf",
+                    "type": "Other"
+                },
+                {
+                    "name": "77598",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "77598",
+                            "offset": 3019,
+                            "length": 5
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "Webster, Texas",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.63027004112530083,
+                            "entityTypeScore": 0.8,
+                            "text": "Webster, TX",
+                            "offset": 3025,
+                            "length": 11
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Webster, Texas",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Webster,_Texas",
+                    "bingId": "1dc2b490-9a02-8898-b746-465adf19db2c",
+                    "type": "Location"
+                },
+                {
+                    "name": "(832) 533-8366",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "(832) 533-8366",
+                            "offset": 3033,
+                            "length": 14
+                        }
+                    ],
+                    "type": "Phone_Number"
+                },
+                {
+                    "name": "(281) 488-8485",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "(281) 488-8485",
+                            "offset": 3057,
+                            "length": 14
+                        }
+                    ],
+                    "type": "Phone_Number"
+                },
+                {
+                    "name": "Email",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.573197945853547,
+                            "entityTypeScore": 0.8,
+                            "text": "Email",
+                            "offset": 3091,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Email",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Email",
+                    "bingId": "4b2d5ad5-72cb-b4d9-8655-6a55a712272a",
+                    "type": "Other"
+                },
+                {
+                    "name": "United States",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.19207060290165856,
+                            "entityTypeScore": 0.8,
+                            "text": "Us",
+                            "offset": 3097,
+                            "length": 2
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "United States",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/United_States",
+                    "bingId": "5232ed96-85b1-2edb-12c6-63e6c597a1de",
+                    "type": "Location"
+                },
+                {
+                    "name": "Facebook",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.57212010583161055,
+                            "entityTypeScore": 0.8,
+                            "text": "Facebook",
+                            "offset": 3121,
+                            "length": 8
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Facebook",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Facebook",
+                    "bingId": "4bc8f781-7083-d1a0-f781-9466e0eb62e7",
+                    "type": "Organization"
+                }
+            ]
+        }
+    ],
+    "errors": []
+}

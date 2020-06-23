@@ -1,0 +1,44 @@
+{
+    "documents": [
+        {
+            "id": "1",
+            "entities": [
+                {
+                    "name": "JavaScript",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.77203833663394228,
+                            "entityTypeScore": 0.8,
+                            "text": "JavaScript",
+                            "offset": 20,
+                            "length": 10
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "JavaScript",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/JavaScript",
+                    "bingId": "cb655991-5b3a-0e86-fe49-e353c7291b47",
+                    "type": "Other"
+                },
+                {
+                    "name": "HTTP cookie",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.7795124086243328,
+                            "entityTypeScore": 0.8,
+                            "text": "Cookies",
+                            "offset": 35,
+                            "length": 7
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "HTTP cookie",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/HTTP_cookie",
+                    "bingId": "d0860d9a-ad8d-b168-f266-95c4d3a87cc0",
+                    "type": "Other"
+                }
+            ]
+        }
+    ],
+    "errors": []
+}

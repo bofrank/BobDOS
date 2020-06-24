@@ -1,0 +1,2105 @@
+{
+    "documents": [
+        {
+            "id": "1",
+            "entities": [
+                {
+                    "name": "www.googletagmanager.com/ns.html?id=GTM-MDF78KH",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "www.googletagmanager.com/ns.html?id=GTM-MDF78KH",
+                            "offset": 15,
+                            "length": 47
+                        }
+                    ],
+                    "type": "URL"
+                },
+                {
+                    "name": "0\"",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "0\"",
+                            "offset": 88,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "0\"",
+                            "offset": 98,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Dimension"
+                },
+                {
+                    "name": "HTTP cookie",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.69322397365180843,
+                            "entityTypeScore": 0.8,
+                            "text": "cookies",
+                            "offset": 188,
+                            "length": 7
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "HTTP cookie",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/HTTP_cookie",
+                    "bingId": "d0860d9a-ad8d-b168-f266-95c4d3a87cc0",
+                    "type": "Other"
+                },
+                {
+                    "name": "JavaScript",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.72194914581757019,
+                            "entityTypeScore": 0.8,
+                            "text": "JavaScript",
+                            "offset": 474,
+                            "length": 10
+                        },
+                        {
+                            "wikipediaScore": 0.72194914581757019,
+                            "entityTypeScore": 0.8,
+                            "text": "JavaScript",
+                            "offset": 572,
+                            "length": 10
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "JavaScript",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/JavaScript",
+                    "bingId": "cb655991-5b3a-0e86-fe49-e353c7291b47",
+                    "type": "Other"
+                },
+                {
+                    "name": "MRP Apparel United States",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.98188602924346924,
+                            "text": "MRP Apparel United States",
+                            "offset": 747,
+                            "length": 25
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "United States",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.18195828510674583,
+                            "entityTypeScore": 0.8,
+                            "text": "United States",
+                            "offset": 777,
+                            "length": 13
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "United States",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/United_States",
+                    "bingId": "5232ed96-85b1-2edb-12c6-63e6c597a1de",
+                    "type": "Location"
+                },
+                {
+                    "name": "India",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 1016,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 1089,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 1143,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 1178,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 1243,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 1354,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 1499,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 2355,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 2851,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 3024,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 3162,
+                            "length": 2
+                        },
+                        {
+                            "wikipediaScore": 0.16037688110015136,
+                            "entityTypeScore": 0.8,
+                            "text": "In",
+                            "offset": 3335,
+                            "length": 2
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "India",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/India",
+                    "bingId": "85fa63d3-9596-adb9-b4eb-502273d84f56",
+                    "type": "Location"
+                },
+                {
+                    "name": "Shoe",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 1054,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 1181,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 1903,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 1926,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 2258,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 2590,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 2726,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 2961,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 3097,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 3271,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 3418,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 4374,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 4528,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 4593,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 4666,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 4731,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 4800,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 4875,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.12558802560843363,
+                            "entityTypeScore": 0.8,
+                            "text": "Shoes",
+                            "offset": 4940,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Shoe",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Shoe",
+                    "bingId": "e36709a1-4864-692f-42d8-b8176dca55b3",
+                    "type": "Other"
+                },
+                {
+                    "name": "Undergarment",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.68673560352993257,
+                            "entityTypeScore": 0.8,
+                            "text": "Underwear",
+                            "offset": 1071,
+                            "length": 9
+                        },
+                        {
+                            "wikipediaScore": 0.68673560352993257,
+                            "entityTypeScore": 0.8,
+                            "text": "Underwear",
+                            "offset": 1844,
+                            "length": 9
+                        },
+                        {
+                            "wikipediaScore": 0.68673560352993257,
+                            "entityTypeScore": 0.8,
+                            "text": "Underwear",
+                            "offset": 2162,
+                            "length": 9
+                        },
+                        {
+                            "wikipediaScore": 0.68673560352993257,
+                            "entityTypeScore": 0.8,
+                            "text": "Underwear",
+                            "offset": 2576,
+                            "length": 9
+                        },
+                        {
+                            "wikipediaScore": 0.68673560352993257,
+                            "entityTypeScore": 0.8,
+                            "text": "Underwear",
+                            "offset": 2931,
+                            "length": 9
+                        },
+                        {
+                            "wikipediaScore": 0.68673560352993257,
+                            "entityTypeScore": 0.8,
+                            "text": "Underwear",
+                            "offset": 3242,
+                            "length": 9
+                        },
+                        {
+                            "wikipediaScore": 0.68673560352993257,
+                            "entityTypeScore": 0.8,
+                            "text": "Underwear",
+                            "offset": 3373,
+                            "length": 9
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Undergarment",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Undergarment",
+                    "bingId": "5b8ff084-d261-c4d1-4c86-725499d76b19",
+                    "type": "Other"
+                },
+                {
+                    "name": "Fashion accessory",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.688655624931658,
+                            "entityTypeScore": 0.8,
+                            "text": "Accessories",
+                            "offset": 1092,
+                            "length": 11
+                        },
+                        {
+                            "wikipediaScore": 0.688655624931658,
+                            "entityTypeScore": 0.8,
+                            "text": "Accessories",
+                            "offset": 1187,
+                            "length": 11
+                        },
+                        {
+                            "wikipediaScore": 0.688655624931658,
+                            "entityTypeScore": 0.8,
+                            "text": "Accessories",
+                            "offset": 2268,
+                            "length": 11
+                        },
+                        {
+                            "wikipediaScore": 0.688655624931658,
+                            "entityTypeScore": 0.8,
+                            "text": "Accessories",
+                            "offset": 2733,
+                            "length": 11
+                        },
+                        {
+                            "wikipediaScore": 0.688655624931658,
+                            "entityTypeScore": 0.8,
+                            "text": "Accessories",
+                            "offset": 2945,
+                            "length": 11
+                        },
+                        {
+                            "wikipediaScore": 0.688655624931658,
+                            "entityTypeScore": 0.8,
+                            "text": "Accessories",
+                            "offset": 3081,
+                            "length": 11
+                        },
+                        {
+                            "wikipediaScore": 0.688655624931658,
+                            "entityTypeScore": 0.8,
+                            "text": "Accessories",
+                            "offset": 3402,
+                            "length": 11
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Fashion accessory",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Fashion_accessory",
+                    "bingId": "ff02ab83-cc44-1e65-1c2b-a58fdc39b111",
+                    "type": "Other"
+                },
+                {
+                    "name": "Mens New",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.77404409646987915,
+                            "text": "Mens New",
+                            "offset": 1116,
+                            "length": 8
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Shoes/Accessories",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.94796270132064819,
+                            "text": "Shoes/Accessories",
+                            "offset": 1163,
+                            "length": 17
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "7",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 1216,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 1249,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 1279,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 1330,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 1362,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 1391,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3121,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3294,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3464,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3491,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3515,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3543,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3861,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3883,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3900,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3934,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3956,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 3973,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 4221,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 4230,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 4245,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7",
+                            "offset": 4260,
+                            "length": 1
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "14",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 1218,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 1251,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 1281,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 3517,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 3545,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 3863,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 3885,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 3902,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 4232,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14",
+                            "offset": 4247,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "Kidderminster railway station",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.47873091048107419,
+                            "entityTypeScore": 0.8,
+                            "text": "Kids",
+                            "offset": 1229,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.47873091048107419,
+                            "entityTypeScore": 0.8,
+                            "text": "Kids",
+                            "offset": 1341,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.47873091048107419,
+                            "entityTypeScore": 0.8,
+                            "text": "Kids",
+                            "offset": 2777,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.47873091048107419,
+                            "entityTypeScore": 0.8,
+                            "text": "Kids",
+                            "offset": 2802,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.47873091048107419,
+                            "entityTypeScore": 0.8,
+                            "text": "Kids",
+                            "offset": 3874,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.47873091048107419,
+                            "entityTypeScore": 0.8,
+                            "text": "Kids",
+                            "offset": 3945,
+                            "length": 4
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Kidderminster railway station",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Kidderminster_railway_station",
+                    "bingId": "e0da952d-cedb-add9-580b-69e56b01e2ba",
+                    "type": "Location"
+                },
+                {
+                    "name": "Girl",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.65227537887758036,
+                            "entityTypeScore": 0.8,
+                            "text": "Girls",
+                            "offset": 1261,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.65227537887758036,
+                            "entityTypeScore": 0.8,
+                            "text": "Girls",
+                            "offset": 1372,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.65227537887758036,
+                            "entityTypeScore": 0.8,
+                            "text": "Girls",
+                            "offset": 2823,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.65227537887758036,
+                            "entityTypeScore": 0.8,
+                            "text": "Girls",
+                            "offset": 3133,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.65227537887758036,
+                            "entityTypeScore": 0.8,
+                            "text": "Girls",
+                            "offset": 3501,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.65227537887758036,
+                            "entityTypeScore": 0.8,
+                            "text": "Girls",
+                            "offset": 3555,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.65227537887758036,
+                            "entityTypeScore": 0.8,
+                            "text": "Girls",
+                            "offset": 3895,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.65227537887758036,
+                            "entityTypeScore": 0.8,
+                            "text": "Girls",
+                            "offset": 3966,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Girl",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Girl",
+                    "bingId": "c154fd5b-d3e7-1973-ac61-5c10b65126cf",
+                    "type": "Other"
+                },
+                {
+                    "name": "1",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 1328,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 1360,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 1389,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 2811,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 2984,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 3462,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 3489,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 3932,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 3954,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 3971,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 4219,
+                            "length": 1
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "1",
+                            "offset": 4258,
+                            "length": 1
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "Shop New",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.58376896381378174,
+                            "text": "Shop New",
+                            "offset": 1472,
+                            "length": 8
+                        },
+                        {
+                            "entityTypeScore": 0.58376896381378174,
+                            "text": "Shop New",
+                            "offset": 2328,
+                            "length": 8
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Fabric Face Masks",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.58291667699813843,
+                            "text": "Fabric Face Masks",
+                            "offset": 1488,
+                            "length": 17
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Textile",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.62795025544524075,
+                            "entityTypeScore": 0.8,
+                            "text": "Fabric",
+                            "offset": 1506,
+                            "length": 6
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Textile",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Textile",
+                    "bingId": "5f781532-167b-be8f-919f-1c1314b4cfd5",
+                    "type": "Other"
+                },
+                {
+                    "name": "Saffir–Simpson scale",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.48565020361839117,
+                            "entityTypeScore": 0.8,
+                            "text": "Category",
+                            "offset": 1569,
+                            "length": 8
+                        },
+                        {
+                            "wikipediaScore": 0.48565020361839117,
+                            "entityTypeScore": 0.8,
+                            "text": "Category",
+                            "offset": 2401,
+                            "length": 8
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Saffir–Simpson scale",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Saffir–Simpson_scale",
+                    "bingId": "ece0be88-e77c-cd04-085c-14894aaf0135",
+                    "type": "Other"
+                },
+                {
+                    "name": "Fashion",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.23251550340495775,
+                            "entityTypeScore": 0.8,
+                            "text": "Fashion",
+                            "offset": 1623,
+                            "length": 7
+                        },
+                        {
+                            "wikipediaScore": 0.23251550340495775,
+                            "entityTypeScore": 0.8,
+                            "text": "Fashion",
+                            "offset": 2418,
+                            "length": 7
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Fashion",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Fashion",
+                    "bingId": "68a764f3-b2fe-fb28-9c3d-b31d3b6734cb",
+                    "type": "Organization"
+                },
+                {
+                    "name": "Tees",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.589981198310852,
+                            "text": "Tees",
+                            "offset": 1629,
+                            "length": 4
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "T-shirt",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.69560888923805142,
+                            "entityTypeScore": 0.8,
+                            "text": "Tees",
+                            "offset": 1647,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.69560888923805142,
+                            "entityTypeScore": 0.8,
+                            "text": "T-Shirts",
+                            "offset": 2426,
+                            "length": 8
+                        },
+                        {
+                            "wikipediaScore": 0.69560888923805142,
+                            "entityTypeScore": 0.8,
+                            "text": "T-Shirts",
+                            "offset": 2449,
+                            "length": 8
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "T-shirt",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/T-shirt",
+                    "bingId": "43f474f9-3eb5-181c-0871-5f2adb866859",
+                    "type": "Other"
+                },
+                {
+                    "name": "Shirts / Blouses",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.83442282676696777,
+                            "text": "Shirts / Blouses",
+                            "offset": 1657,
+                            "length": 16
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Knitwear",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.98771172761917114,
+                            "text": "Knitwear",
+                            "offset": 1716,
+                            "length": 8
+                        }
+                    ],
+                    "type": "Person"
+                },
+                {
+                    "name": "Hoodie",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.655727185708102,
+                            "entityTypeScore": 0.8,
+                            "text": "Hoodies",
+                            "offset": 1722,
+                            "length": 7
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Hoodie",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoodie",
+                    "bingId": "7856fc7b-61c1-eadc-9771-e72922696d0b",
+                    "type": "Other"
+                },
+                {
+                    "name": "Denim Jeans",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.99449151754379272,
+                            "text": "Denim Jeans",
+                            "offset": 1729,
+                            "length": 11
+                        },
+                        {
+                            "entityTypeScore": 0.99449151754379272,
+                            "text": "Denim Jeans",
+                            "offset": 2527,
+                            "length": 11
+                        },
+                        {
+                            "entityTypeScore": 0.99449151754379272,
+                            "text": "Denim Jeans",
+                            "offset": 2885,
+                            "length": 11
+                        },
+                        {
+                            "entityTypeScore": 0.99449151754379272,
+                            "text": "Denim Jeans",
+                            "offset": 3032,
+                            "length": 11
+                        },
+                        {
+                            "entityTypeScore": 0.99449151754379272,
+                            "text": "Denim Jeans",
+                            "offset": 3196,
+                            "length": 11
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Socks / Hosiery",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.76262527704238892,
+                            "text": "Socks / Hosiery",
+                            "offset": 1806,
+                            "length": 15
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Sock",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.686323210917607,
+                            "entityTypeScore": 0.8,
+                            "text": "Socks",
+                            "offset": 1824,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Sock",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sock",
+                    "bingId": "9f4c3910-909e-c6af-daf8-bcb50336d498",
+                    "type": "Other"
+                },
+                {
+                    "name": "Hosiery",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.68979763142928907,
+                            "entityTypeScore": 0.8,
+                            "text": "Hosiery",
+                            "offset": 1832,
+                            "length": 7
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Hosiery",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Hosiery",
+                    "bingId": "db27bf9f-ccaf-dab2-1f9a-db41fb30e1ba",
+                    "type": "Other"
+                },
+                {
+                    "name": "Nightwear",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.35377838551539131,
+                            "entityTypeScore": 0.8,
+                            "text": "Sleepwear",
+                            "offset": 1858,
+                            "length": 9
+                        },
+                        {
+                            "wikipediaScore": 0.35377838551539131,
+                            "entityTypeScore": 0.8,
+                            "text": "Sleepwear",
+                            "offset": 2919,
+                            "length": 9
+                        },
+                        {
+                            "wikipediaScore": 0.35377838551539131,
+                            "entityTypeScore": 0.8,
+                            "text": "Sleepwear",
+                            "offset": 3230,
+                            "length": 9
+                        },
+                        {
+                            "wikipediaScore": 0.35377838551539131,
+                            "entityTypeScore": 0.8,
+                            "text": "Sleepwear",
+                            "offset": 3361,
+                            "length": 9
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Nightwear",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nightwear",
+                    "bingId": "8eaf3f03-5cb9-8e37-f622-14c65e214ea4",
+                    "type": "Other"
+                },
+                {
+                    "name": "Shop Shoes",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.59714323282241821,
+                            "text": "Shop Shoes",
+                            "offset": 1880,
+                            "length": 10
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "The All",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.49543117282254445,
+                            "entityTypeScore": 0.8,
+                            "text": "All",
+                            "offset": 1922,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.49543117282254445,
+                            "entityTypeScore": 0.8,
+                            "text": "All",
+                            "offset": 2068,
+                            "length": 3
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "The All",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_All",
+                    "bingId": "4aa4de89-7b89-3d68-6587-d7897d501c7f",
+                    "type": "Other"
+                },
+                {
+                    "name": "Boots (The Killers song)",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.642282045135895,
+                            "entityTypeScore": 0.8,
+                            "text": "Boots",
+                            "offset": 1936,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Boots (The Killers song)",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Boots_(The_Killers_song)",
+                    "bingId": "c58e7939-574d-1b56-e3a7-9206742e6e83",
+                    "type": "Other"
+                },
+                {
+                    "name": "Heels / Wedges",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.7225378155708313,
+                            "text": "Heels / Wedges",
+                            "offset": 1941,
+                            "length": 14
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Lace Ups",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.89479362964630127,
+                            "text": "Lace Ups",
+                            "offset": 1970,
+                            "length": 8
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Shop Maternity",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.82199567556381226,
+                            "text": "Shop Maternity",
+                            "offset": 2022,
+                            "length": 14
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "All Maternity Wear",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.58305233716964722,
+                            "text": "All Maternity Wear",
+                            "offset": 2050,
+                            "length": 18
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Bottoms",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.72909575700759888,
+                            "text": "Bottoms",
+                            "offset": 2094,
+                            "length": 7
+                        },
+                        {
+                            "entityTypeScore": 0.72909575700759888,
+                            "text": "Bottoms",
+                            "offset": 2873,
+                            "length": 7
+                        },
+                        {
+                            "entityTypeScore": 0.72909575700759888,
+                            "text": "Bottoms",
+                            "offset": 3184,
+                            "length": 7
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "Honda Fit",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.54907480359682137,
+                            "entityTypeScore": 0.8,
+                            "text": "Fit",
+                            "offset": 2150,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.54907480359682137,
+                            "entityTypeScore": 0.8,
+                            "text": "Fit",
+                            "offset": 2172,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.54907480359682137,
+                            "entityTypeScore": 0.8,
+                            "text": "Fit",
+                            "offset": 2192,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.54907480359682137,
+                            "entityTypeScore": 0.8,
+                            "text": "Fit",
+                            "offset": 2634,
+                            "length": 3
+                        },
+                        {
+                            "wikipediaScore": 0.54907480359682137,
+                            "entityTypeScore": 0.8,
+                            "text": "Fit",
+                            "offset": 2652,
+                            "length": 3
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Honda Fit",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Honda_Fit",
+                    "bingId": "543c71c9-ec2e-3b41-f46a-364cb1fca1fd",
+                    "type": "Other"
+                },
+                {
+                    "name": "World Association of Girl Guides and Girl Scouts",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.53860614400298412,
+                            "entityTypeScore": 0.8,
+                            "text": "Guide",
+                            "offset": 2176,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.53860614400298412,
+                            "entityTypeScore": 0.8,
+                            "text": "Guide",
+                            "offset": 2196,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.53860614400298412,
+                            "entityTypeScore": 0.8,
+                            "text": "Guide",
+                            "offset": 2656,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "World Association of Girl Guides and Girl Scouts",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/World_Association_of_Girl_Guides_and_Girl_Scouts",
+                    "bingId": "c3961c1f-70b8-5b34-bd73-9a50761d2864",
+                    "type": "Organization"
+                },
+                {
+                    "name": "Denim",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.65410054324572453,
+                            "entityTypeScore": 0.8,
+                            "text": "Denim",
+                            "offset": 2186,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.65410054324572453,
+                            "entityTypeScore": 0.8,
+                            "text": "Denim",
+                            "offset": 2646,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Denim",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Denim",
+                    "bingId": "e74cf3b5-5c43-9cbd-0530-62d9e30a29b2",
+                    "type": "Other"
+                },
+                {
+                    "name": "Accessories",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.95406746864318848,
+                            "text": "Accessories",
+                            "offset": 2250,
+                            "length": 11
+                        },
+                        {
+                            "entityTypeScore": 0.95406746864318848,
+                            "text": "Accessories",
+                            "offset": 2927,
+                            "length": 11
+                        },
+                        {
+                            "entityTypeScore": 0.95406746864318848,
+                            "text": "Accessories",
+                            "offset": 3063,
+                            "length": 11
+                        },
+                        {
+                            "entityTypeScore": 0.95406746864318848,
+                            "text": "Accessories",
+                            "offset": 3384,
+                            "length": 11
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Mens",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.90053790807724,
+                            "text": "Mens",
+                            "offset": 2294,
+                            "length": 4
+                        },
+                        {
+                            "entityTypeScore": 0.90053790807724,
+                            "text": "Mens",
+                            "offset": 3753,
+                            "length": 4
+                        }
+                    ],
+                    "type": "Person"
+                },
+                {
+                    "name": "Mens Real",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.9373011589050293,
+                            "text": "Mens Real",
+                            "offset": 2344,
+                            "length": 9
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Chino Pants",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.95979946851730347,
+                            "text": "Chino Pants",
+                            "offset": 2489,
+                            "length": 11
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Shoes /Accessories",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.81460541486740112,
+                            "text": "Shoes /Accessories",
+                            "offset": 2708,
+                            "length": 18
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "7 Years",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7 Years",
+                            "offset": 2813,
+                            "length": 7
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "7 Years",
+                            "offset": 2986,
+                            "length": 7
+                        }
+                    ],
+                    "type": "DateTime",
+                    "subType": "Duration"
+                },
+                {
+                    "name": "Dresses / Playsuits",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.7870137095451355,
+                            "text": "Dresses / Playsuits",
+                            "offset": 2840,
+                            "length": 19
+                        },
+                        {
+                            "entityTypeScore": 0.7870137095451355,
+                            "text": "Dresses / Playsuits",
+                            "offset": 3151,
+                            "length": 19
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "14 Years",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14 Years",
+                            "offset": 3123,
+                            "length": 8
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "14 Years",
+                            "offset": 3296,
+                            "length": 8
+                        }
+                    ],
+                    "type": "DateTime",
+                    "subType": "Duration"
+                },
+                {
+                    "name": "Brand",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.65407210046454645,
+                            "entityTypeScore": 0.8,
+                            "text": "Brands",
+                            "offset": 3611,
+                            "length": 6
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Brand",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Brand",
+                    "bingId": "8ce9460d-4a04-8cb8-e749-cda922cff034",
+                    "type": "Other"
+                },
+                {
+                    "name": "RT Casual",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.80568796396255493,
+                            "text": "RT Casual",
+                            "offset": 3642,
+                            "length": 9
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "RT Formal",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.53951716423034668,
+                            "text": "RT Formal",
+                            "offset": 3656,
+                            "length": 9
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "Oakridge Casual",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.97749483585357666,
+                            "text": "Oakridge Casual",
+                            "offset": 3670,
+                            "length": 15
+                        },
+                        {
+                            "entityTypeScore": 0.97749483585357666,
+                            "text": "Oakridge Casual",
+                            "offset": 3773,
+                            "length": 15
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Oakridge Formal",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8800814151763916,
+                            "text": "Oakridge Formal",
+                            "offset": 3690,
+                            "length": 15
+                        },
+                        {
+                            "entityTypeScore": 0.8800814151763916,
+                            "text": "Oakridge Formal",
+                            "offset": 3793,
+                            "length": 15
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "RED",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.92792195081710815,
+                            "text": "RED",
+                            "offset": 3710,
+                            "length": 3
+                        },
+                        {
+                            "entityTypeScore": 0.92792195081710815,
+                            "text": "RED",
+                            "offset": 3813,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "REDX",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.73911315202713013,
+                            "text": "REDX",
+                            "offset": 3718,
+                            "length": 4
+                        },
+                        {
+                            "entityTypeScore": 0.73911315202713013,
+                            "text": "REDX",
+                            "offset": 3821,
+                            "length": 4
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "RT",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.87906473875045776,
+                            "text": "RT",
+                            "offset": 3766,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "RT Girls",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.55707234144210815,
+                            "text": "RT Girls",
+                            "offset": 3874,
+                            "length": 8
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "RT Boys",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.84533834457397461,
+                            "text": "RT Boys",
+                            "offset": 3892,
+                            "length": 7
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "MRP",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.99008548259735107,
+                            "text": "MRP",
+                            "offset": 3944,
+                            "length": 3
+                        },
+                        {
+                            "entityTypeScore": 0.98651522397995,
+                            "text": "MRP",
+                            "offset": 3962,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "MENS",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.94319146871566772,
+                            "text": "MENS",
+                            "offset": 4050,
+                            "length": 4
+                        },
+                        {
+                            "entityTypeScore": 0.94319146871566772,
+                            "text": "MENS",
+                            "offset": 4070,
+                            "length": 4
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "now",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "now",
+                            "offset": 4323,
+                            "length": 3
+                        }
+                    ],
+                    "type": "DateTime"
+                },
+                {
+                    "name": "MRP Shoes",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.58602249622344971,
+                            "text": "MRP Shoes",
+                            "offset": 4352,
+                            "length": 9
+                        },
+                        {
+                            "entityTypeScore": 0.58602249622344971,
+                            "text": "MRP Shoes",
+                            "offset": 4506,
+                            "length": 9
+                        },
+                        {
+                            "entityTypeScore": 0.58602249622344971,
+                            "text": "MRP Shoes",
+                            "offset": 4571,
+                            "length": 9
+                        },
+                        {
+                            "entityTypeScore": 0.58602249622344971,
+                            "text": "MRP Shoes",
+                            "offset": 4644,
+                            "length": 9
+                        },
+                        {
+                            "entityTypeScore": 0.58602249622344971,
+                            "text": "MRP Shoes",
+                            "offset": 4709,
+                            "length": 9
+                        },
+                        {
+                            "entityTypeScore": 0.58602249622344971,
+                            "text": "MRP Shoes",
+                            "offset": 4778,
+                            "length": 9
+                        },
+                        {
+                            "entityTypeScore": 0.58602249622344971,
+                            "text": "MRP Shoes",
+                            "offset": 4853,
+                            "length": 9
+                        },
+                        {
+                            "entityTypeScore": 0.58602249622344971,
+                            "text": "MRP Shoes",
+                            "offset": 4918,
+                            "length": 9
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "$39.20",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "$39.20",
+                            "offset": 4385,
+                            "length": 6
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "$39.20",
+                            "offset": 4539,
+                            "length": 6
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "$39.20",
+                            "offset": 4886,
+                            "length": 6
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Currency"
+                },
+                {
+                    "name": "Secondary school",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.10851402259229026,
+                            "entityTypeScore": 0.8,
+                            "text": "High",
+                            "offset": 4385,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.10851402259229026,
+                            "entityTypeScore": 0.8,
+                            "text": "High",
+                            "offset": 4539,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.10851402259229026,
+                            "entityTypeScore": 0.8,
+                            "text": "High",
+                            "offset": 4677,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.10851402259229026,
+                            "entityTypeScore": 0.8,
+                            "text": "High",
+                            "offset": 4886,
+                            "length": 4
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Secondary school",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Secondary_school",
+                    "bingId": "8b0a91e2-08ea-86f6-e66f-8b949e2e6385",
+                    "type": "Other"
+                },
+                {
+                    "name": "Boot",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.16908608756773891,
+                            "entityTypeScore": 0.8,
+                            "text": "Boot",
+                            "offset": 4394,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.16908608756773891,
+                            "entityTypeScore": 0.8,
+                            "text": "Boot",
+                            "offset": 4548,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.16908608756773891,
+                            "entityTypeScore": 0.8,
+                            "text": "Boot",
+                            "offset": 4621,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.16908608756773891,
+                            "entityTypeScore": 0.8,
+                            "text": "Boot",
+                            "offset": 4686,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.16908608756773891,
+                            "entityTypeScore": 0.8,
+                            "text": "Boot",
+                            "offset": 4755,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.16908608756773891,
+                            "entityTypeScore": 0.8,
+                            "text": "Boot",
+                            "offset": 4895,
+                            "length": 4
+                        },
+                        {
+                            "wikipediaScore": 0.16908608756773891,
+                            "entityTypeScore": 0.8,
+                            "text": "Boot",
+                            "offset": 4965,
+                            "length": 4
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Boot",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Boot",
+                    "bingId": "529eae00-bf1d-9fd2-0f59-fac0bed8db3c",
+                    "type": "Other"
+                },
+                {
+                    "name": "Project Limited",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.99600636959075928,
+                            "text": "Project Limited",
+                            "offset": 4417,
+                            "length": 15
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Limited Edition (Benjy Davis Project EP)",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.60421603558737424,
+                            "entityTypeScore": 0.8,
+                            "text": "Limited Edition",
+                            "offset": 4443,
+                            "length": 15
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Limited Edition (Benjy Davis Project EP)",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Limited_Edition_(Benjy_Davis_Project_EP)",
+                    "bingId": "bf4667b0-88d8-0ba4-9a77-0743adfe7cdb",
+                    "type": "Other"
+                },
+                {
+                    "name": "$29.80",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "$29.80",
+                            "offset": 4474,
+                            "length": 6
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "$29.80",
+                            "offset": 4612,
+                            "length": 6
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "$29.80",
+                            "offset": 4746,
+                            "length": 6
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "$29.80",
+                            "offset": 4821,
+                            "length": 6
+                        },
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "$29.80",
+                            "offset": 4956,
+                            "length": 6
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Currency"
+                },
+                {
+                    "name": "Block Heel Ankle Boot",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.81320518255233765,
+                            "text": "Block Heel Ankle Boot",
+                            "offset": 4586,
+                            "length": 21
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Ankle",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.60761373608637315,
+                            "entityTypeScore": 0.8,
+                            "text": "Ankle",
+                            "offset": 4615,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.60761373608637315,
+                            "entityTypeScore": 0.8,
+                            "text": "Ankle",
+                            "offset": 4749,
+                            "length": 5
+                        },
+                        {
+                            "wikipediaScore": 0.60761373608637315,
+                            "entityTypeScore": 0.8,
+                            "text": "Ankle",
+                            "offset": 4959,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Ankle",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ankle",
+                    "bingId": "e54bbab9-b002-f3e3-aeee-84eb542f9304",
+                    "type": "Other"
+                },
+                {
+                    "name": "$31.00",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "$31.00",
+                            "offset": 4677,
+                            "length": 6
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Currency"
+                },
+                {
+                    "name": "Grunge Ankle Boot",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.95303893089294434,
+                            "text": "Grunge Ankle Boot",
+                            "offset": 4724,
+                            "length": 17
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Grunge",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.61905930380969232,
+                            "entityTypeScore": 0.8,
+                            "text": "Grunge",
+                            "offset": 4742,
+                            "length": 6
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Grunge",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Grunge",
+                    "bingId": "a45a569c-11ca-644b-0493-da1a4cf74934",
+                    "type": "Other"
+                },
+                {
+                    "name": "Western Ankle Boot",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.98722296953201294,
+                            "text": "Western Ankle Boot",
+                            "offset": 4933,
+                            "length": 18
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Vie",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.68825513124465942,
+                            "text": "Vie",
+                            "offset": 4979,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Location"
+                }
+            ]
+        }
+    ],
+    "errors": []
+}

@@ -1,0 +1,365 @@
+{
+    "documents": [
+        {
+            "id": "1",
+            "entities": [
+                {
+                    "name": "Internet",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.16145293041637987,
+                            "entityTypeScore": 0.8,
+                            "text": "Online",
+                            "offset": 1028,
+                            "length": 6
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Internet",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Internet",
+                    "bingId": "5ddbc511-131a-4f60-9916-58f1b8db9a3c",
+                    "type": "Other"
+                },
+                {
+                    "name": "DE",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.52064388990402222,
+                            "text": "DE",
+                            "offset": 1162,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Germany",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.1100598980177252,
+                            "entityTypeScore": 0.8,
+                            "text": "DE",
+                            "offset": 1200,
+                            "length": 2
+                        },
+                        {
+                            "entityTypeScore": 0.904700756072998,
+                            "text": "Germany",
+                            "offset": 4879,
+                            "length": 7
+                        },
+                        {
+                            "wikipediaScore": 0.1100598980177252,
+                            "entityTypeScore": 0.8,
+                            "text": "Germany",
+                            "offset": 4917,
+                            "length": 7
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Germany",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Germany",
+                    "bingId": "75c62d8e-1449-4e4d-b188-d9e88f878dd9",
+                    "type": "Location"
+                },
+                {
+                    "name": "France",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.15241786539169233,
+                            "entityTypeScore": 0.8,
+                            "text": "FR",
+                            "offset": 1385,
+                            "length": 2
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "France",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/France",
+                    "bingId": "c7bfe2de-4f82-e23c-ae42-8544b5b5c0ea",
+                    "type": "Location"
+                },
+                {
+                    "name": "NL",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.999223530292511,
+                            "text": "NL",
+                            "offset": 1450,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "RU",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.71914803981781006,
+                            "text": "RU",
+                            "offset": 1553,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "Insurance",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.6128251565505769,
+                            "entityTypeScore": 0.8,
+                            "text": "Premium",
+                            "offset": 1976,
+                            "length": 7
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Insurance",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Insurance",
+                    "bingId": "8ab3f322-d6dc-72b7-97d5-23918ecfdeea",
+                    "type": "Other"
+                },
+                {
+                    "name": "Beratung",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.9337725043296814,
+                            "text": "Beratung",
+                            "offset": 2230,
+                            "length": 8
+                        }
+                    ],
+                    "type": "Person"
+                },
+                {
+                    "name": "Service",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.67194730043411255,
+                            "text": "Service",
+                            "offset": 2478,
+                            "length": 7
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Seit",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.9587017297744751,
+                            "text": "Seit",
+                            "offset": 3299,
+                            "length": 4
+                        }
+                    ],
+                    "type": "Person"
+                },
+                {
+                    "name": "70",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.8,
+                            "text": "70",
+                            "offset": 3309,
+                            "length": 2
+                        }
+                    ],
+                    "type": "Quantity",
+                    "subType": "Number"
+                },
+                {
+                    "name": "Küche",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.55210506916046143,
+                            "text": "Küche",
+                            "offset": 3431,
+                            "length": 5
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "Und",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.50481694936752319,
+                            "text": "Und",
+                            "offset": 3491,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Person"
+                },
+                {
+                    "name": "Klassische Kochtechnik",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.68533098697662354,
+                            "text": "Klassische Kochtechnik",
+                            "offset": 3518,
+                            "length": 22
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "University of Notre Dame",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.44297980347900978,
+                            "entityTypeScore": 0.8,
+                            "text": "Und",
+                            "offset": 3529,
+                            "length": 3
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "University of Notre Dame",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/University_of_Notre_Dame",
+                    "bingId": "5d55061d-5365-fd78-c3cd-d3107c22079e",
+                    "type": "Organization"
+                },
+                {
+                    "name": "Unsere",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.93507981300354,
+                            "text": "Unsere",
+                            "offset": 3596,
+                            "length": 6
+                        }
+                    ],
+                    "type": "Person"
+                },
+                {
+                    "name": "den Vordergrund",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.74988019466400146,
+                            "text": "den Vordergrund",
+                            "offset": 3697,
+                            "length": 15
+                        }
+                    ],
+                    "type": "Location"
+                },
+                {
+                    "name": "MKN",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.772492527961731,
+                            "text": "MKN",
+                            "offset": 3714,
+                            "length": 3
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Hotel & Restaurant",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.99964910745620728,
+                            "text": "Hotel & Restaurant",
+                            "offset": 3879,
+                            "length": 18
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Hotel",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.19925539787471069,
+                            "entityTypeScore": 0.8,
+                            "text": "Hotel",
+                            "offset": 3917,
+                            "length": 5
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Hotel",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel",
+                    "bingId": "04997f43-c747-bdd9-e5fe-3fa762f7de51",
+                    "type": "Other"
+                },
+                {
+                    "name": "Mehr",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.87314760684967041,
+                            "text": "Mehr",
+                            "offset": 3993,
+                            "length": 4
+                        },
+                        {
+                            "entityTypeScore": 0.78882914781570435,
+                            "text": "Mehr",
+                            "offset": 4168,
+                            "length": 4
+                        },
+                        {
+                            "entityTypeScore": 0.67290151119232178,
+                            "text": "Mehr",
+                            "offset": 4370,
+                            "length": 4
+                        },
+                        {
+                            "entityTypeScore": 0.9220728874206543,
+                            "text": "Mehr",
+                            "offset": 4763,
+                            "length": 4
+                        }
+                    ],
+                    "type": "Organization"
+                },
+                {
+                    "name": "Ganz",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.7821890115737915,
+                            "text": "Ganz",
+                            "offset": 4265,
+                            "length": 4
+                        }
+                    ],
+                    "type": "Person"
+                },
+                {
+                    "name": "Josef Ganz",
+                    "matches": [
+                        {
+                            "wikipediaScore": 0.57026702143393448,
+                            "entityTypeScore": 0.8,
+                            "text": "Ganz",
+                            "offset": 4303,
+                            "length": 4
+                        }
+                    ],
+                    "wikipediaLanguage": "en",
+                    "wikipediaId": "Josef Ganz",
+                    "wikipediaUrl": "https://en.wikipedia.org/wiki/Josef_Ganz",
+                    "bingId": "f9c6e866-87db-fa9a-fdfc-6222ce6580d0",
+                    "type": "Person"
+                },
+                {
+                    "name": "Systemgastronomie\n            Großartige Lösungen",
+                    "matches": [
+                        {
+                            "entityTypeScore": 0.58478754758834839,
+                            "text": "Systemgastronomie\n            Großartige Lösungen",
+                            "offset": 4645,
+                            "length": 49
+                        }
+                    ],
+                    "type": "Person"
+                }
+            ]
+        }
+    ],
+    "errors": []
+}

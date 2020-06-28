@@ -87,7 +87,7 @@
               callback(null,body_);
           });
           response.on('error', function (e) {
-              alert('Error: ' + e.message);
+              alert('Error on getting data: ' + e.message);
           });
           let callback = (whatever,body) => {
             //alert("callback = " + body);

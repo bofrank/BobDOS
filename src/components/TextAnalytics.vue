@@ -13,7 +13,6 @@
       Results = {{ results }}
       <br />
       <br />
-      <br />
       <div v-if="results">
         <div v-for="entity in results[0].entities" :key="entity">
 

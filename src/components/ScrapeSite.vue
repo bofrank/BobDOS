@@ -1,6 +1,6 @@
 <template>
   <div>
-    <button v-on:click="findSite">Find a Site</button>
+    <button v-on:click="findSite">Find a Random Site</button>
     <div>
       scrapings = {{ this.scrapings }}
     </div>

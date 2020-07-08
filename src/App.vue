@@ -21,7 +21,7 @@ export default {
   name: 'app',
   data: function () {
     return {
-      dataDisplay: 'this is initialized',
+      dataDisplay: 'this variable is initialized',
       endpoint: 'https://artintelligence.cognitiveservices.azure.com/',
       path: '/text/analytics/v2.1/entities',
       subscription_key: '28dd4057bf51403aa028d42d5cfbf19b'

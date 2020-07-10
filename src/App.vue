@@ -42,7 +42,6 @@ export default {
         if (!error && response.statusCode == 200) {
             const $ = cheerio.load(html);
             const siteHeading = $('body');
-            //console.log(siteHeading.text());
             //this.dataDisplay = siteHeading.text();
             let dataText = siteHeading.text();
             this.textAnalytics(dataText);
@@ -51,12 +50,6 @@ export default {
       }
     )},
     textAnalytics: function(dataText){
-      //console.log("dataText="+dataText);
-      /*
-        function displayData(dataToDisplay){
-          console.log("this is displayed data = "+dataToDisplay);
-        }
-      */
       /*
       let https = require('https');
 
@@ -133,10 +126,8 @@ export default {
       //let body_ = JSON.parse(body);
       //let body__ = JSON.stringify(body_, null, '  ');
       this.dataDisplay = req.end();
-      //console.log("req.end()"+req.end());
       alert("req.end()"+req.end());
       //req.end();
-      //console.log("test="+test);
     },
     response_handler: function(response){
       let body = '';
@@ -147,14 +138,12 @@ export default {
       response.on('end', function () {
           let body_ = JSON.parse(body);
           let body__ = JSON.stringify(body_, null, '  ');
-          //console.log("from the response "+body__);
           //dataDisplay = "hello world = "+body__;
           //this.displayData(body__);
           return body__;
           //return "hello";
       });
       response.on('error', function (e) {
-          //console.log('Error: ' + e.message);
           this.dataDisplay = 'Error: ' + e.message;
       });
       //this.dataDisplay = dataDisplay;
@@ -166,7 +155,6 @@ export default {
     }
   },
   mounted: function () {
-    //console.log("url="+this.url);
     //this.getData();
   }
 }

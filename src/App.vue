@@ -6,7 +6,7 @@
     
     <div>dataDisplay = {{dataDisplay}}</div>
     <img alt="Vue framework logo" src="./assets/logo.png">
-    <HelloWorld msg="Welcome to BobDOS: Art Intelligence with ML"/>
+    <HelloWorld msg="Welcome to BobDOS: Art Intelligence"/>
   </div>
 </template>
 

@@ -1,4 +1,4 @@
-# ArtIntelligence
+# BobDOS: ArtIntelligence
 
 ## Project setup
 ```

@@ -22,7 +22,7 @@
         data() {
             return {
                 document: '',
-                scrapings: '<div>Azure Cognitive Services Text Analytics for Software Development</div>',
+                scrapings: '<div>Azure Cognitive Services Text Analytics for Application</div>',
                 initialCounter: 'this is also from the parent'
             }
         },

@@ -113,8 +113,23 @@
           let tempTitle ='';
           let tempArray = [];
 
-          for(let i = 0;i<this.results[0].entities.length;i++){
+          for(let i = 0;i<((this.results[0].entities.length));i++){
 
+            if((this.results[0].entities[i].type === 'Person')&&(tempTitle.length == 0)){
+              tempArray.splice(0, 0, this.results[0].entities[i].name);
+            } else if(this.results[0].entities[i].type === 'DateTime'){
+              if(tempArray.length > 0){
+                tempArray.splice(1, 0, ' in '+this.results[0].entities[i].name);
+                break; 
+              } else {
+                tempArray.splice(0, 0, this.results[0].entities[i].name);
+              }
+            } else if(this.results[0].entities[i].type === 'Location'){
+              tempArray.splice(0, 0, this.results[0].entities[i].name);
+            } else if ((tempArray.length == 0)&&(this.results[0].entities.length == 1)){
+                tempArray.push(this.results[0].entities[i].name);
+            } 
+/*
             if((this.results[0].entities[i].type === 'Person')&&(tempTitle.length == 0)){
               tempArray.splice(0, 0, this.results[0].entities[i].name);
             } else if(this.results[0].entities[i].type === 'Location'){
@@ -133,7 +148,10 @@
             } else if ((tempArray.length == 0)&&(this.results[0].entities.length == 1)){
                 tempArray.push(this.results[0].entities[i].name);
             } 
+*/
+
           }
+
 
           if(tempArray.length>1){
             this.title = tempArray[0]+tempArray[1];

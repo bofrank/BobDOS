@@ -110,22 +110,31 @@
           //then contruct title
           //use bing image search
 
-          let tempTitle ='';
+
           let tempArray = [];
+          let personIdentified = false;
+          let locationIdentified = false;
+          let dateTimeIdentified = false;
 
           for(let i = 0;i<((this.results[0].entities.length));i++){
 
-            if((this.results[0].entities[i].type === 'Person')&&(tempTitle.length == 0)){
-              tempArray.splice(0, 0, this.results[0].entities[i].name);
-            } else if(this.results[0].entities[i].type === 'DateTime'){
+            if((this.results[0].entities[i].type === 'Person') && (!personIdentified)){
+              personIdentified = true;
               if(tempArray.length > 0){
-                tempArray.splice(1, 0, ' in '+this.results[0].entities[i].name);
-                break; 
+                tempArray.unshift(this.results[0].entities[i].name + ' in ');
               } else {
-                tempArray.splice(0, 0, this.results[0].entities[i].name);
+                tempArray.unshift(this.results[0].entities[i].name+' ');
               }
-            } else if(this.results[0].entities[i].type === 'Location'){
-              tempArray.splice(0, 0, this.results[0].entities[i].name);
+            } else if((this.results[0].entities[i].type === 'Location') && (!locationIdentified)){
+              locationIdentified = true;
+              if(tempArray.length > 0){
+                tempArray.splice(1, 0, this.results[0].entities[i].name);
+              } else {
+                tempArray.unshift(this.results[0].entities[i].name);
+              }
+            } else if((this.results[0].entities[i].type === 'DateTime') && (!dateTimeIdentified)){
+              dateTimeIdentified = true;
+              tempArray.push(' '+this.results[0].entities[i].name+' ');
             } else if ((tempArray.length == 0)&&(this.results[0].entities.length == 1)){
                 tempArray.push(this.results[0].entities[i].name);
             } 
@@ -152,10 +161,11 @@
 
           }
 
-
-          if(tempArray.length>1){
+          if(tempArray.length>2){
+            this.title = tempArray[0]+tempArray[1]+tempArray[2];
+          } else if(tempArray.length == 2){
             this.title = tempArray[0]+tempArray[1];
-          }else {
+          } else {
             this.title = tempArray[0];
           }
 

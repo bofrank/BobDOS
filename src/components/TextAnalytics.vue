@@ -138,26 +138,6 @@
             } else if ((tempArray.length == 0)&&(this.results[0].entities.length == 1)){
                 tempArray.push(this.results[0].entities[i].name);
             } 
-/*
-            if((this.results[0].entities[i].type === 'Person')&&(tempTitle.length == 0)){
-              tempArray.splice(0, 0, this.results[0].entities[i].name);
-            } else if(this.results[0].entities[i].type === 'Location'){
-              if(tempArray.length > 0){
-                tempArray.splice(1, 0, ' in '+this.results[0].entities[i].name);
-                break; 
-              } else {
-                tempArray.splice(0, 0, this.results[0].entities[i].name);
-              }
-            } else if(this.results[0].entities[i].type === 'DateTime'){
-              tempArray.splice(0, 0, this.results[0].entities[i].name)+' in ';
-              break;
-            } else if(this.results[0].entities[i].type === 'Other'){
-              tempArray.push(this.results[0].entities[i].name);
-              break;
-            } else if ((tempArray.length == 0)&&(this.results[0].entities.length == 1)){
-                tempArray.push(this.results[0].entities[i].name);
-            } 
-*/
 
           }
 

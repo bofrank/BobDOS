@@ -156,7 +156,7 @@
           //process in blender 
           //post to cgtrader https://www.cgtrader.com/profile/upload/model
           //get stats https://www.cgtrader.com/profile/analytics
-          //ML
+          //runway ML
           //scheduler from azure cog services
 
 

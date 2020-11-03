@@ -157,7 +157,7 @@
           //post to cgtrader https://www.cgtrader.com/profile/upload/model
           //get stats https://www.cgtrader.com/profile/analytics
           //runway ML
-          //Azure IoT
+          //Azure AIoT
           //scheduler from azure cog services
 
 

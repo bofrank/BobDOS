@@ -153,7 +153,7 @@
           //get image (prioritize figures) from drawing
           //get vector file images.google.com
           // for example "3 March, Cambridgeshire svg"
-          //process in blender 
+          //process in blender with Python
           //post to cgtrader https://www.cgtrader.com/profile/upload/model
           //get stats https://www.cgtrader.com/profile/analytics
           //runway ML

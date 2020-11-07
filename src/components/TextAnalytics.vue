@@ -75,28 +75,22 @@
       },
       response_handler: function(response) {
           let body = '';
-          //let results = this.results;
           response.on('data', function (d) {
               body += d;
           });
           response.on('end', function () {
               let body_ = JSON.parse(body);
-              //let body__ = JSON.stringify(body_, null, null);
-              //alert(body_);
               callback(null,body_);
           });
           response.on('error', function (e) {
               alert('Error on getting data: ' + e.message);
           });
           let callback = (whatever,body) => {
-            //alert("callback = " + body);
             this.results = body.documents;
             this.constructTitle();
           };
       },
       constructTitle: function(){
-          //let tempStr = 'hello there';
-          //console.log('tempStr='+tempStr);
 
           //TODO:
           //put key and endpoint in .env

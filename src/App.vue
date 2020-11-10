@@ -42,61 +42,13 @@ export default {
         if (!error && response.statusCode == 200) {
             const $ = cheerio.load(html);
             const siteHeading = $('body');
-            //this.dataDisplay = siteHeading.text();
             let dataText = siteHeading.text();
             this.textAnalytics(dataText);
-            //this.dataDisplay = "hello";
         }
       }
     )},
     textAnalytics: function(dataText){
-      /*
-      let https = require('https');
 
-      const subscription_key = "28dd4057bf51403aa028d42d5cfbf19b";
-      const endpoint = "https://artintelligence.cognitiveservices.azure.com/";
-
-      let path = '/text/analytics/v2.1/entities';
-
-      let response_handler = function (response) {
-          let body = '';
-          
-          response.on('data', function (d) {
-              body += d;
-          });
-          response.on('end', function () {
-              let body_ = JSON.parse(body);
-              let body__ = JSON.stringify(body_, null, '  ');
-              console.log(body__);
-              //this.dataDisplay = "hello world";
-              //this.displayData(body__);
-              //return body__;
-              //return "hello";
-          });
-          response.on('error', function (e) {
-              console.log('Error: ' + e.message);
-              this.dataDisplay = 'Error: ' + e.message;
-          });
-      };*/
-/*
-      let get_entities = function (documents) {
-          let body = JSON.stringify(documents);
-
-          let request_params = {
-              method: 'POST',
-              hostname: (new URL(endpoint)).hostname,
-              path: path,
-              headers: {
-                  'Ocp-Apim-Subscription-Key': subscription_key,
-              }
-          };
-
-          let req = https.request(request_params, response_handler);
-          req.write(body);
-          req.end();
-      }
-*/
-      //let scrapings = "Bolinas Frank Design is now and the future."
       let scrapings = dataText;
 
       let documents = {
@@ -123,30 +75,22 @@ export default {
 
       let req = https.request(request_params, this.response_handler);
       req.write(body);
-      //let body_ = JSON.parse(body);
-      //let body__ = JSON.stringify(body_, null, '  ');
       this.dataDisplay = req.end();
       alert("req.end()"+req.end());
-      //req.end();
     },
     response_handler: function(response){
       let body = '';
-      //let dataDisplay = 'from response_handler';
       response.on('data', function (d) {
           body += d;
       });
       response.on('end', function () {
           let body_ = JSON.parse(body);
           let body__ = JSON.stringify(body_, null, '  ');
-          //dataDisplay = "hello world = "+body__;
-          //this.displayData(body__);
           return body__;
-          //return "hello";
       });
       response.on('error', function (e) {
           this.dataDisplay = 'Error: ' + e.message;
       });
-      //this.dataDisplay = dataDisplay;
     }
   },
   computed: {
@@ -155,7 +99,6 @@ export default {
     }
   },
   mounted: function () {
-    //this.getData();
   }
 }
 </script>

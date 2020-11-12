@@ -153,6 +153,7 @@
           //runway ML
           //Azure RL
           //Azure AIoT
+          //Azure Computer Vision
           //scheduler from azure cog services
 
 

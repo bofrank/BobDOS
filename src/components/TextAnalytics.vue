@@ -154,6 +154,7 @@
           //Azure RL
           //Azure AIoT
           //Azure Computer Vision
+          //Azure Video Indexer
           //scheduler from azure cog services
 
 

@@ -94,16 +94,19 @@
 
           //TODO:
           //put key and endpoint in .env
-          //exclude previous sites
-          //push into array or rank with this order:
-          //find all persons
-          //find all locations
-          //find all times
-          //find all others
-          //find all orgs
-          //then contruct title
           //use bing image search
-
+          //get image (prioritize figures) from drawing
+          //get vector file images.google.com
+          // for example "3 March, Cambridgeshire svg"
+          //process in blender with Python
+          //post to cgtrader https://www.cgtrader.com/profile/upload/model
+          //get stats https://www.cgtrader.com/profile/analytics
+          //runway ML
+          //Azure RL
+          //Azure AIoT
+          //Azure Computer Vision
+          //Azure Video Indexer
+          //scheduler from azure cog services
 
           let tempArray = [];
           let personIdentified = false;
@@ -142,22 +145,7 @@
           } else {
             this.title = tempArray[0];
           }
-
-          //TODO:
-          //get image (prioritize figures) from drawing
-          //get vector file images.google.com
-          // for example "3 March, Cambridgeshire svg"
-          //process in blender with Python
-          //post to cgtrader https://www.cgtrader.com/profile/upload/model
-          //get stats https://www.cgtrader.com/profile/analytics
-          //runway ML
-          //Azure RL
-          //Azure AIoT
-          //Azure Computer Vision
-          //Azure Video Indexer
-          //scheduler from azure cog services
-
-
+          
       }
     }
   }

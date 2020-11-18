@@ -3,9 +3,7 @@
     <div>
         <scrape-site></scrape-site>
     </div>
-    
     <div>dataDisplay = {{dataDisplay}}</div>
-    <img alt="Vue logo image" src="./assets/logo.png">
     <HelloWorld msg="Welcome to BobDOS: Art Intelligence in the Happy Little Clouds"/>
   </div>
 </template>

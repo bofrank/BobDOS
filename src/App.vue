@@ -4,7 +4,7 @@
         <scrape-site></scrape-site>
     </div>
     <div>dataDisplay = {{dataDisplay}}</div>
-    <HelloWorld msg="Welcome to BobDOS: Art Intelligence in the Happy Little Clouds"/>
+    <HelloWorld msg="Welcome to BobDOS: Art Intelligence"/>
   </div>
 </template>
 

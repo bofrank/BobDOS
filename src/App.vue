@@ -4,12 +4,10 @@
         <scrape-site></scrape-site>
     </div>
     <div>dataDisplay = {{dataDisplay}}</div>
-    <HelloWorld msg="Welcome to BobDOS: Art Intelligence"/>
   </div>
 </template>
 
 <script>
-  import HelloWorld from './components/HelloWorld.vue'
   import ScrapeSite from './components/ScrapeSite.vue'
 
 const request = require('request');
@@ -26,7 +24,6 @@ export default {
     }
   },
   components: {
-    HelloWorld,
     ScrapeSite
   },
   methods: {

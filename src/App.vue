@@ -103,6 +103,6 @@ export default {
   font-family: 'Avenir', Helvetica, Arial, sans-serif;
   text-align: center;
   color: #2c3e51;
-  margin-top: 50px;
+  margin: 50px;
 }
 </style>

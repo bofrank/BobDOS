@@ -22,6 +22,12 @@
         <div>title = {{ title }}</div>
       </div>
     </div>
+    <div>
+      Titles Generated
+      <ul>
+          <li>Headquarters Since 1969</li>
+      </ul>
+    </div>
   </div>
 </template>
 

@@ -26,6 +26,7 @@
       Titles Generated
       <ul>
           <li>Headquarters Since 1969</li>
+          <li>Kızkulesi Sokak Gaziosmanpaşa, Çankaya 2013</li>
       </ul>
     </div>
   </div>

@@ -157,11 +157,11 @@
           //find svg
           // https://www.bing.com/images/search?sp=-1&pq=apple+svg&sc=1-9&cvid=830DC44F6EA84BB2A75BDCF35DD52150&tsc=ImageBasicHover&cw=1351&ch=581&q=apple+svg&qft=+filterui:photo-linedrawing&form=IRFLTR&first=1
           // https://www.bing.com/images/search?&q=apple+svg&qft=+filterui:photo-linedrawing
-          window.location = "https://www.bing.com/images/search?&q="+this.title+"+svg&qft=+filterui:photo-linedrawing";
+          //window.location = "https://www.bing.com/images/search?&q="+this.title+"+svg&qft=+filterui:photo-linedrawing";
 
           // https://www.google.com/search?q=apple%20svg&tbm=isch&tbs=itp:lineart&hl=en&sa=X&ved=0CAIQpwVqFwoTCLDG5qeOwO0CFQAAAAAdAAAAABAC&biw=1351&bih=619
 
-          //window.location = "https://www.google.com/search?q=apple%20svg&tbm=isch&tbs=itp:lineart&hl=en&sa=X&ved=0CAIQpwVqFwoTCLDG5qeOwO0CFQAAAAAdAAAAABAC&biw=1351&bih=619";
+          window.location = "https://www.google.com/search?q="+this.title+"%20svg&tbm=isch&tbs=itp:lineart";
 
       }
     }

@@ -167,6 +167,12 @@
 
           window.location = "https://www.google.com/search?q="+this.title+"%20svg&tbm=isch&tbs=itp:lineart";
 
+          //https://www.google.com/search?as_st=y&tbm=isch&hl=en&as_q=&as_epq=star&as_oq=&as_eq=&cr=&as_sitesearch=&safe=images&tbs=itp:lineart,ift:svg
+
+          //build Programmable Search Engine
+          //https://developers.google.com/custom-search/v1/overview
+          //https://programmablesearchengine.google.com/cse/search/advanced?cx=e2aee65249e87b8b5
+
       }
     }
   }

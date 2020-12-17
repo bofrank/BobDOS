@@ -173,6 +173,9 @@
           //https://developers.google.com/custom-search/v1/overview
           //https://programmablesearchengine.google.com/cse/search/advanced?cx=e2aee65249e87b8b5
 
+          //bing search
+          //portal.azure.com
+
       }
     }
   }

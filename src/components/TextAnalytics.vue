@@ -175,6 +175,7 @@
 
           //bing search
           //portal.azure.com
+          //https://docs.microsoft.com/en-us/bing/search-apis/bing-image-search/tutorial/bing-image-search-single-page-app
 
       }
     }

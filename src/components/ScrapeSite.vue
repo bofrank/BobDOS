@@ -43,6 +43,7 @@
                 request({
                     method: 'GET',
                     //url: 'https://cors-anywhere.herokuapp.com/http://bofrank.com'
+                    //TODO: investigate heroku fail
                     url: 'https://cors-anywhere.herokuapp.com/'+address
                 }, (err, res, body) => {
 

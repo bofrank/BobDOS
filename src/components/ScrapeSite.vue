@@ -28,10 +28,14 @@
         },
         methods: {
             findSite: function() {
-                var address = "http://www." + this.randomString(3, 'abcdefghijklmnopqrstuvwxyz') + ".com";
+                //var address = "http://www." + this.randomString(3, 'abcdefghijklmnopqrstuvwxyz') + ".com";
                 //document.getElementById("randomURL").href = url;
                 //document.getElementById("randomURL").innerHTML = url;
-                this.getSiteData(address);
+                //this.getSiteData(address);
+                //this.getSiteData("http://lite.cnn.com/en");
+                this.getSiteData("https://en.wikipedia.org/wiki/Portal:Current_events");
+                //https://text.npr.org/
+                //RSS
             },
             randomString: function(length, chars) {
                 var result = '';
@@ -57,7 +61,7 @@
 
                     this.scrapings = title.text().substr(0, 5000);
 
-                    this.evaluateScrapings(this.scrapings);
+                    //this.evaluateScrapings(this.scrapings);
 
 
                 });

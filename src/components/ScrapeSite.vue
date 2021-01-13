@@ -28,12 +28,12 @@
         },
         methods: {
             findSite: function() {
-                //var address = "http://www." + this.randomString(3, 'abcdefghijklmnopqrstuvwxyz') + ".com";
+                var address = "http://www." + this.randomString(3, 'abcdefghijklmnopqrstuvwxyz') + ".com";
                 //document.getElementById("randomURL").href = url;
                 //document.getElementById("randomURL").innerHTML = url;
-                //this.getSiteData(address);
+                this.getSiteData(address);
                 //this.getSiteData("http://lite.cnn.com/en");
-                this.getSiteData("https://en.wikipedia.org/wiki/Portal:Current_events");
+                //this.getSiteData("https://en.wikipedia.org/wiki/Portal:Current_events");
                 //https://text.npr.org/
                 //RSS
             },

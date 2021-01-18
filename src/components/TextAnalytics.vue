@@ -25,6 +25,8 @@
     <div>
       Titles Generated
       <ul>
+        <li>Search in  1/12 - 1/18</li>
+        <li>William Withering New York City December 15</li>
         <li>Immobilien Luxembourg </li>
         <li>James J Dempsey Cambridge, Massachusetts now</li>
         <li>Marketing Talkin Saturday Night</li>

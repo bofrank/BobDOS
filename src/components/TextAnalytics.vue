@@ -25,15 +25,12 @@
     <div>
       Titles Generated
       <ul>
-<<<<<<< HEAD
         <li>Search in  1/12 - 1/18</li>
         <li>William Withering New York City December 15</li>
-=======
         <li>Tu proyecto Productos Spain</li>
         <li>Register  40 minutes ago</li>
         <li>Select Page in Uttar Pradesh now</li>
         <li>Tiger” Schulmann in Aš 35  years ago</li>
->>>>>>> origin/master
         <li>Immobilien Luxembourg </li>
         <li>James J Dempsey Cambridge, Massachusetts now</li>
         <li>Marketing Talkin Saturday Night</li>

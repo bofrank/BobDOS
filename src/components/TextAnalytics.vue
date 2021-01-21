@@ -25,6 +25,7 @@
     <div>
       Titles Generated
       <ul>
+        <li>Register  Thursday, January 21</li>
         <li>Benelux - Nederlands in United States THE WEEK</li>
         <li>Homeopen Germany</li>
         <li>Search in  1/12 - 1/18</li>

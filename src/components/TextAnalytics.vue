@@ -25,6 +25,7 @@
     <div>
       Titles Generated
       <ul>
+        <li>See /corsdemo for more info because getting site data is failing.</li>
         <li>Redwood Mendocino County, California</li>
         <li>George Cadle Price in Venezuela recently</li>
         <li>forty years Infrastructure</li>

@@ -25,7 +25,7 @@
     <div>
       Titles Generated
       <ul>
-        <li>mzy.com, jkx.com, hhl.com, cfr.com fail</li>
+        <li>mzy.com, jkx.com, hhl.com, cfr.com, oqa.com fail</li>
         <li>See /corsdemo for more info because getting site data is failing. returns a 403 https://cors-anywhere.herokuapp.com/http://www.wdo.com</li>
         <li>Redwood Mendocino County, California</li>
         <li>George Cadle Price in Venezuela recently</li>

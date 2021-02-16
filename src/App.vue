@@ -1,14 +1,18 @@
 <template>
   <div id="app">
     <div>
-        <scrape-site></scrape-site>
+        <animation-display></animation-display>
     </div>
+    <div>
+        <scrape-site></scrape-site>
+    </div>  
     <div>dataDisplay = {{dataDisplay}}</div>
   </div>
 </template>
 
 <script>
   import ScrapeSite from './components/ScrapeSite.vue'
+  import AnimationDisplay from './components/AnimationDisplay.vue'
 
 const request = require('request');
 const cheerio = require('cheerio');
@@ -24,7 +28,8 @@ export default {
     }
   },
   components: {
-    ScrapeSite
+    ScrapeSite,
+    AnimationDisplay
   },
   methods: {
     randomString: function(length, chars) {

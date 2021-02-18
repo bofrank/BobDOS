@@ -1,6 +1,12 @@
 <template>
   <div v-bind:style="{position:'relative',left:test+'px'}">
     This is the animation.
+    <button v-on:click="show = !show">
+      Toggle
+    </button>
+    <transition name="fade">
+      <p v-if="show">hello</p>
+    </transition>
   </div>
 </template>
 
@@ -9,6 +15,7 @@
         name: 'AnimationDisplay',
         data() {
             return {
+                show: true,
                 test: 100,
                 numFrames: 100,
                 r : 100

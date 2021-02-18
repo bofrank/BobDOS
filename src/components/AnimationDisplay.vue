@@ -1,5 +1,5 @@
 <template>
-  <div v-bind:style="{position:'relative',left:test+'px'}">
+  <div class="particle" v-bind:style="{position:'relative',left:test+'px'}">
     This is the animation.
     <button v-on:click="show = !show">
       Toggle
@@ -16,7 +16,7 @@
         data() {
             return {
                 show: true,
-                test: 100,
+                test: 1000,
                 numFrames: 100,
                 r : 100
                 //x : width/2 + r*cos(TWO_PI*t),
@@ -28,3 +28,19 @@
         }
     }
 </script>
+
+<style> 
+  .particle {
+    width: 100px;
+    height: 100px;
+    background: #92D0B1;
+    position: relative;
+    animation: mymove 3s;
+    animation-iteration-count: 3;
+  }
+
+  @keyframes mymove {
+    from {left: 0px;}
+    to {left: 200px;}
+  }
+</style>

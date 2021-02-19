@@ -36,7 +36,8 @@
     background: #92D0B1;
     position: relative;
     animation: mymove 3s;
-    animation-iteration-count: 3;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
   }
 
   @keyframes mymove {

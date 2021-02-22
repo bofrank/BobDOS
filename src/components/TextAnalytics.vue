@@ -25,7 +25,7 @@
     <div>
       Titles Generated
       <ul>
-        <li>403 on fkj.com, uww.com, hcb.com, qjz.com, gfk.com</li>
+        <li>403 on fkj.com, uww.com, hcb.com, qjz.com, gfk.com, fyy.com</li>
         <li>mzy.com, jkx.com, hhl.com, cfr.com, oqa.com, edx.com, irt.com, bfl.com, mkt.com fail</li>
         <li>See /corsdemo for more info because getting site data is failing. returns a 403 https://cors-anywhere.herokuapp.com/http://www.wdo.com</li>
         <li>Redwood Mendocino County, California</li>

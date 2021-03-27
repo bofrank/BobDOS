@@ -25,7 +25,7 @@
     <div>
       Titles Generated
       <ul>
-        <li>403 on fkj.com, uww.com, hcb.com, qjz.com, gfk.com, fyy.com, eqb.com, htv.com, kom.com, plf.com, wbn.com, llu.com, zor.com, ilt.com, pub.com, fsb.com, pgw.com, ttk.com, ltn.com, rek.com, uku.com, ine.com, wig.com, awg.com, lyt.com, vqa.com, kzm.com, ati.com, emq.com, rcr.com, jfx.com, net.com, jqv.com, ptg.com, pgx.com, srv.com</li>
+        <li>403 on fkj.com, uww.com, hcb.com, qjz.com, gfk.com, fyy.com, eqb.com, htv.com, kom.com, plf.com, wbn.com, llu.com, zor.com, ilt.com, pub.com, fsb.com, pgw.com, ttk.com, ltn.com, rek.com, uku.com, ine.com, wig.com, awg.com, lyt.com, vqa.com, kzm.com, ati.com, emq.com, rcr.com, jfx.com, net.com, jqv.com, ptg.com, pgx.com, srv.com, uek.com</li>
         <li>mzy.com, jkx.com, hhl.com, cfr.com, oqa.com, edx.com, irt.com, bfl.com, mkt.com, tzz.com, ajk.com fail</li>
         <li>See /corsdemo for more info because getting site data is failing. returns a 403 https://cors-anywhere.herokuapp.com/http://www.wdo.com</li>
         <li>Redwood Mendocino County, California</li>

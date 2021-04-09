@@ -25,6 +25,20 @@
     <div>
       Titles Generated
       <ul>
+
+        <li>
+          <p>
+            If possible, try to avoid the need for a proxy at all. CORS Anywhere works by combining proxy functionality with CORS. You may not need proxy functionality, if the web service that you are trying to access already supports CORS. This is the preferred solution because it is faster and more reliable. For development, you can also consider the use of browser extensions that automatically enables CORS for certain websites.
+          </p>
+          <p>
+            If your use of CORS Anywhere is infrequent, then the exception from step 3 above will allow you to continue as before. The only difference is that you need to explicitly opt in before access is temporarily allowed. If you'd like to not have these restrictions, then you should self-host CORS Anywhere.
+          </p>
+          <p>
+            For an example of self-hosting, see https://github.com/Rob--W/cors-anywhere#demo-server . There are also many questions and answers about hosting on the issue tracker here (https://github.com/Rob--W/cors-anywhere/issues). If you have questions, please search for existing issues first before opening a new issue.
+          </p>
+        </li>
+
+        <li>Redwood Mendocino County, California</li>
         <li>403 on fkj.com, uww.com, hcb.com, qjz.com, gfk.com, fyy.com, eqb.com, htv.com, kom.com, plf.com, wbn.com, llu.com, zor.com, ilt.com, pub.com, fsb.com, pgw.com, ttk.com, ltn.com, rek.com, uku.com, ine.com, wig.com, awg.com, lyt.com, vqa.com, kzm.com, ati.com, emq.com, rcr.com, jfx.com, net.com, jqv.com, ptg.com, pgx.com, srv.com, uek.com, mzk.com, era.com, oxu.com, ltq.com, ezw.com, nrx.com, ysh.com, mna.com, rmx.com, nxw.com, euw.com</li>
         <li>mzy.com, jkx.com, hhl.com, cfr.com, oqa.com, edx.com, irt.com, bfl.com, mkt.com, tzz.com, ajk.com fail</li>
         <li>See /corsdemo for more info because getting site data is failing. returns a 403 https://cors-anywhere.herokuapp.com/http://www.wdo.com</li>

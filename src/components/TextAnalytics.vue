@@ -38,7 +38,7 @@
             For an example of self-hosting, see https://github.com/Rob--W/cors-anywhere#demo-server . There are also many questions and answers about hosting on the issue tracker here (https://github.com/Rob--W/cors-anywhere/issues). If you have questions, please search for existing issues first before opening a new issue.
           </p>
         </li>
-        <li>403 on cgb.com, qjs.com, fjw.com, hde.com,nwl.com, xxm.com, gig.com, yrf.com</li>
+        <li>403 on cgb.com, qjs.com, fjw.com, hde.com,nwl.com, xxm.com, gig.com, yrf.com, kmn.com</li>
         <li>1988 New York City</li>
         <li>Colleges in Providence, Rhode Island Now</li>
         <li>Redwood Mendocino County, California</li>

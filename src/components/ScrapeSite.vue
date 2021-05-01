@@ -44,6 +44,21 @@
             },
             getSiteData: function(address) {
 
+                console.log("use fetch because request.js is deprecated and the get the body prop value");
+
+                const settings = {
+                    method: 'GET',
+                    headers: {
+                        'Accept': 'image/jpeg'
+                    },
+                    mode: 'no-cors',
+                    cache: 'default'
+                };
+
+                fetch('http://www.kor.com',settings)
+                    .then(response => response.body)
+                    .then(data => console.log(data));
+/*
                 request({
                     method: 'GET',
                     //url: 'https://cors-anywhere.herokuapp.com/http://bofrank.com'
@@ -65,7 +80,7 @@
 
 
                 });
-
+*/
             },
             evaluateScrapings: function(html){
                 //if the site is useless then find a different site

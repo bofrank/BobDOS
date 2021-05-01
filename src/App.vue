@@ -38,6 +38,9 @@ export default {
         return result;
     },
     getData: function(){
+      console.log("use fetch");
+      //replace with builtin Request interface of the FetchAPI.
+      /*
       request('https://cors-anywhere.herokuapp.com/http://bofrank.com', (error, response, html) => {
         if (!error && response.statusCode == 200) {
             const $ = cheerio.load(html);
@@ -45,8 +48,8 @@ export default {
             let dataText = siteHeading.text();
             this.textAnalytics(dataText);
         }
-      }
-    )},
+      }*/
+    },
     textAnalytics: function(dataText){
 
       let scrapings = dataText;

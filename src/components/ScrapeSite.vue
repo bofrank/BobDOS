@@ -49,7 +49,7 @@
                 const settings = {
                     method: 'GET',
                     headers: {
-                        'Accept': 'image/jpeg'
+                        'Accept': '*'
                     },
                     mode: 'no-cors',
                     cache: 'default'

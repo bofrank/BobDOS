@@ -49,7 +49,7 @@
                 const settings = {
                     method: 'GET',
                     headers: {
-                        'Accept': 'xhtml'
+                        'Accept': 'text/html'
                     },
                     mode: 'no-cors',
                     cache: 'default'

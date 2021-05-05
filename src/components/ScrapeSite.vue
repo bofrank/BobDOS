@@ -55,7 +55,7 @@
                     cache: 'default'
                 };
 
-                fetch('http://www.kor.com',settings)
+                fetch('http://www.bofrank.com',settings)
                     .then(response => response.body)
                     .then(data => console.log(data));
 /*

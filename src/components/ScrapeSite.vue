@@ -50,7 +50,7 @@
                     method: 'GET',
                     headers: {
                         'Accept': '*/*',
-                        'Content-Type': 'text/plain'
+                        'Content-Type': 'html'
                     },
                     mode: 'no-cors',
                     cache: 'default'

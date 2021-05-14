@@ -49,8 +49,6 @@
                 const settings = {
                     method: 'GET',
                     headers: {
-                        'Accept': '*/*',
-                        'Content-Type': 'html'
                     },
                     mode: 'no-cors',
                     cache: 'default'

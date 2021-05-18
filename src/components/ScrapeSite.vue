@@ -48,11 +48,10 @@
 
                 const settings = {
                     method: 'GET',
-                    headers: {
-                        'Content-Type': 'text/html'
-                    },
                     cache: 'default'
                 };
+
+                /* put in .htaccess Access-Control-Allow-Origin: * */
 
                 fetch('http://www.bofrank.com',settings)
                     .then(response => response.body)

@@ -54,6 +54,7 @@
 
                 /* put in .htaccess Access-Control-Allow-Origin: * */
                 /* on godaddy */
+                /* https://www.godaddy.com/garage/htaccess-tutorial-and-cheat-sheet/ */
                 /* refer to headers option https://oxylabs.io/blog/5-key-http-headers-for-web-scraping#link-accept */
 
                 fetch('http://www.bofrank.com',settings)

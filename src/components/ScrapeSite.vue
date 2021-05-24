@@ -87,6 +87,7 @@
             evaluateScrapings: function(html){
                 //if the site is useless then find a different site
                 //TODO: put useless site in db to avoid next time
+                //use ML
                 if(html.length < 1000){
                     this.findSite();
                 }

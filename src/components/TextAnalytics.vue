@@ -165,7 +165,7 @@
           //process in blender with Python
           //post to cgtrader https://www.cgtrader.com/profile/upload/model
           //get stats https://www.cgtrader.com/profile/analytics
-          //runway ML
+          //Runway ML
           //Azure RL
           //Azure AIoT
           //Azure Computer Vision

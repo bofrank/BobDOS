@@ -38,7 +38,7 @@ export default {
         return result;
     },
     getData: function(){
-      console.log("use fetch");
+      //console.log("use fetch");
       //replace with builtin Request interface of the FetchAPI.
       /*
       request('https://cors-anywhere.herokuapp.com/http://bofrank.com', (error, response, html) => {

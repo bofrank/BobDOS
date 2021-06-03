@@ -1,5 +1,8 @@
 # BobDOS: ArtIntelligence
 
+## Frameworks used
+Vue
+
 ## Project setup
 ```
 npm install

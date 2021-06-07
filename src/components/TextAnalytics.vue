@@ -29,6 +29,7 @@
         <li>
           <p>
             https://github.com/Rob--W/cors-anywhere/issues/301
+            The follwoing copied from the website:
             If possible, try to avoid the need for a proxy at all. CORS Anywhere works by combining proxy functionality with CORS. You may not need proxy functionality, if the web service that you are trying to access already supports CORS. This is the preferred solution because it is faster and more reliable. For development, you can also consider the use of browser extensions that automatically enables CORS for certain websites.
           </p>
           <p>

@@ -25,8 +25,11 @@
     <div>
       Titles Generated
       <ul>
-
-        <li>
+      <li>
+          <p>
+              understand solution here:
+              /course/100-days-of-code-web-development-bootcamp/learn/lecture/28193430?isDefaultPlaying=#overview
+          </p>
           <p>
             https://github.com/Rob--W/cors-anywhere/issues/301
             The follwoing copied from the website:

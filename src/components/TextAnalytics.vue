@@ -161,6 +161,9 @@
       constructTitle: function(){
 
           //TODO:
+          //get data from bofrank.com
+          //send svg to blender
+          // *****
           //put key and endpoint in .env
           //use bing image search
           //get image (prioritize figures) from drawing

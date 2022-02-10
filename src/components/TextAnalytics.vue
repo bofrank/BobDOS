@@ -161,6 +161,67 @@
       constructTitle: function(){
 
           //TODO:
+// use the following JSON that was created in cosmos db gremlin API
+/*
+
+[
+  {
+    "image": [
+      "http://bofrank.com/RV/symbol-011.svg"
+    ],
+    "poem": [
+      "Ants stream like red monks lining up to collect sweet from whatever heat rises and from everything tongue-pretty with nectar in winter’s slip into warming."
+    ],
+    "link": [
+      "apple"
+    ],
+    "name": [
+      "Weather Station on Top of a Mountain"
+    ]
+  },
+  {
+    "image": [
+      "http://bofrank.com/RV/symbol-015.svg"
+    ],
+    "poem": [
+      "Summits bare; glaciers melt back. We can no longer choose ice over fire, disrobe, fold our rags, kneel naked, and be assured."
+    ],
+    "link": [
+      "apple"
+    ],
+    "name": [
+      "Snow Thawing on Ground Moderate"
+    ]
+  },
+  {
+    "name": [
+      "Rain Violent"
+    ],
+    "image": [
+      "http://bofrank.com/RV/symbol-063.svg"
+    ],
+    "poem": [
+      "They on the shore are not us. In the rain, they set their boats on fire. Wood ignites; the plastics smoke, black and acrid. To slake thirst, they open their mouths, faces up."
+    ]
+  },
+  {
+    "name": [
+      "Rain Slight"
+    ],
+    "image": [
+      "http://bofrank.com/RV/symbol-009.svg"
+    ],
+    "poem": [
+      "First we take Manhattan, then Berlin, maybe Bangkok or Dubai. We infect you; we swarming, our genes a kaleidoscope twisting faster than your magnifying eye."
+    ]
+  }
+]
+
+
+*/
+
+
+
           //put key and endpoint in .env
           //use bing image search
           //get image (prioritize figures) from drawing

@@ -161,6 +161,7 @@
       constructTitle: function(){
 
           //TODO:
+
 // use the following JSON that was created in cosmos db gremlin API
 /*
 
@@ -221,6 +222,11 @@
 */
 
 
+
+
+          //get data from bofrank.com
+          //send svg to blender
+          // *****
 
           //put key and endpoint in .env
           //use bing image search

@@ -167,6 +167,334 @@
 
 [
   {
+    "id": "9b02a887-0b6a-45a1-ba48-2b356be4896b",
+    "label": "Pica serica",
+    "type": "vertex",
+    "properties": {
+      "name": [
+        {
+          "id": "9b02a887-0b6a-45a1-ba48-2b356be4896b|name",
+          "value": "Pica serica"
+        }
+      ],
+      "lat": [
+        {
+          "id": "ed618319-9e9a-4cde-b541-d2991afbc5af",
+          "value": 37.65958
+        }
+      ],
+      "lon": [
+        {
+          "id": "d0018bea-ca77-4165-808a-ef7ba7e7e3da",
+          "value": 127.246811
+        }
+      ],
+      "date": [
+        {
+          "id": "d1b78e31-fa38-404b-b182-81c5f99a72be",
+          "value": 202102081717
+        }
+      ],
+      "image": [
+        {
+          "id": "584c5770-44ea-4091-b496-6e71e8e8a8b1",
+          "value": "https://inaturalist-open-data.s3.amazonaws.com/photos/112421338/large.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "9028b7ed-fdda-42ac-9109-342ffc7e4570",
+    "label": "Sitta europa ssp. amurensis",
+    "type": "vertex",
+    "properties": {
+      "name": [
+        {
+          "id": "9028b7ed-fdda-42ac-9109-342ffc7e4570|name",
+          "value": "Sitta europa ssp. amurensis"
+        }
+      ],
+      "lat": [
+        {
+          "id": "e8eee59b-57a0-4060-a29c-6f331c73a973",
+          "value": 37.680168
+        }
+      ],
+      "lon": [
+        {
+          "id": "925b7815-a218-427e-8f94-d497b0877f5d",
+          "value": 127.27332
+        }
+      ],
+      "date": [
+        {
+          "id": "3a51bfec-902d-427f-a9d2-375bfeb154c7",
+          "value": 202101041251
+        }
+      ],
+      "image": [
+        {
+          "id": "ae6efbcd-3aa4-4294-b5cb-09dee157fc16",
+          "value": "https://inaturalist-open-data.s3.amazonaws.com/photos/109181525/large.jpeg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2852e662-a63f-449c-be0e-31cfc5aabcb1",
+    "label": "Ardea cinerea",
+    "type": "vertex",
+    "properties": {
+      "name": [
+        {
+          "id": "2852e662-a63f-449c-be0e-31cfc5aabcb1|name",
+          "value": "Ardea cinerea"
+        }
+      ],
+      "lat": [
+        {
+          "id": "51a20993-c26e-491e-810b-26941ee5a01c",
+          "value": 37.652001
+        }
+      ],
+      "lon": [
+        {
+          "id": "214d7d36-3954-4800-af97-843666376f7d",
+          "value": 127.233753
+        }
+      ],
+      "date": [
+        {
+          "id": "b681c3b5-4e9d-406e-ab94-27a4743722f5",
+          "value": 202110201343
+        }
+      ],
+      "image": [
+        {
+          "id": "1464d528-6084-4bd2-9974-f752d61c65a1",
+          "value": "https://inaturalist-open-data.s3.amazonaws.com/photos/165268963/large.jpeg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "c1594035-982e-41e6-8850-ea87a90b0911",
+    "label": "Ardea alba",
+    "type": "vertex",
+    "properties": {
+      "name": [
+        {
+          "id": "c1594035-982e-41e6-8850-ea87a90b0911|name",
+          "value": "Ardea alba"
+        }
+      ],
+      "lat": [
+        {
+          "id": "aa9a75bb-ca8a-4394-8491-b19e95a866e0",
+          "value": 37.661209
+        }
+      ],
+      "lon": [
+        {
+          "id": "acf4d30c-4444-45a1-b0d5-f087085a6685",
+          "value": 127.248132
+        }
+      ],
+      "date": [
+        {
+          "id": "72c0536a-eabd-472d-b559-0b8974fe36fa",
+          "value": 20220130
+        }
+      ],
+      "image": [
+        {
+          "id": "df5b46d5-4558-4e1c-a82e-0bba03f02073",
+          "value": "https://inaturalist-open-data.s3.amazonaws.com/photos/177656148/original.jpeg"
+        }
+      ]
+    }
+  }
+]
+
+
+[
+  {
+    "id": "ece0d3c9-6df5-445b-91c1-2ffaabecdee3",
+    "label": "20211223",
+    "type": "vertex",
+    "properties": {
+      "age": [
+        {
+          "id": "46a47409-6425-41eb-9d1d-d87780e7e175",
+          "value": 23
+        }
+      ],
+      "location": [
+        {
+          "id": "a007046b-8a2c-4e80-9fb7-c09c200a6dc4",
+          "value": "NYC"
+        }
+      ],
+      "activity": [
+        {
+          "id": "cd1eafd9-d572-4e35-a6fd-eca24fba03cb",
+          "value": "walking home from work"
+        }
+      ],
+      "crime": [
+        {
+          "id": "a23e1b87-ff47-4f34-8546-3a7d7e0ec3bf",
+          "value": "rape"
+        }
+      ],
+      "gender": [
+        {
+          "id": "24566b40-8810-4b8e-bd2b-d205d90cb8c9",
+          "value": "woman"
+        }
+      ],
+      "date": [
+        {
+          "id": "ece0d3c9-6df5-445b-91c1-2ffaabecdee3|date",
+          "value": 20211223
+        }
+      ]
+    }
+  },
+  {
+    "id": "1e3176a0-9070-4d56-a65b-9771b571ba58",
+    "label": "20211217",
+    "type": "vertex",
+    "properties": {
+      "age": [
+        {
+          "id": "8be0ecec-9803-4156-9459-861ac6b5d0a0",
+          "value": 81
+        }
+      ],
+      "gender": [
+        {
+          "id": "ed5a6e7a-9a68-4463-a7eb-11c8bfec7386",
+          "value": "man"
+        }
+      ],
+      "location": [
+        {
+          "id": "073bc8e2-7660-4e53-b284-235a969f16a3",
+          "value": "San Diego"
+        }
+      ],
+      "activity": [
+        {
+          "id": "e341bab9-ff52-4aa8-ada3-4da38e3afea0",
+          "value": "walking"
+        }
+      ],
+      "crime": [
+        {
+          "id": "62203137-a25c-4784-a04e-68e8dcfb89aa",
+          "value": "assault"
+        }
+      ],
+      "date": [
+        {
+          "id": "1e3176a0-9070-4d56-a65b-9771b571ba58|date",
+          "value": 20211217
+        }
+      ]
+    }
+  },
+  {
+    "id": "20945840-b908-49b1-ba9e-d1fa02990bc3",
+    "label": "20211212",
+    "type": "vertex",
+    "properties": {
+      "date": [
+        {
+          "id": "20945840-b908-49b1-ba9e-d1fa02990bc3|date",
+          "value": 20211212
+        }
+      ],
+      "age": [
+        {
+          "id": "4757370e-ea8e-44c4-9d38-ba39c83c3368",
+          "value": 92
+        }
+      ],
+      "gender": [
+        {
+          "id": "68430664-6b40-497f-80d7-f1b8b96158ad",
+          "value": "man"
+        }
+      ],
+      "location": [
+        {
+          "id": "199ed0d1-53d2-4ac8-a405-53366133badf",
+          "value": "Boston"
+        }
+      ],
+      "activity": [
+        {
+          "id": "8d26aff1-f661-48f1-940b-3896fcb40d5d",
+          "value": "waiting for bus"
+        }
+      ],
+      "crime": [
+        {
+          "id": "23241080-09c9-4f1f-9cb0-f08fe9b96f52",
+          "value": "assault"
+        }
+      ]
+    }
+  },
+  {
+    "id": "1197f05f-87a7-4a6c-85aa-ef2e06d36b60",
+    "label": "20220129",
+    "type": "vertex",
+    "properties": {
+      "age": [
+        {
+          "id": "7389221b-30c7-4589-aeaf-ee4c93cedacb",
+          "value": 66
+        }
+      ],
+      "gender": [
+        {
+          "id": "aa676e40-495a-42f9-8c2a-e7b22eeef0f9",
+          "value": "man"
+        }
+      ],
+      "location": [
+        {
+          "id": "6e152bb7-d595-4bc5-9f9b-dcba19e5474b",
+          "value": "NYC"
+        }
+      ],
+      "activity": [
+        {
+          "id": "90c36644-3f3a-4d03-8dd4-0db260925852",
+          "value": "working in a store"
+        }
+      ],
+      "crime": [
+        {
+          "id": "f681c047-99b6-48f3-a3f6-c9863cc14965",
+          "value": "assault"
+        }
+      ],
+      "date": [
+        {
+          "id": "1197f05f-87a7-4a6c-85aa-ef2e06d36b60|date",
+          "value": 20220129
+        }
+      ]
+    }
+  }
+]
+
+
+[
+  {
     "image": [
       "http://bofrank.com/RV/symbol-011.svg"
     ],

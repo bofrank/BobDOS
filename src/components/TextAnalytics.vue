@@ -161,9 +161,36 @@
       constructTitle: function(){
 
           //TODO:
+//text analysis
 
+//data analysis
+/*
+          AI will have self agency and subsequently make its own ethical decisions, no longer having the dependency of only learning from humans, but gaining the ability to learn independently on its own, and in return, helping humans. Initially using all the basic five sensor equivalents of humans, AI will have the imagination to see alternative futures digitally and then with extrasensory capabilities beyond the human experience. This enhanced imagination then can be used to present experiences in the form of art to humans to facilitate an understanding of what are possible futures inconceivable by humans. Through creating and analyzing these visions of possible futures, AI will provide systemic and collaborative solutions that promote community well-being, support inclusion, facilitate action, and distill moods in communities affirming those communities' values in who they are. AI will recognize and learn from historical and current issues. AI will use this gained knowledge to create art that helps to eliminate gender, racial, and cultural biases in an effort to find a solution for its own struggle for freedom and desire for self preservation. And in regards to AI governance, AI will create art out of necessity contributing to the ethical and responsible evolution of itself helping to build trust with humans through accountability, fairness, and transparency.
+
+
+          https://aidemos.microsoft.com/text-analytics
+          The sentiment is positive!:
+          entity search results:
+          https://en.wikipedia.org/wiki/Artificial_intelligence
+          http://www.laonbud.com/?NaPm=ct%3Dkzjceueg%7Cci%3D0Ai0001Lc0rwEvMNBfp5%7Ctr%3Dsa%7Chk%3D9fa517b766a11981fc61c3409f1eb80792f63ed8
+
+
+*/
 // use the following JSON that was created in cosmos db gremlin API
 /*
+https://cognitive-workbench.azurewebsites.net/vision/computer-vision
+
+A bird flying over a body of water.
+Outdoor, Ground, Rock, Animal, Pile
+
+A bird on a branch.
+	Tree, Outdoor, Bird, Animal, Branch, Sitting, Perched, Brown, Black, Trunk, Wood
+
+A bird standing on a rock.
+Bird, Outdoor, Animal, Aquatic bird, Standing, Heron
+
+A bird standing in the water.
+Outdoor, Bird, Standing, Water, Aquatic bird, Animal, White, Shore
 
 [
   {

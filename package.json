@@ -12,7 +12,7 @@
     "cheerio": "^1.0.0-rc.12",
     "core-js": "^2.6.5",
     "glob-parent": "^6.0.1",
-    "is-svg": "^4.3.1",
+    "is-svg": "^4.4.0",
     "normalize-url": "^6.0.1",
     "postcss": "^8.3.5",
     "request": "^2.88.2",

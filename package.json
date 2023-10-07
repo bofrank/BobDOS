@@ -14,7 +14,7 @@
     "glob-parent": "^6.0.1",
     "is-svg": "^4.4.0",
     "normalize-url": "^6.0.1",
-    "postcss": "^8.3.5",
+    "postcss": "^8.4.31",
     "request": "^2.88.2",
     "vue": "^2.6.10",
     "ws": "^7.4.6"

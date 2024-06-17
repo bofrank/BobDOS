@@ -17,7 +17,7 @@
     "postcss": "^8.4.31",
     "request": "^2.88.2",
     "vue": "^2.6.10",
-    "ws": "^7.4.6"
+    "ws": "^7.5.10"
   },
   "devDependencies": {
     "@vue/cli-plugin-babel": "^5.0.8",

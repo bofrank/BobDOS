@@ -39,7 +39,7 @@ I do. I think—I don't want to say “prompt engineer”—but I think it's goi
 In the sense that if you're an architect building a bridge, at some point guys were down there welding beams together.
 But now you're dragging things around in AutoCAD and assembling from big pre-formed sections.
 And I assume that's what programming will be like.
-You won't be in there throwing individual lines of code around—you'll be moving components and interfaces and describing to the AI what those interactions should be and letting it build the components.
+You will not be in there throwing individual lines of code around, you'll be moving components and interfaces and describing to the AI what those interactions should be and letting it build the components.
 But I think we're still quite a ways from it being able to whole-cloth generate.
 You can't say, “Give me a Linux kernel that's compatible with Linux.”
 One day we'll be able to and it'll crank it out, but we're not there yet.

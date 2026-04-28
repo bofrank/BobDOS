@@ -1,19 +1,15 @@
-Product first.
-17:56
+Product Manager
+
 If you lead product, pull your UI spec
-17:59
 inside codecs. GPT image 2 is native in
 GPT-Image 2 vs. Claude Design
-18:02
 that environment, which means a PM
-18:03
 describing a new feature in natural
-18:05
 language can render the mockup and hand
-18:06
 the artifact to a coding agent without
-18:08
-crossing a team boundary. The design
+crossing a team boundary.
+
+The design
 18:10
 handoff becomes just a compile step,
 18:12

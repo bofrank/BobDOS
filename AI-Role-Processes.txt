@@ -9,33 +9,23 @@ language can render the mockup and hand
 the artifact to a coding agent without
 crossing a team boundary.
 
-The design
-18:10
-handoff becomes just a compile step,
-18:12
+The design handoff becomes just a compile step,
 right? And so the team with the best
-18:13
 intent starts to win there. If you lead
-18:15
 design, you should be repositioning your
-18:17
 team, right? briefs, brand systems, QA,
-18:20
 those are all much more important than
-18:21
 they were. And the first draft execution
-18:23
 is a whole lot less important than it
-18:25
 was. So the work that grows in value is
-18:27
 the ability to communicate craft through
-18:29
-specificity. Your highest leverage
-18:31
+specificity. 
+
+Your highest leverage
 designer is the one who can write a
-18:33
-great brief. Now, in most teams, that's
+great brief. 
+
+Now, in most teams, that's
 18:35
 not necessarily the same person up for
 18:37

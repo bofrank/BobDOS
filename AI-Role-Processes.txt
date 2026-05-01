@@ -31,22 +31,16 @@ promotion, right? And that's a tough
 conversation. 
 
 If you lead engineering,
-18:40
 treat GPT image 2 as an agent callable
-18:42
 primitive, not a designer replacement.
-18:44
 Your harnesses can now invoke it as a
-18:46
 sub routine. Think text plus image
-18:48
 outputs for bug reports with visual
-18:50
 reproductions or poll request reviews or
-18:52
 incident postmortems with annotated
-18:54
-screenshots. And token-based pricing
+screenshots. 
+
+And token-based pricing
 18:56
 reframes the economics from per image to
 18:58

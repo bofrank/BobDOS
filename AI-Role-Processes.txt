@@ -26,12 +26,11 @@ designer is the one who can write a
 great brief. 
 
 Now, in most teams, that's
-18:35
 not necessarily the same person up for
-18:37
 promotion, right? And that's a tough
-18:38
-conversation. If you lead engineering,
+conversation. 
+
+If you lead engineering,
 18:40
 treat GPT image 2 as an agent callable
 18:42

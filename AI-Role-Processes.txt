@@ -41,14 +41,12 @@ incident postmortems with annotated
 screenshots. 
 
 And token-based pricing
-18:56
 reframes the economics from per image to
-18:58
 per unit of reasoning encoded. And the
-19:01
 unit is often cheaper than you would
-19:02
-expect. And if you lead marketing or
+expect. 
+
+And if you lead marketing or
 19:04
 communications, please, please, please
 19:06

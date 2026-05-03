@@ -47,24 +47,17 @@ unit is often cheaper than you would
 expect. 
 
 And if you lead marketing or
-19:04
 communications, please, please, please
-19:06
 stop sending master creative to
-19:07
 localization vendors for Japanese,
-19:09
 Korean, Hindi, and Bengali first drafts,
-19:11
 at least for the draft, right? The
-19:13
 multilingual rendering is now good
-19:14
 enough that the first pass compresses
-19:16
 from a week of vendor work to just a
-19:19
-couple of minutes of prompting. But
+couple of minutes of prompting. 
+
+But
 19:21
 rebuild your brief template. Right?
 19:22

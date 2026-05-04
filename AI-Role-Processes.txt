@@ -57,29 +57,19 @@ enough that the first pass compresses
 from a week of vendor work to just a
 couple of minutes of prompting. 
 
-But
-19:21
-rebuild your brief template. Right?
-19:22
+But rebuild your brief template. Right?
 Thinking mode wants pros. You need
-19:24
 explicit constraints, reference assets,
-19:26
 typography rules, brand system context.
-19:29
 Teams that already write briefs that way
-19:31
 are going to are going to win really
-19:32
 quickly. Teams that still write short
-19:34
 bullet point briefs with scattered
-19:36
 attachments will end up blaming this
-19:38
 model for output that they they couldn't
-19:40
-control, and it's their problem. If
+control, and it's their problem. 
+
+If
 19:41
 you're a founder or a solo operator,
 19:43

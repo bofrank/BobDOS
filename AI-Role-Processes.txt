@@ -106,42 +106,26 @@ red team exercise now, right? Produce
 forgeries across those categories. Put
 them through your checks. The ones that
 pass are describing the gaps you have in
-the system. Prioritize remediation by
-20:47
+the system. 
+
+Prioritize remediation by
 how much money sits behind those
-20:49
 different controls and risks. Right? And
-20:51
 by the way, if you're like, there's no
-20:53
 way to actually protect against this.
-20:55
 That's just not true. We've had physical
-20:57
 proof certification as a way of
-21:00
 validating receipts, as a way of
-21:02
 validating identity for years and years
-21:04
 and years now. There are alternatives
-21:07
 that don't just depend on cheap digital
-21:09
 and it's going to be up to us to start
-21:11
 to think about new chains of
-21:12
 verification and innovate on them.
-21:14
 That's a massive opportunity right now.
-21:15
 There's probably a unicorn company
-21:17
 sitting at the image verification layer
-21:21
 that's just waiting to happen because
-21:22
 everybody's going to need it. 
 
 Now, if

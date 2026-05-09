@@ -95,29 +95,17 @@ of your campaigns, all of your pitches.
 
 Now, if you run trust or risk or legal
 or content moderation, your evidence
-20:20
 baseline just got absolutely slammed.
-20:23
 Anyone with a free chat GPT account can
-20:25
 produce convincing forgeries from a
-20:27
 single prompt. Expense receipts, slack
-20:29
 screenshots, manipulated IDs, you get
-20:31
 the idea. Content credentials don't
-20:33
 survive a screenshot and a recrop. Run a
-20:36
 red team exercise now, right? Produce
-20:39
 forgeries across those categories. Put
-20:40
 them through your checks. The ones that
-20:42
 pass are describing the gaps you have in
-20:45
 the system. Prioritize remediation by
 20:47
 how much money sits behind those
@@ -154,7 +142,9 @@ sitting at the image verification layer
 21:21
 that's just waiting to happen because
 21:22
-everybody's going to need it. Now, if
+everybody's going to need it. 
+
+Now, if
 21:24
 you're an enterprise AI buyer or a CIO,
 21:26

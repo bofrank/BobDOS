@@ -148,19 +148,15 @@ about how you can renegotiate some of
 those deals. 
 
 So, here's where this lands
-21:57
 overall. For the last couple years, the
-21:58
 bottleneck on image generation was skill
 Role-by-Role Breakdown
-22:00
 at the model level. what you could coax
-22:03
 out of it, how well you could describe a
-22:04
 style, how patient you were with
-22:06
-iteration. That ceiling is gone. The new
+iteration. That ceiling is gone. 
+
+The new
 22:08
 ceiling is specification. Your leverage
 22:12

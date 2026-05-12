@@ -156,21 +156,15 @@ out of it, how well you could describe a
 style, how patient you were with
 iteration. That ceiling is gone. 
 
-The new
-22:08
-ceiling is specification. Your leverage
-22:12
+The new ceiling is specification. Your leverage
 now depends on how precisely you can
-22:14
 describe the layout, the typography
-22:16
 hierarchy, the text content, the
-22:18
 constraints, the reference material, the
-22:19
 audience, the format. That's closer to
-22:21
-writing a brief than a prompt. And it's
+writing a brief than a prompt. 
+
+And it's
 22:22
 the same shift textbased reasoning
 22:25

@@ -165,7 +165,6 @@ audience, the format. That's closer to
 writing a brief than a prompt. 
 
 And it's
-22:22
 the same shift textbased reasoning
 22:25
 models forced on knowledge work a year

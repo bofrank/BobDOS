@@ -166,7 +166,6 @@ writing a brief than a prompt.
 
 And it's
 the same shift textbased reasoning
-22:25
 models forced on knowledge work a year
 22:27
 ago. The practitioners who will start to

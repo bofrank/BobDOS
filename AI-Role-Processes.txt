@@ -171,7 +171,6 @@ ago. The practitioners who will start to
 really grow here are the ones who
 already think in specs, right? Who
 already think in terms of clarity of
-22:34
 intent. They're not going to be
 22:36
 surprised because if you can clarify

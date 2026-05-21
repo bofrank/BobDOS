@@ -173,7 +173,6 @@ already think in specs, right? Who
 already think in terms of clarity of
 intent. They're not going to be
 surprised because if you can clarify
-22:39
 what you mean, you can get an entirely
 22:42
 new ceiling on what you can design and

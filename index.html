@@ -5,25 +5,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="With self agency, this creates art.">
+    <meta property="og:title" content="BobDOS: Art Intelligence">
+    <meta property="og:description" content="With self agency, this creates art.">
     <title>BobDOS: Art Intelligence</title>
-    <meta name="description" content="With self agency, this creates art." />
-    <script src="https://cdn.jsdelivr.net/npm/vue"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #app {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            max-width: 500px;
+        }
+        
+        h1 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 2px solid #667eea;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus {
+            outline: none;
+            border-color: #764ba2;
+        }
+        
+        p {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.6;
+        }
+    </style>
 </head>
 
 <body>
     <div id="app">
-        <input type="text" v-model="name">
-        <p>{{name}} 안녕하세요! <br /> 환영합니다!</p>
+        <h1>Art Intelligence</h1>
+        <label for="userName">Enter your name:</label>
+        <input type="text" id="userName" v-model="name" placeholder="Type your name...">
+        <p>{{ name }} 안녕하세요! <br /> 환영합니다!</p>
     </div>
+    
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
     <script>
-        new Vue({
-            el: '#app',
+        const { createApp } = Vue;
+        
+        createApp({
             data() {
                 return {
                     name: 'Test'
                 }
             }
-        })
+        }).mount('#app');
     </script>
 </body>
 

@@ -1,30 +1,34 @@
 <template>
   <div id="app">
     <div>
-        <animation-display></animation-display>
+      <animation-display></animation-display>
     </div>
     <div>
-        <scrape-site></scrape-site>
+      <scrape-site @data-scraped="handleScrapedData"></scrape-site>
     </div>  
-    <div>dataDisplay = {{dataDisplay}}</div>
+    <div v-if="dataDisplay" class="results">
+      <h3>Results:</h3>
+      <pre>{{ dataDisplay }}</pre>
+    </div>
+    <div v-if="loading" class="loading">Loading...</div>
+    <div v-if="error" class="error">{{ error }}</div>
   </div>
 </template>
 
 <script>
-  import ScrapeSite from './components/ScrapeSite.vue'
-  import AnimationDisplay from './components/AnimationDisplay.vue'
-
-const request = require('request');
-const cheerio = require('cheerio');
+import ScrapeSite from './components/ScrapeSite.vue'
+import AnimationDisplay from './components/AnimationDisplay.vue'
 
 export default {
   name: 'app',
-  data: function () {
+  data() {
     return {
-      dataDisplay: 'this variable is initialized',
-      endpoint: 'https://artintelligence.cognitiveservices.azure.com/',
+      dataDisplay: null,
+      loading: false,
+      error: null,
+      endpoint: process.env.VUE_APP_AZURE_ENDPOINT || 'https://artintelligence.cognitiveservices.azure.com/',
       path: '/text/analytics/v2.1/entities',
-      subscription_key: '28dd4057bf51403aa028d42d5cfbf19b'
+      subscription_key: process.env.VUE_APP_AZURE_KEY
     }
   },
   components: {
@@ -32,85 +36,101 @@ export default {
     AnimationDisplay
   },
   methods: {
-    randomString: function(length, chars) {
-        var result = '';
-        for (var i = length; i > 0; --i) result += chars[Math.floor(Math.random() * chars.length)];
-        return result;
+    handleScrapedData(dataText) {
+      this.textAnalytics(dataText);
     },
-    getData: function(){
-      //console.log("use fetch");
-      //replace with builtin Request interface of the FetchAPI.
-      /*
-      request('https://cors-anywhere.herokuapp.com/http://bofrank.com', (error, response, html) => {
-        if (!error && response.statusCode == 200) {
-            const $ = cheerio.load(html);
-            const siteHeading = $('body');
-            let dataText = siteHeading.text();
-            this.textAnalytics(dataText);
-        }
-      }*/
-    },
-    textAnalytics: function(dataText){
-
-      let scrapings = dataText;
-
-      let documents = {
-          'documents': [
-              { 'id': '1', 'language': 'en', 'text': scrapings.substr(0, 5000) }
-          ]
+    textAnalytics(dataText) {
+      const documents = {
+        documents: [
+          { 
+            id: '1', 
+            language: 'en', 
+            text: dataText.substr(0, 5000) 
+          }
+        ]
       };
-
       this.get_entities(documents);
     },
-    get_entities: function(documents){
-      let https = require('https');
+    async get_entities(documents) {
+      this.loading = true;
+      this.error = null;
+      this.dataDisplay = null;
+      
+      try {
+        if (!this.subscription_key) {
+          throw new Error('Azure subscription key is not configured. Please set VUE_APP_AZURE_KEY in your .env.local file');
+        }
 
-      let body = JSON.stringify(documents);
-
-      let request_params = {
+        const response = await fetch(this.endpoint + this.path, {
           method: 'POST',
-          hostname: (new URL(this.endpoint)).hostname,
-          path: this.path,
           headers: {
-              'Ocp-Apim-Subscription-Key': this.subscription_key,
-          }
-      };
+            'Ocp-Apim-Subscription-Key': this.subscription_key,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(documents)
+        });
 
-      let req = https.request(request_params, this.response_handler);
-      req.write(body);
-      this.dataDisplay = req.end();
-      alert("req.end()"+req.end());
-    },
-    response_handler: function(response){
-      let body = '';
-      response.on('data', function (d) {
-          body += d;
-      });
-      response.on('end', function () {
-          let body_ = JSON.parse(body);
-          let body__ = JSON.stringify(body_, null, '  ');
-          return body__;
-      });
-      response.on('error', function (e) {
-          this.dataDisplay = 'Error: ' + e.message;
-      });
+        if (!response.ok) {
+          throw new Error(`API error: ${response.status} ${response.statusText}`);
+        }
+
+        const result = await response.json();
+        this.dataDisplay = JSON.stringify(result, null, 2);
+      } catch (error) {
+        this.error = `Error: ${error.message}`;
+        console.error('Text Analytics Error:', error);
+      } finally {
+        this.loading = false;
+      }
     }
   },
-  computed: {
-    url: function() {
-      return "http://www." + this.randomString(3, 'abcdefghijklmnopqrstuvwxyz') + ".com";
+  mounted() {
+    if (!this.subscription_key) {
+      console.warn('Azure subscription key not found. Please configure VUE_APP_AZURE_KEY in your .env.local file');
     }
-  },
-  mounted: function () {
   }
 }
 </script>
 
-<style>
+<style scoped>
 #app {
   font-family: 'Avenir', Helvetica, Arial, sans-serif;
   text-align: center;
   color: #2c3e51;
   margin: 50px;
+}
+
+.loading {
+  color: #0066cc;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.error {
+  color: #d32f2f;
+  background-color: #ffebee;
+  padding: 15px;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+.results {
+  text-align: left;
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 4px;
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.results pre {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #333;
+}
+
+.results h3 {
+  margin-top: 0;
+  color: #2c3e51;
 }
 </style>

@@ -43,7 +43,7 @@ if (process.env.NODE_ENV === 'production') {
 
 // Suppress Vue warnings in production
 // Vue normally outputs warnings about deprecated features or common mistakes
-// In production, we set warn handler to null to prevent console spam
+// In production, we set warn handler to null to prevent console spam 
 if (process.env.NODE_ENV === 'production') {
   Vue.config.warnHandler = () => null
 }

@@ -32,6 +32,6 @@ Main component for scraping website data. Allows users to find random sites and 
 - Random domain generation
 - Site data scraping via backend API
 - Text analysis integration
-- Error handling and loading states
+- Error handling and loading states 
 
 **Note:** Requires a backend API endpoint at `/api/scrape?domain=<domain>` to function properly.

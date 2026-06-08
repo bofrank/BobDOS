@@ -1,37 +1,190 @@
-# BobDOS: ArtIntelligence
+# ArtIntelligence
 
-## Frameworks used
-Vue
+A Vue.js application that scrapes website content and performs intelligent text analysis using Azure Cognitive Services. Discover random websites, extract meaningful insights, and analyze content with advanced NLP capabilities.
 
-## Project setup
+## ✨ Features
+
+- **Random Site Discovery** - Generate and explore random domains
+- **Web Content Scraping** - Automatically extract text and data from websites
+- **AI-Powered Analysis** - Leverage Azure Cognitive Services Text Analytics for:
+  - Sentiment analysis
+  - Key phrase extraction
+  - Entity recognition
+  - Language detection
+- **Responsive UI** - Clean, intuitive interface built with Vue.js
+- **Error Handling** - Graceful error management and loading states
+
+## 📋 Prerequisites
+
+Before you begin, ensure you have the following installed:
+
+- **Node.js** (v14.0 or higher)
+- **npm** (v6.0 or higher)
+- **Azure Cognitive Services** account with Text Analytics API enabled
+- **Backend API** server running (see [Backend Setup](#backend-setup) section)
+
+## 🚀 Getting Started
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/bofrank/ArtIntelligence.git
+cd ArtIntelligence
 ```
+
+2. Install dependencies:
+```bash
 npm install
 ```
 
-### Compiles and hot-reloads for development
+### Environment Configuration
+
+Create a `.env.local` file in the project root and configure the following variables:
+
+```env
+VUE_APP_API_URL=http://localhost:3000
+VUE_APP_AZURE_ENDPOINT=https://<your-region>.api.cognitive.microsoft.com/
 ```
+
+### Development Server
+
+Compile and run with hot-reload for development:
+
+```bash
 npm run serve
 ```
 
-### Compiles and minifies for production
-```
+The application will be available at `http://localhost:8080`
+
+### Production Build
+
+Compile and minify for production:
+
+```bash
 npm run build
 ```
 
-### Lints and fixes files
-```
+### Code Quality
+
+Lint and fix files:
+
+```bash
 npm run lint
 ```
 
-## Components
+## 🏗️ Project Structure
 
-### [ScrapeSite.vue](https://github.com/bofrank/ArtIntelligence/blob/master/src/components/ScrapeSite.vue)
-Main component for scraping website data. Allows users to find random sites and analyze their content using Azure Cognitive Services Text Analytics.
+```
+src/
+├── components/
+│   └── ScrapeSite.vue         # Main scraping and analysis component
+├── App.vue
+├── main.js
+└── ...
+```
 
-**Features:**
-- Random domain generation
-- Site data scraping via backend API
-- Text analysis integration
-- Error handling and loading states 
+## 📦 Core Components
 
-**Note:** Requires a backend API endpoint at `/api/scrape?domain=<domain>` to function properly.
+### ScrapeSite.vue
+
+The main component that orchestrates website scraping and content analysis.
+
+**Capabilities:**
+- Generates random domain names for exploration
+- Communicates with backend API to scrape website content
+- Integrates with Azure Cognitive Services for text analysis
+- Displays results and handles errors gracefully
+- Shows loading states during API calls
+
+[View Component Source](https://github.com/bofrank/ArtIntelligence/blob/master/src/components/ScrapeSite.vue)
+
+## 🔌 Backend API Integration
+
+The application requires a backend API server to handle website scraping and Azure Cognitive Services authentication.
+
+### API Endpoint
+
+**GET** `/api/scrape`
+
+**Query Parameters:**
+- `domain` (string, required) - The domain to scrape (e.g., "example.com")
+
+**Request Example:**
+```
+GET /api/scrape?domain=example.com
+```
+
+**Response Format:**
+```json
+{
+  "domain": "example.com",
+  "title": "Example Domain",
+  "content": "This domain is for use in examples...",
+  "statusCode": 200
+}
+```
+
+**Error Response:**
+```json
+{
+  "error": "Failed to scrape domain",
+  "statusCode": 500
+}
+```
+
+### Backend Setup
+
+1. Ensure your backend API is running and accessible
+2. The API should be configured to:
+   - Accept requests at `/api/scrape?domain=<domain>`
+   - Fetch and return website content
+   - Handle Azure Cognitive Services authentication server-side
+3. Update `VUE_APP_API_URL` in `.env.local` to point to your backend
+
+## 🛠️ Technologies Used
+
+- **Vue.js** - Progressive JavaScript framework
+- **axios** - HTTP client (or your preferred HTTP library)
+- **Azure Cognitive Services** - Text Analytics API
+- **Node.js/npm** - Development environment and package management
+
+## 📝 Usage
+
+1. Start the development server (`npm run serve`)
+2. Open the application in your browser
+3. Click "Scrape a Random Site" or enter a domain
+4. View the extracted content and analysis results
+5. Explore sentiment, key phrases, and entities extracted from the content
+
+## 🐛 Troubleshooting
+
+**Issue:** Backend API connection errors
+- **Solution:** Verify `VUE_APP_API_URL` in `.env.local` matches your backend server URL and port
+
+**Issue:** Azure Cognitive Services authentication fails
+- **Solution:** Ensure your backend has valid Azure credentials and the Text Analytics API is enabled
+
+**Issue:** CORS errors
+- **Solution:** Configure CORS headers on your backend to allow requests from `http://localhost:8080` (or your deployment URL)
+
+**Issue:** Website scraping returns empty content
+- **Solution:** Some sites may block scraping or require special headers. Check backend logs for details
+
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## 👤 Author
+
+[bofrank](https://github.com/bofrank)
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/bofrank/ArtIntelligence/issues).
+
+## 📚 Resources
+
+- [Vue.js Documentation](https://vuejs.org/)
+- [Azure Cognitive Services](https://azure.microsoft.com/en-us/services/cognitive-services/)
+- [Azure Text Analytics API](https://docs.microsoft.com/en-us/azure/cognitive-services/text-analytics/)

@@ -23,7 +23,7 @@ Before you begin, ensure you have the following installed:
 - **Azure Cognitive Services** account with Text Analytics API enabled
 - **Backend API** server running (see [Backend Setup](#backend-setup) section)
 
-## 🚀 Getting Started
+## 🚀 Start Right Now
 
 ### Installation
 

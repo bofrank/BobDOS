@@ -171,6 +171,28 @@ GET /api/scrape?domain=example.com
 **Issue:** Website scraping returns empty content
 - **Solution:** Some sites may block scraping or require special headers. Check backend logs for details
 
+Web scraping emerged alongside the early World Wide Web in the late 1980s and early 1990s, evolving from simple crawlers that counted pages into today’s sophisticated tools that extract and structure data from complex, dynamic sites.
+
+### Early foundations
+
+When Tim Berners-Lee created the World Wide Web in 1989, the initial goal was to share scientific information via static HTML pages that were relatively easy to parse programmatically. As the number of sites grew, developers began writing scripts to automate retrieval and indexing of page content, laying the groundwork for both search engines and scraping.
+
+### First crawlers and search engines
+
+In 1993, Matthew Gray’s World Wide Web Wanderer acted as one of the first web robots, traversing links mainly to measure the size of the web rather than to extract detailed content. That same year, JumpStation launched as the first crawler-based search engine, using a robot to index web pages and demonstrating how automated collection of online data could support large-scale search and discovery.
+
+### From screen scraping to web scraping
+
+As websites proliferated, early “screen scraping” techniques focused on pulling visible text from static HTML layouts, often by emulating a user’s view of a page. Over time, this practice shifted toward “web scraping,” which targeted the underlying HTML structure and elements to extract specific fields—like prices or product names—in a more reliable, machine-readable form.
+
+### Libraries, visual tools, and APIs
+
+In the early 2000s, tools like the Python library BeautifulSoup simplified parsing of HTML, making it much easier for developers to navigate document structures and extract data systematically. Around the same period, major platforms such as Salesforce and eBay introduced web APIs, offering more structured and officially supported ways to access data and partially reducing the need for scraping in some use cases.
+
+### Modern era: dynamic content and advanced scrapers
+
+As sites adopted JavaScript-heavy front ends and techniques like AJAX, traditional scrapers struggled with content that only appeared after client-side execution. In response, developers turned to headless browsers and automation frameworks such as Selenium and Puppeteer, which can simulate user interactions, render dynamic pages, and continue the evolution of web scraping into a core technique for data collection, competitive analysis, and research.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

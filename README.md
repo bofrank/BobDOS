@@ -171,6 +171,8 @@ GET /api/scrape?domain=example.com
 **Issue:** Website scraping returns empty content
 - **Solution:** Some sites may block scraping or require special headers. Check backend logs for details
 
+## History
+
 Web scraping emerged alongside the early World Wide Web in the late 1980s and early 1990s, evolving from simple crawlers that counted pages into today’s sophisticated tools that extract and structure data from complex, dynamic sites.
 
 ### Early foundations

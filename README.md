@@ -195,6 +195,34 @@ In the early 2000s, tools like the Python library BeautifulSoup simplified parsi
 
 As sites adopted JavaScript-heavy front ends and techniques like AJAX, traditional scrapers struggled with content that only appeared after client-side execution. In response, developers turned to headless browsers and automation frameworks such as Selenium and Puppeteer, which can simulate user interactions, render dynamic pages, and continue the evolution of web scraping into a core technique for data collection, competitive analysis, and research.
 
+## 🚀 Roadmap: From Web Pages to 3D Objects
+This project will evolve from text‑based analysis into a creative pipeline that can generate 3D object concepts and assets from scraped content.
+
+### Phase 1 – Semantic understanding and structure
+Enhance entity and key‑phrase extraction to identify objects, materials, spatial relationships, and descriptive attributes in scraped pages (e.g., “glass pavilion,” “modular shelving,” “organic vase”).
+
+Introduce a content schema that maps text into structured “design briefs” (object type, style, context, constraints) that downstream tools can consume.
+
+### Phase 2 – 2D visual ideation from text
+Connect to image generation models (e.g., via external APIs) to turn each design brief into reference images or sketches that represent candidate objects.
+
+Build UI flows to let users review, curate, and tag these images, creating a feedback loop that improves prompts and object definitions over time.
+
+### Phase 3 – 3D geometry generation
+Integrate 3D‑capable AI tools or libraries (e.g., text‑to‑3D or image‑to‑3D pipelines) to convert curated briefs and reference images into meshes, point clouds, or parametric descriptions.
+
+Standardize exports to common formats (GLTF/GLB, OBJ, STL) so generated assets can be used directly in DCC tools, game engines, or web viewers.
+
+### Phase 4 – Interactive 3D workspace
+Add an in‑browser 3D viewer (e.g., using Three.js) to inspect, rotate, and combine generated objects alongside the original scraped content and analysis.
+
+Provide controls for simple edits (scaling, color/material presets, layout in a scene), enabling rapid iteration before exporting assets.
+
+### Phase 5 – Learning loop and ecosystem
+Capture user actions (approvals, edits, deletions) as training signals to refine how text is translated into 3D object briefs and geometry over time.
+
+Explore plugin‑style integrations with external design tools and repositories so ArtIntelligence can participate in broader creative and product‑design workflows.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

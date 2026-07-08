@@ -173,9 +173,14 @@ GET /api/scrape?domain=example.com
 
 ## History
 
-Web scraping emerged alongside the early World Wide Web in the late 1980s and early 1990s, evolving from simple crawlers that counted pages into today’s sophisticated tools that extract and structure data from complex, dynamic sites.
+
+### Pre‑1980 
+
+“Automatic data gathering” was mostly telemetry and remote sensing for physical signals, plus early IR systems for textual information—each designed to continuously or on demand pull data from outside the local system into a central processing environment with minimal human involvement.
 
 ### Early foundations
+
+Web scraping emerged alongside the early World Wide Web in the late 1980s and early 1990s, evolving from simple crawlers that counted pages into today’s sophisticated tools that extract and structure data from complex, dynamic sites.
 
 When Tim Berners-Lee created the World Wide Web in 1989, the initial goal was to share scientific information via static HTML pages that were relatively easy to parse programmatically. As the number of sites grew, developers began writing scripts to automate retrieval and indexing of page content, laying the groundwork for both search engines and scraping.
 

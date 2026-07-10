@@ -228,6 +228,48 @@ Capture user actions (approvals, edits, deletions) as training signals to refine
 
 Explore plugin‑style integrations with external design tools and repositories so ArtIntelligence can participate in broader creative and product‑design workflows.
 
+Web crawlers are evolving from passive indexers into active, semi‑autonomous “senses” for AI systems, and in an AGI context they are likely to become structured agentic data layers that negotiate, cooperate, and transact with websites instead of simply scraping them.
+
+## From indexing to agentic data layers
+
+Modern crawlers are already shifting from feeding search engines to serving as a generalized “agentic data layer” for AI agents, acting as their eyes and ears across the open web.
+They no longer just collect URLs and text; they perform semantic extraction, entity linking, and multimodal understanding (text, images, video) to deliver knowledge graphs rather than raw pages.
+
+## Autonomy and “research‑grade” crawling
+
+AI‑enhanced scrapers use NLP and pattern detection to adapt to changing page layouts and identify relevant entities and relationships, approximating the behavior of a human researcher at scale.
+As these capabilities intensify toward AGI, crawlers will become autonomous research agents: setting their own hypotheses, deciding which sources to query, and orchestrating API calls and browser actions as part of long‑horizon tasks.
+
+## Interfaces built for AI, not humans
+
+There is growing recognition that forcing AI agents to operate through human‑oriented web UIs (DOM, CSS, forms) is inefficient, and that dedicated “AI‑friendly” web interfaces or agent‑web interfaces (AWIs) are preferable.
+In an AGI world, many sites are likely to expose structured, rate‑limited, explainable endpoints specifically for crawlers and agents, reducing the need for brittle HTML scraping and making machine‑to‑machine negotiation a first‑class part of web architecture.
+
+## Fragmentation, closed data, and crawler wars
+
+The rise of AI crawlers is already triggering defensive responses: robots rules, paywalls, login gates, and licensing regimes that block or meter access to high‑value data, especially for model training.
+Without careful governance, this can lead to a stratified web where large platforms with capital dominate access through exclusive crawler licenses, while independent researchers and smaller agents face a more closed, fortified environment.
+
+## Sustainability and efficiency pressures
+
+AI crawlers are typically more resource‑hungry and less efficient than traditional search crawlers, driving up bandwidth, hosting costs, and energy use for site operators.
+As crawling volume scales with AGI‑level agents, there will be strong pressure for standardized rate‑limiting, cooperative scheduling, and greener crawling protocols, with crawlers adapting their speed based on server stress and caching policies to avoid outages.
+
+## Ethics, compliance, and “responsible crawlers”
+
+AI‑driven scraping is beginning to incorporate ethical safeguards: filtering or anonymizing sensitive data during ingestion and logging decisions for auditability.
+Future AGI‑linked crawlers will likely need to embed legal and normative constraints, respecting data ownership, licenses, and consent, while providing transparent traceability of what was crawled and how that information is used in downstream reasoning.
+
+## Multi‑modal, multi‑lingual web sensing
+
+AI scraping already extends beyond text to images, video, charts, PDFs, and mixed‑language content, transforming heterogeneous inputs into structured representations.
+As AGI systems demand richer situational awareness, crawlers will function as multi‑modal sensors, continuously updating world models with real‑time data streams across languages, formats, and platforms, likely blending traditional crawling with event‑driven APIs and live feeds.
+
+## Consolidation and orchestration of crawler ecosystems
+
+Because many bots are currently duplicating effort across the same sites, there is emerging interest in shared or tailored data providers that serve multiple AI consumers, reducing redundant crawling.
+In an AGI scenario this could evolve into coordinated crawler ecosystems, brokered data exchanges, common corpora, and standardized agent protocols, where AGI systems orchestrate specialized crawlers (for commerce, research, social signals, etc.) as modular services rather than relying on monolithic scrapers.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

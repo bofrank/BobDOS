@@ -268,7 +268,7 @@ As AGI systems demand richer situational awareness, crawlers will function as mu
 ## Consolidation and orchestration of crawler ecosystems
 
 Because many bots are currently duplicating effort across the same sites, there is emerging interest in shared or tailored data providers that serve multiple AI consumers, reducing redundant crawling.
-In an AGI scenario this could evolve into coordinated crawler ecosystems, brokered data exchanges, common corpora, and standardized agent protocols, where AGI systems orchestrate specialized crawlers (for commerce, research, social signals, etc.) as modular services rather than relying on monolithic scrapers.
+In an AGI scenario this could evolve into coordinated crawler ecosystems, brokered data exchanges, common corpora, and standardized agent protocols, where AGI systems orchestrate specialized crawlers (for example commerce, research, and social signals) as modular services rather than relying on monolithic scrapers.
 
 ## 📄 License
 

@@ -270,6 +270,8 @@ As AGI systems demand richer situational awareness, crawlers will function as mu
 Because many bots are currently duplicating effort across the same sites, there is emerging interest in shared or tailored data providers that serve multiple AI consumers, reducing redundant crawling.
 In an AGI scenario this could evolve into coordinated crawler ecosystems, brokered data exchanges, common corpora, and standardized agent protocols, where AGI systems orchestrate specialized crawlers (for example commerce, research, and social signals) as modular services rather than relying on monolithic scrapers.
 
+As these ecosystems mature, the emphasis shifts from individual crawlers to fleets of interoperable agents that own objectives, memory, and tools, continuously delegating specialized crawlers as just one capability among many. Agentic systems will stitch together crawling, API calls, simulation, and human‑in‑the‑loop feedback into coherent, multi‑step strategies, with agents forming ephemeral “task teams” that coordinate through shared corpora and standardized protocols. Over time, websites and platforms will design explicitly for these agents, exposing declarative, contract‑like interfaces where agents can request data, propose actions, and exchange value, turning the web from a human‑centric hypertext into a mixed ecology of human users and autonomous, goal‑directed AGI agents.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

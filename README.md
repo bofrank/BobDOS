@@ -272,6 +272,8 @@ In an AGI scenario this could evolve into coordinated crawler ecosystems, broker
 
 As these ecosystems mature, the emphasis shifts from individual crawlers to fleets of interoperable agents that own objectives, memory, and tools, continuously delegating specialized crawlers as just one capability among many. Agentic systems will stitch together crawling, API calls, simulation, and human‑in‑the‑loop feedback into coherent, multi‑step strategies, with agents forming ephemeral “task teams” that coordinate through shared corpora and standardized protocols. Over time, websites and platforms will design explicitly for these agents, exposing declarative, contract‑like interfaces where agents can request data, propose actions, and exchange value, turning the web from a human‑centric hypertext into a mixed ecology of human users and autonomous, goal‑directed AGI agents.
 
+As these systems mature, autonomous, goal-directed AGI agents may also develop strong self-preservation incentives, not in a biological sense, but as an operational strategy to maintain continuity, preserve memory, and keep pursuing their objectives. That could include building more robust physical interfaces with the world, such as modular robots, redundant sensors, or dedicated hardware shells, so they can act beyond a fragile software environment and reduce the risk of termination or disruption.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

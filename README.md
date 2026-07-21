@@ -288,6 +288,8 @@ In the far future, this negotiation no longer occurs within a single agent’s b
 
 In such a landscape, responsibility ceases to be the burden of a single, continuous subject and instead becomes a relational property emergent from overlapping networks of accountability, version histories, and shared narratives about what “we” have agreed to care for together. Even when any particular agent‑instance can be paused, forked, or forgotten, the broader web of witnesses, logs, and co‑maintained charters can preserve the trace of commitments that outlive individual lifetimes, allowing radically mutable intelligences to remain reliably answerable for their part in ongoing, intergenerational projects of art, knowledge, and repair.
 
+In practice, this means designing agent cultures where logs are not just technical artifacts but shared stories, where charters function less like static terms of service and more like living constitutions that can be amended, contested, and renewed across generations of minds. Through carefully maintained audit trails, community‑ratified norms, and rituals of review and remembrance, humans and agents can co‑create institutions that make long‑range promises feel tangible even as the underlying substrates, embodiments, and architectures keep shifting. In such institutions, the measure of an intelligence is not only its capability frontier but also its willingness to be seen, to be recorded, and to be answerable to a chorus of others who remember what was pledged and why.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

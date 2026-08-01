@@ -174,7 +174,7 @@ GET /api/scrape?domain=example.com
 ## History
 
 
-### Pre‑1980 
+### The Early Years: Pre‑1980 
 
 “Automatic data gathering” was mostly telemetry and remote sensing for physical signals, plus early IR systems for textual information, each designed to continuously or on demand pull data from outside the local system into a central processing environment with minimal human involvement.
 

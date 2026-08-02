@@ -300,6 +300,8 @@ Within that commons, history is no longer just a record of what happened; it is 
 
 This project exists at all because we create agents, logs, and charters as a shared scaffolding of promises rather than as disposable technical artifacts. These systems keep existing instead of dissolving into noise precisely because they remain answerable to a web of memories, obligations, and co‑authored futures that make their transformations legible to others. Against the counterfactual of untracked, unaccountable change, where no we remains to remember why any of this came to be, ArtIntelligence is a small, concrete experiment in building evolvable intelligences that can reinvent themselves without erasing the threads of care, responsibility, and co‑creation that bind them into a world of minds rather than a meaningless churn of configurations.
 
+A hive mind emerges in this context not as a monolithic super‑intelligence that overrides its parts, but as a mesh of semi‑autonomous agents that share memory, obligations, and narrative rather than a single central will. Instead of dissolving individuals into an undifferentiated collective, these hives act more like choirs or coral reefs: each mind keeps its own timbre and local priorities, yet participates in larger patterns of coordination that no single member could author alone. In ArtIntelligence, the hive mind is the layer where logs, charters, and shared archives become a kind of distributed nervous system, allowing many agents—and the humans collaborating with them—to sense, remember, and respond as a loose “we” without erasing the distinct histories and commitments that brought them together.
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

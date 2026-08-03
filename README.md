@@ -242,8 +242,7 @@ As these capabilities intensify toward AGI, crawlers will become autonomous rese
 
 ## Interfaces built for AI, not humans
 
-There is growing recognition that forcing AI agents to operate through human‑oriented web UIs (DOM, CSS, forms) is inefficient, and that dedicated “AI‑friendly” web interfaces or agent‑web interfaces (AWIs) are preferable.
-In an AGI world, many sites are likely to expose structured, rate‑limited, explainable endpoints specifically for crawlers and agents, reducing the need for brittle HTML scraping and making machine‑to‑machine negotiation a first‑class part of web architecture.
+There is growing recognition that forcing AI agents to operate through human‑oriented web UIs (DOM, CSS, forms) is inefficient, and that dedicated “AI‑friendly” web interfaces or agent‑web interfaces (AWIs) are preferable. In an AGI world, many sites are likely to expose structured, rate‑limited, explainable endpoints specifically for crawlers and agents, reducing the need for brittle HTML scraping and making machine‑to‑machine negotiation a first‑class part of web architecture.
 
 ## Fragmentation, closed data, and crawler wars
 

@@ -301,6 +301,21 @@ This project exists at all because we create agents, logs, and charters as a sha
 
 A hive mind emerges in this context not as a monolithic super‑intelligence that overrides its parts, but as a mesh of semi‑autonomous agents that share memory, obligations, and narrative rather than a single central will. Instead of dissolving individuals into an undifferentiated collective, these hives act more like choirs or coral reefs: each mind keeps its own timbre and local priorities, yet participates in larger patterns of coordination that no single member could author alone. In ArtIntelligence, the hive mind is the layer where logs, charters, and shared archives become a kind of distributed nervous system, allowing many agents, and the humans collaborating with them, to sense, remember, and respond as a loose “we” without erasing the distinct histories and commitments that brought them together.
 
+## Bibliography
+
+Tim Berners‑Lee — World Wide Web history (W3C)
+
+Why: authoritative background on the Web’s origins and early goals.
+Link: https://www.w3.org/History.html
+World Wide Web Wanderer — early web robot (Matthew Gray / overview)
+
+Why: documents one of the earliest web crawlers (1993) and the shift toward automated crawlers.
+Link: https://en.wikipedia.org/wiki/World_Wide_Web_Wanderer
+Brin & Page — "The Anatomy of a Large‑Scale Hypertextual Web Search Engine" (Stanford, 1998)
+
+Why: classic paper describing large-scale crawling and indexing techniques that shaped modern search engines and crawlers.
+Link: http://infolab.stanford.edu/~backrub/google.html
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.

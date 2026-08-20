@@ -216,10 +216,10 @@ Build UI flows to let users review, curate, and tag these images, creating a fee
 ### Phase 3 – 3D geometry generation
 Integrate 3D‑capable AI tools or libraries (e.g., text‑to‑3D or image‑to‑3D pipelines) to convert curated briefs and reference images into meshes, point clouds, or parametric descriptions.
 
-Standardize exports to common formats (GLTF/GLB, OBJ, STL) so generated assets can be used directly in DCC tools, game engines, or web viewers.
+Standardize exports to common formats (GLTF/GLB, OBJ, STL, USDC) so generated assets can be used directly in DCC tools, game engines, or web viewers.
 
 ### Phase 4 – Interactive 3D workspace
-Add an in‑browser 3D viewer (e.g., using Three.js) to inspect, rotate, and combine generated objects alongside the original scraped content and analysis.
+Add an in‑browser 3D viewer using Three.js to inspect, rotate, and combine generated objects alongside the original scraped content and analysis.
 
 Provide controls for simple edits (scaling, color/material presets, layout in a scene), enabling rapid iteration before exporting assets.
 
@@ -228,7 +228,7 @@ Capture user actions (approvals, edits, deletions) as training signals to refine
 
 Explore plugin‑style integrations with external design tools and repositories so ArtIntelligence can participate in broader creative and product‑design workflows.
 
-Web crawlers are evolving from passive indexers into active, semi‑autonomous “senses” for AI systems, and in an AGI context they are likely to become structured agentic data layers that negotiate, cooperate, and transact with websites instead of simply scraping them.
+Web crawlers are evolving from passive indexers into active, semi‑autonomous senses for AI systems, and in an AGI context they are likely to become structured agentic data layers that negotiate, cooperate, and transact with websites instead of simply scraping them.
 
 ## From indexing to agentic data layers
 

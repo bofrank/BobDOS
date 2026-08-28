@@ -206,7 +206,7 @@ This project will evolve from text‑based analysis into a creative pipeline tha
 ### Phase 1 – Semantic understanding and structure
 Enhance entity and key‑phrase extraction to identify objects, materials, spatial relationships, and descriptive attributes in scraped pages (e.g., “glass pavilion,” “modular shelving,” “organic vase”).
 
-Introduce a content schema that maps text into structured “design briefs” (object type, style, context, constraints) that downstream tools can consume.
+Introduce a content schema that maps text into structured design specs (object type, style, context, constraints) that downstream tools can consume.
 
 ### Phase 2 – 2D visual ideation from text
 Connect to image generation models via external APIs to turn each design brief into reference images or sketches that represent candidate objects.

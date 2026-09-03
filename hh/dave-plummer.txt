@@ -1,0 +1,63 @@
+What do you think is the future of programming?
+So now I don't know how much you've got to really experience the impact of LLMs with code generation.
+Do you use—have you used Cursor much, Cursor VS Code with code generation?
+
+Yeah, I've done a ton of it for the Python side because I'm not great with Python and I'm kind of new to it.
+So, um, I found it very helpful because I've learned a lot from watching the code that it generates if I don't know how to do something.
+Cuz if I write Python from scratch, it's going to be about four times as long as what the AI can crank out because Python can be pretty terse if you're good at it.
+
+Oh, that's cool. So, you're essentially learning Python for this project.
+Yeah.
+
+So, this is a good case study of a great programmer in C++ quickly learning a language.
+Yeah. I'm vibe coding my way through it.
+Vibe coding your way through it—that is a really powerful use case to learn a language if you're already a good programmer, to learn either a new language or a new way to approach a problem by having it generated.
+Because you probably understand the Python code it generates.
+
+Yeah.
+
+Like without actually looking up any of the syntax.
+Yeah. It's all pretty self-explanatory once you see it, but you know creating it from whole cloth is a little different.
+
+Yeah. But you still have to learn how to program in order to use it in that way.
+Oh, and to read it and to know what to tell it to do next and all that.
+Yeah, I don't think you can vibe code yourself if you're just new and haven't coded.
+But if you're a good programmer, AI can make you incredibly powerful.
+
+What do you think is the future of programming like 5, 10, 20 years from now—this whole process?
+Now, vibe coding is kind of a fun meme thing because you still have to be…
+The people that don't know how to program and are just vibe coding are almost entirely creating systems that are not usable in production.
+It's very difficult to create a product that way.
+
+And the people who are already great programmers kind of vibe code just in the way that you're doing it.
+They're basically—it's just a fancy autocomplete and they end up editing it, or it's a way to learn a new API or a new language or a new specific use case, or maybe a different kind of GUI component or something like that.
+
+But as they get smarter and smarter, we don't know where the ceiling is. That might change the nature of what it means to be a programmer.
+Do you think about that?
+
+I do. I think—I don't want to say “prompt engineer”—but I think it's going to be something like that.
+In the sense that if you're an architect building a bridge, at some point guys were down there welding beams together.
+But now you're dragging things around in AutoCAD and assembling from big pre-formed sections.
+And I assume that's what programming will be like.
+You will not be in there throwing individual lines of code around, you'll be moving components and interfaces and describing to the AI what those interactions should be and letting it build the components.
+But I think we're still quite a ways from it being able to whole-cloth generate.
+You can't say, “Give me a Linux kernel that's compatible with Linux.”
+One day we'll be able to and it'll crank it out, but we're not there yet.
+
+Does it make you sad that we're climbing the layers of abstraction so quickly?
+So, you—somebody that used to do machine code and then assembly and C and C++—that we're getting to a point where we're vibe coding with natural language?
+
+Yeah, I kind of came up at a really fortunate time, I think, because I had to come up with the technology over the course of 30 or 40 years.
+So I understand TTL logic and I can use AI to write code and I kind of know all the pieces in between.
+There certainly are holes in my knowledge, but I think the only way to have gotten that level of knowledge—or the completeness of that picture—is to have lived it for that long.
+And it's going to be hard to duplicate that for people starting now.
+
+What do you think is the meaning of this whole thing—of existence, of life, of whatever is going on here?
+
+Making cool stuff.
+I guess fundamentally what I care about is being able to make complex things that are useful to other people, which leverages my abilities in a way that allows me to be creative and to create things that other people can use in a way that, if I was limited to painting or sculpting or whatever in the classic arts, I would be hopeless.
+And so for me, that's really the meaning of life.
+And then maybe you raise a couple good kids to hand the baton off to.
+
+Yeah. And you've created a lot of cool stuff over your life that impacted millions—probably billions—of people.
+And now you're inspiring, you're creating cool stuff for everyone to see.

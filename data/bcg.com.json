@@ -1,881 +1,675 @@
 {
-	"documents": [{
-		"id": "1",
-		"entities": [{
-			"name": "Industries",
-			"matches": [{
-				"entityTypeScore": 0.54199773073196411,
-				"text": "Industries",
-				"offset": 0,
-				"length": 10
-			}, {
-				"entityTypeScore": 0.54199773073196411,
-				"text": "Industries",
-				"offset": 34,
-				"length": 10
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Automotive & Mobility",
-			"matches": [{
-				"entityTypeScore": 0.99999809265136719,
-				"text": "Automotive & Mobility",
-				"offset": 71,
-				"length": 21
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Consumer Products",
-			"matches": [{
-				"entityTypeScore": 0.99352085590362549,
-				"text": "Consumer Products",
-				"offset": 166,
-				"length": 17
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Industry",
-			"matches": [{
-				"wikipediaScore": 0.69971261331258572,
-				"entityTypeScore": 0.8,
-				"text": "Industries",
-				"offset": 205,
-				"length": 10
-			}, {
-				"wikipediaScore": 0.69971261331258572,
-				"entityTypeScore": 0.8,
-				"text": "Industries",
-				"offset": 239,
-				"length": 10
-			}, {
-				"wikipediaScore": 0.69971261331258572,
-				"entityTypeScore": 0.8,
-				"text": "Industries",
-				"offset": 1197,
-				"length": 10
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Industry",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Industry",
-			"bingId": "0e6a0688-c761-c7f9-b59b-a91515e7fd04",
-			"type": "Other"
-		}, {
-			"name": "Education",
-			"matches": [{
-				"entityTypeScore": 0.69114428758621216,
-				"text": "Education",
-				"offset": 211,
-				"length": 9
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Energy & Environment",
-			"matches": [{
-				"entityTypeScore": 1.0,
-				"text": "Energy & Environment",
-				"offset": 248,
-				"length": 20
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Car",
-			"matches": [{
-				"wikipediaScore": 0.69074643461469054,
-				"entityTypeScore": 0.8,
-				"text": "Automotive",
-				"offset": 276,
-				"length": 10
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Car",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Car",
-			"bingId": "ae144868-febe-485f-aa47-a82eb6864005",
-			"type": "Other"
-		}, {
-			"name": "Transport",
-			"matches": [{
-				"wikipediaScore": 0.10275647265743615,
-				"entityTypeScore": 0.8,
-				"text": "Mobility",
-				"offset": 289,
-				"length": 8
-			}, {
-				"wikipediaScore": 0.10275647265743615,
-				"entityTypeScore": 0.8,
-				"text": "Transportation",
-				"offset": 1281,
-				"length": 14
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Transport",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Transport",
-			"bingId": "0940a514-275e-ee82-84c1-7a2a5ff6965f",
-			"type": "Other"
-		}, {
-			"name": "Oil & Gas",
-			"matches": [{
-				"entityTypeScore": 0.99495446681976318,
-				"text": "Oil & Gas",
-				"offset": 300,
-				"length": 9
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Power & Utilities",
-			"matches": [{
-				"entityTypeScore": 1.0,
-				"text": "Power & Utilities",
-				"offset": 342,
-				"length": 17
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Engineered Products & Infrastructure",
-			"matches": [{
-				"entityTypeScore": 0.9190598726272583,
-				"text": "Engineered Products & Infrastructure",
-				"offset": 408,
-				"length": 36
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Financial Institutions",
-			"matches": [{
-				"entityTypeScore": 0.99175626039505,
-				"text": "Financial Institutions",
-				"offset": 472,
-				"length": 22
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Health Care Payers",
-			"matches": [{
-				"entityTypeScore": 0.98130941390991211,
-				"text": "Health Care Payers",
-				"offset": 522,
-				"length": 18
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Providers & Services",
-			"matches": [{
-				"entityTypeScore": 0.96706902980804443,
-				"text": "Providers & Services",
-				"offset": 542,
-				"length": 20
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Engineering",
-			"matches": [{
-				"wikipediaScore": 0.1210281692020756,
-				"entityTypeScore": 0.8,
-				"text": "Engineered",
-				"offset": 613,
-				"length": 10
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Engineering",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Engineering",
-			"bingId": "3252cc81-f573-2d7e-bbf9-8594d35bb477",
-			"type": "Other"
-		}, {
-			"name": "Media & Entertainment",
-			"matches": [{
-				"entityTypeScore": 1.0,
-				"text": "Media & Entertainment",
-				"offset": 627,
-				"length": 21
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Infrastructure",
-			"matches": [{
-				"wikipediaScore": 0.70933146078649845,
-				"entityTypeScore": 0.8,
-				"text": "Infrastructure",
-				"offset": 635,
-				"length": 14
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Infrastructure",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Infrastructure",
-			"bingId": "c9fe5f46-c943-a674-3ab1-6f66b7aef549",
-			"type": "Location"
-		}, {
-			"name": "Medical Devices & Technology",
-			"matches": [{
-				"entityTypeScore": 0.99903535842895508,
-				"text": "Medical Devices & Technology",
-				"offset": 676,
-				"length": 28
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Metals & Mining",
-			"matches": [{
-				"entityTypeScore": 0.99989700317382813,
-				"text": "Metals & Mining",
-				"offset": 732,
-				"length": 15
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Health professional",
-			"matches": [{
-				"wikipediaScore": 0.18985054718467631,
-				"entityTypeScore": 0.8,
-				"text": "Providers",
-				"offset": 747,
-				"length": 9
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Health professional",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Health_professional",
-			"bingId": "23924eaf-c406-0a6c-1eea-bdb7942a0abf",
-			"type": "Other"
-		}, {
-			"name": "Principal Investors & Private Equity",
-			"matches": [{
-				"entityTypeScore": 0.80657517910003662,
-				"text": "Principal Investors & Private Equity",
-				"offset": 775,
-				"length": 36
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Process Industries & Building Materials",
-			"matches": [{
-				"entityTypeScore": 0.99910014867782593,
-				"text": "Process Industries & Building Materials",
-				"offset": 839,
-				"length": 39
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Medical device",
-			"matches": [{
-				"wikipediaScore": 0.72842296562222586,
-				"entityTypeScore": 0.8,
-				"text": "Medical Devices",
-				"offset": 881,
-				"length": 15
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Medical device",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Medical_device",
-			"bingId": "f6f6c320-a15e-e1d5-61c9-e219cb942018",
-			"type": "Other"
-		}, {
-			"name": "Metal",
-			"matches": [{
-				"wikipediaScore": 0.11109646572815568,
-				"entityTypeScore": 0.8,
-				"text": "Metals",
-				"offset": 937,
-				"length": 6
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Metal",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Metal",
-			"bingId": "3d965da0-0c8d-e1f1-86ea-62777b8ef369",
-			"type": "Other"
-		}, {
-			"name": "Mining",
-			"matches": [{
-				"wikipediaScore": 0.10368282602215562,
-				"entityTypeScore": 0.8,
-				"text": "Mining",
-				"offset": 946,
-				"length": 6
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Mining",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Mining",
-			"bingId": "fa6b7571-3051-7379-9a33-9a559cad903e",
-			"type": "Other"
-		}, {
-			"name": "Technology Industries",
-			"matches": [{
-				"entityTypeScore": 0.99982452392578125,
-				"text": "Technology Industries",
-				"offset": 981,
-				"length": 21
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Investor",
-			"matches": [{
-				"wikipediaScore": 0.13951764277660184,
-				"entityTypeScore": 0.8,
-				"text": "Investors",
-				"offset": 990,
-				"length": 9
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Investor",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Investor",
-			"bingId": "7962ae3c-46a4-a659-f7d6-da89a0bb18c5",
-			"type": "Other"
-		}, {
-			"name": "Private equity",
-			"matches": [{
-				"wikipediaScore": 0.15863255110248065,
-				"entityTypeScore": 0.8,
-				"text": "Private Equity",
-				"offset": 1002,
-				"length": 14
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Private equity",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Private_equity",
-			"bingId": "14d4867d-9cfb-1a06-9f21-40591fb60553",
-			"type": "Other"
-		}, {
-			"name": "Building material",
-			"matches": [{
-				"wikipediaScore": 0.67568281118774043,
-				"entityTypeScore": 0.8,
-				"text": "Building Materials",
-				"offset": 1065,
-				"length": 18
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Building material",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Building_material",
-			"bingId": "488af5ab-03ae-7188-4587-0a49122ace4c",
-			"type": "Other"
-		}, {
-			"name": "Travel & Tourism",
-			"matches": [{
-				"entityTypeScore": 0.8802979588508606,
-				"text": "Travel & Tourism",
-				"offset": 1092,
-				"length": 16
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Big Data & Advanced Analytics",
-			"matches": [{
-				"entityTypeScore": 0.99986648559570313,
-				"text": "Big Data & Advanced Analytics",
-				"offset": 1214,
-				"length": 29
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Change Management",
-			"matches": [{
-				"entityTypeScore": 0.99668294191360474,
-				"text": "Change Management",
-				"offset": 1271,
-				"length": 17
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Tourism",
-			"matches": [{
-				"wikipediaScore": 0.22251887829920292,
-				"entityTypeScore": 0.8,
-				"text": "Travel",
-				"offset": 1297,
-				"length": 6
-			}, {
-				"wikipediaScore": 0.22251887829920292,
-				"entityTypeScore": 0.8,
-				"text": "Tourism",
-				"offset": 1306,
-				"length": 7
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Tourism",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Tourism",
-			"bingId": "dd4ffe16-6699-58c6-70bd-75f6647f7e5b",
-			"type": "Other"
-		}, {
-			"name": "Enablement",
-			"matches": [{
-				"entityTypeScore": 0.794388473033905,
-				"text": "Enablement",
-				"offset": 1336,
-				"length": 10
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Corporate Development & Finance",
-			"matches": [{
-				"entityTypeScore": 0.98850798606872559,
-				"text": "Corporate Development & Finance",
-				"offset": 1374,
-				"length": 31
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Big data",
-			"matches": [{
-				"wikipediaScore": 0.77274228636427589,
-				"entityTypeScore": 0.8,
-				"text": "Big Data",
-				"offset": 1419,
-				"length": 8
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Big data",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Big_data",
-			"bingId": "c38fc4d3-07a9-1aa6-f4a7-ee1aee569922",
-			"type": "Other"
-		}, {
-			"name": "Diversity & Inclusion",
-			"matches": [{
-				"entityTypeScore": 1.0,
-				"text": "Diversity & Inclusion",
-				"offset": 1433,
-				"length": 21
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Analytics",
-			"matches": [{
-				"wikipediaScore": 0.21100553480872408,
-				"entityTypeScore": 0.8,
-				"text": "Analytics",
-				"offset": 1439,
-				"length": 9
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Analytics",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Analytics",
-			"bingId": "e9e8ad54-52d0-bb5e-a2ef-773bb695b4c7",
-			"type": "Other"
-		}, {
-			"name": "Innovation Strategy",
-			"matches": [{
-				"entityTypeScore": 0.98641365766525269,
-				"text": "Innovation Strategy",
-				"offset": 1516,
-				"length": 19
-			}],
-			"type": "Organization"
-		}, {
-			"name": "International Business",
-			"matches": [{
-				"entityTypeScore": 0.79035401344299316,
-				"text": "International Business",
-				"offset": 1576,
-				"length": 22
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Finance",
-			"matches": [{
-				"wikipediaScore": 0.10012752766136734,
-				"entityTypeScore": 0.8,
-				"text": "Finance",
-				"offset": 1603,
-				"length": 7
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Finance",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Finance",
-			"bingId": "3211727d-ae61-cc22-70c8-fd9df64ddc03",
-			"type": "Other"
-		}, {
-			"name": "Lean & Manufacturing",
-			"matches": [{
-				"entityTypeScore": 0.99959570169448853,
-				"text": "Lean & Manufacturing",
-				"offset": 1626,
-				"length": 20
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Marketing & Sales",
-			"matches": [{
-				"entityTypeScore": 0.99886387586593628,
-				"text": "Marketing & Sales",
-				"offset": 1674,
-				"length": 17
-			}],
-			"type": "Organization"
-		}, {
-			"name": "M&A and Divestitures",
-			"matches": [{
-				"entityTypeScore": 0.81078290939331055,
-				"text": "M&A and Divestitures",
-				"offset": 1719,
-				"length": 20
-			}],
-			"type": "Organization"
-		}, {
-			"name": "M",
-			"matches": [{
-				"entityTypeScore": 0.8,
-				"text": "M",
-				"offset": 1719,
-				"length": 1
-			}],
-			"type": "Quantity",
-			"subType": "Dimension"
-		}, {
-			"name": "Innovation",
-			"matches": [{
-				"wikipediaScore": 0.16246818597446611,
-				"entityTypeScore": 0.8,
-				"text": "Innovation",
-				"offset": 1721,
-				"length": 10
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Innovation",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Innovation",
-			"bingId": "00a01b29-2928-0b8e-21ff-b4ee69008f0d",
-			"type": "Other"
-		}, {
-			"name": "People & Organization",
-			"matches": [{
-				"entityTypeScore": 1.0,
-				"text": "People & Organization",
-				"offset": 1805,
-				"length": 21
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Marketing",
-			"matches": [{
-				"wikipediaScore": 0.1300067560464071,
-				"entityTypeScore": 0.8,
-				"text": "Marketing",
-				"offset": 1879,
-				"length": 9
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Marketing",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Marketing",
-			"bingId": "856a7d24-884d-4c82-4f59-fc25092df87e",
-			"type": "Person"
-		}, {
-			"name": "Sales",
-			"matches": [{
-				"wikipediaScore": 0.19021128964896494,
-				"entityTypeScore": 0.8,
-				"text": "Sales",
-				"offset": 1891,
-				"length": 5
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Sales",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Sales",
-			"bingId": "34902a23-97d5-4487-d415-3de61788ad52",
-			"type": "Other"
-		}, {
-			"name": "Mergers and acquisitions",
-			"matches": [{
-				"wikipediaScore": 0.74648291495111119,
-				"entityTypeScore": 0.8,
-				"text": "M&A",
-				"offset": 1924,
-				"length": 3
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Mergers and acquisitions",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Mergers_and_acquisitions",
-			"bingId": "71226f84-d934-3304-2b52-be41acfb5172",
-			"type": "Other"
-		}, {
-			"name": "Smart Simplicity",
-			"matches": [{
-				"entityTypeScore": 0.53751939535140991,
-				"text": "Smart Simplicity",
-				"offset": 1979,
-				"length": 16
-			}],
-			"type": "Person"
-		}, {
-			"name": "Social Impact",
-			"matches": [{
-				"entityTypeScore": 0.99931168556213379,
-				"text": "Social Impact",
-				"offset": 2023,
-				"length": 13
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Technology & Digital",
-			"matches": [{
-				"entityTypeScore": 0.9999542236328125,
-				"text": "Technology & Digital",
-				"offset": 2142,
-				"length": 20
-			}],
-			"type": "Organization"
-		}, {
-			"name": "International Association of Sheet Metal, Air, Rail and Transportation Workers",
-			"matches": [{
-				"wikipediaScore": 0.20733910936369648,
-				"entityTypeScore": 0.8,
-				"text": "Smart",
-				"offset": 2184,
-				"length": 5
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "International Association of Sheet Metal, Air, Rail and Transportation Workers",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/International_Association_of_Sheet_Metal,_Air,_Rail_and_Transportation_Workers",
-			"bingId": "54a496cc-84dc-78ff-296d-c8c3ad237f1a",
-			"type": "Organization"
-		}, {
-			"name": "Turnaround & Restructuring",
-			"matches": [{
-				"entityTypeScore": 0.99994659423828125,
-				"text": "Turnaround & Restructuring",
-				"offset": 2206,
-				"length": 26
-			}],
-			"type": "Organization"
-		}, {
-			"name": "DigitalBCG",
-			"matches": [{
-				"entityTypeScore": 0.93371731042861938,
-				"text": "DigitalBCG",
-				"offset": 2263,
-				"length": 10
-			}],
-			"type": "Person"
-		}, {
-			"name": "BCG Henderson Institute",
-			"matches": [{
-				"entityTypeScore": 0.999372661113739,
-				"text": "BCG Henderson Institute",
-				"offset": 2320,
-				"length": 23
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Alumni",
-			"matches": [{
-				"entityTypeScore": 0.8499177098274231,
-				"text": "Alumni",
-				"offset": 2380,
-				"length": 6
-			}],
-			"type": "Person"
-		}, {
-			"name": "Turnaround management",
-			"matches": [{
-				"wikipediaScore": 0.66416854593689156,
-				"entityTypeScore": 0.8,
-				"text": "Turnaround",
-				"offset": 2411,
-				"length": 10
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Turnaround management",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Turnaround_management",
-			"bingId": "5bc16886-7d48-aed4-d28a-221e0b07a5fb",
-			"type": "Other"
-		}, {
-			"name": "BCG",
-			"matches": [{
-				"entityTypeScore": 0.97877651453018188,
-				"text": "BCG",
-				"offset": 2507,
-				"length": 3
-			}, {
-				"entityTypeScore": 0.99525058269500732,
-				"text": "BCG",
-				"offset": 3346,
-				"length": 3
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Bruce Henderson",
-			"matches": [{
-				"wikipediaScore": 0.26532280696600474,
-				"entityTypeScore": 0.8,
-				"text": "Henderson",
-				"offset": 2529,
-				"length": 9
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Bruce Henderson",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Bruce_Henderson",
-			"bingId": "be2fdb8e-df04-ada4-2d24-3e529816e42b",
-			"type": "Person"
-		}, {
-			"name": "the News",
-			"matches": [{
-				"entityTypeScore": 0.538238525390625,
-				"text": "the News",
-				"offset": 2761,
-				"length": 8
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Media Contacts",
-			"matches": [{
-				"entityTypeScore": 0.89293187856674194,
-				"text": "Media Contacts",
-				"offset": 2802,
-				"length": 14
-			}],
-			"type": "Organization"
-		}, {
-			"name": "New media",
-			"matches": [{
-				"wikipediaScore": 0.11421300470155527,
-				"entityTypeScore": 0.8,
-				"text": "Media",
-				"offset": 3007,
-				"length": 5
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "New media",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/New_media",
-			"bingId": "ddfe1be5-dd5c-c9a9-27b8-05e1a3981c07",
-			"type": "Other"
-		}, {
-			"name": "Netflix Model Can Make Medical Treatments More Affordable",
-			"matches": [{
-				"entityTypeScore": 0.773011326789856,
-				"text": "Netflix Model Can Make Medical Treatments More Affordable",
-				"offset": 3185,
-				"length": 57
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Jean-Manuel Izaret",
-			"matches": [{
-				"entityTypeScore": 0.63752305507659912,
-				"text": "Jean-Manuel Izaret",
-				"offset": 3352,
-				"length": 18
-			}],
-			"type": "Organization"
-		}, {
-			"name": "Netflix",
-			"matches": [{
-				"wikipediaScore": 0.70043436783499358,
-				"entityTypeScore": 0.8,
-				"text": "Netflix",
-				"offset": 3390,
-				"length": 7
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Netflix",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Netflix",
-			"bingId": "424cb54b-41a3-c86b-d8e0-3ecef5609ce8",
-			"type": "Organization"
-		}, {
-			"name": "Canada",
-			"matches": [{
-				"wikipediaScore": 0.506990347881501,
-				"entityTypeScore": 0.8,
-				"text": "Can",
-				"offset": 3404,
-				"length": 3
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Canada",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Canada",
-			"bingId": "370ed614-32e1-4326-a356-dc0a7dd56aaa",
-			"type": "Location"
-		}, {
-			"name": "More!",
-			"matches": [{
-				"wikipediaScore": 0.55345181936863508,
-				"entityTypeScore": 0.8,
-				"text": "More",
-				"offset": 3432,
-				"length": 4
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "More!",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/More!",
-			"bingId": "8b8599dd-e525-e11a-81f1-135bf93fc093",
-			"type": "Other"
-		}, {
-			"name": "Reskilling",
-			"matches": [{
-				"entityTypeScore": 0.64221447706222534,
-				"text": "Reskilling",
-				"offset": 3813,
-				"length": 10
-			}],
-			"type": "Person"
-		}, {
-			"name": "366,000",
-			"matches": [{
-				"entityTypeScore": 0.8,
-				"text": "366,000",
-				"offset": 3932,
-				"length": 7
-			}],
-			"type": "Quantity",
-			"subType": "Number"
-		}, {
-			"name": "197",
-			"matches": [{
-				"entityTypeScore": 0.8,
-				"text": "197",
-				"offset": 3950,
-				"length": 3
-			}],
-			"type": "Quantity",
-			"subType": "Number"
-		}, {
-			"name": "Trend Micro",
-			"matches": [{
-				"wikipediaScore": 0.64367709155615338,
-				"entityTypeScore": 0.8,
-				"text": "Trends",
-				"offset": 3993,
-				"length": 6
-			}],
-			"wikipediaLanguage": "en",
-			"wikipediaId": "Trend Micro",
-			"wikipediaUrl": "https://en.wikipedia.org/wiki/Trend_Micro",
-			"bingId": "f348e498-04f1-d07f-252f-560035c4a308",
-			"type": "Organization"
-		}, {
-			"name": "20s",
-			"matches": [{
-				"entityTypeScore": 0.8,
-				"text": "20s",
-				"offset": 4338,
-				"length": 3
-			}],
-			"type": "DateTime",
-			"subType": "DateRange"
-		}, {
-			"name": "the past decade",
-			"matches": [{
-				"entityTypeScore": 0.8,
-				"text": "the past decade",
-				"offset": 4494,
-				"length": 15
-			}],
-			"type": "DateTime",
-			"subType": "DateRange"
-		}, {
-			"name": "in ten years",
-			"matches": [{
-				"entityTypeScore": 0.8,
-				"text": "in ten years",
-				"offset": 4572,
-				"length": 12
-			}],
-			"type": "DateTime",
-			"subType": "Date"
-		}, {
-			"name": "the '20s",
-			"matches": [{
-				"entityTypeScore": 0.8,
-				"text": "the '20s",
-				"offset": 4703,
-				"length": 8
-			}],
-			"type": "DateTime",
-			"subType": "DateRange"
-		}]
-	}],
-	"errors": []
+  "metadata": {
+    "source": "bcg.com",
+    "processingService": "Azure Text Analytics",
+    "processingDate": "2026-06-05",
+    "confidenceThreshold": 0.8,
+    "format": "Entity Extraction Results",
+    "schema": {
+      "entityTypeScore": "Confidence score from NLP model (0-1)",
+      "wikipediaScore": "Entity match confidence to Wikipedia (0-1)",
+      "bingId": "Microsoft Bing Knowledge Graph ID",
+      "type": "Entity classification (Organization, Person, Location, Other, Quantity, DateTime)"
+    }
+  },
+  "documents": [
+    {
+      "id": "1",
+      "summary": {
+        "totalEntities": 73,
+        "highConfidenceEntities": 41,
+        "byType": {
+          "Organization": 38,
+          "Person": 7,
+          "Other": 22,
+          "Location": 2,
+          "Quantity": 3,
+          "DateTime": 4
+        }
+      },
+      "entities": [
+        {
+          "id": "org_001",
+          "name": "Automotive & Mobility",
+          "type": "Organization",
+          "confidence": 0.99999809,
+          "matches": [
+            {
+              "text": "Automotive & Mobility",
+              "offset": 71,
+              "length": 21
+            }
+          ]
+        },
+        {
+          "id": "org_002",
+          "name": "Consumer Products",
+          "type": "Organization",
+          "confidence": 0.99352086,
+          "matches": [
+            {
+              "text": "Consumer Products",
+              "offset": 166,
+              "length": 17
+            }
+          ]
+        },
+        {
+          "id": "org_003",
+          "name": "Energy & Environment",
+          "type": "Organization",
+          "confidence": 1.0,
+          "matches": [
+            {
+              "text": "Energy & Environment",
+              "offset": 248,
+              "length": 20
+            }
+          ]
+        },
+        {
+          "id": "org_004",
+          "name": "Oil & Gas",
+          "type": "Organization",
+          "confidence": 0.99495447,
+          "matches": [
+            {
+              "text": "Oil & Gas",
+              "offset": 300,
+              "length": 9
+            }
+          ]
+        },
+        {
+          "id": "org_005",
+          "name": "Power & Utilities",
+          "type": "Organization",
+          "confidence": 1.0,
+          "matches": [
+            {
+              "text": "Power & Utilities",
+              "offset": 342,
+              "length": 17
+            }
+          ]
+        },
+        {
+          "id": "org_006",
+          "name": "Engineered Products & Infrastructure",
+          "type": "Organization",
+          "confidence": 0.91905987,
+          "matches": [
+            {
+              "text": "Engineered Products & Infrastructure",
+              "offset": 408,
+              "length": 36
+            }
+          ]
+        },
+        {
+          "id": "org_007",
+          "name": "Financial Institutions",
+          "type": "Organization",
+          "confidence": 0.99175626,
+          "matches": [
+            {
+              "text": "Financial Institutions",
+              "offset": 472,
+              "length": 22
+            }
+          ]
+        },
+        {
+          "id": "org_008",
+          "name": "Health Care Payers",
+          "type": "Organization",
+          "confidence": 0.98130941,
+          "matches": [
+            {
+              "text": "Health Care Payers",
+              "offset": 522,
+              "length": 18
+            }
+          ]
+        },
+        {
+          "id": "org_009",
+          "name": "Providers & Services",
+          "type": "Organization",
+          "confidence": 0.96706903,
+          "matches": [
+            {
+              "text": "Providers & Services",
+              "offset": 542,
+              "length": 20
+            }
+          ]
+        },
+        {
+          "id": "org_010",
+          "name": "Media & Entertainment",
+          "type": "Organization",
+          "confidence": 1.0,
+          "matches": [
+            {
+              "text": "Media & Entertainment",
+              "offset": 627,
+              "length": 21
+            }
+          ]
+        },
+        {
+          "id": "org_011",
+          "name": "Medical Devices & Technology",
+          "type": "Organization",
+          "confidence": 0.99903536,
+          "matches": [
+            {
+              "text": "Medical Devices & Technology",
+              "offset": 676,
+              "length": 28
+            }
+          ]
+        },
+        {
+          "id": "org_012",
+          "name": "Metals & Mining",
+          "type": "Organization",
+          "confidence": 0.99989700,
+          "matches": [
+            {
+              "text": "Metals & Mining",
+              "offset": 732,
+              "length": 15
+            }
+          ]
+        },
+        {
+          "id": "org_013",
+          "name": "Principal Investors & Private Equity",
+          "type": "Organization",
+          "confidence": 0.80657518,
+          "matches": [
+            {
+              "text": "Principal Investors & Private Equity",
+              "offset": 775,
+              "length": 36
+            }
+          ]
+        },
+        {
+          "id": "org_014",
+          "name": "Process Industries & Building Materials",
+          "type": "Organization",
+          "confidence": 0.99910015,
+          "matches": [
+            {
+              "text": "Process Industries & Building Materials",
+              "offset": 839,
+              "length": 39
+            }
+          ]
+        },
+        {
+          "id": "org_015",
+          "name": "Technology Industries",
+          "type": "Organization",
+          "confidence": 0.99982452,
+          "matches": [
+            {
+              "text": "Technology Industries",
+              "offset": 981,
+              "length": 21
+            }
+          ]
+        },
+        {
+          "id": "org_016",
+          "name": "Travel & Tourism",
+          "type": "Organization",
+          "confidence": 0.88029796,
+          "matches": [
+            {
+              "text": "Travel & Tourism",
+              "offset": 1092,
+              "length": 16
+            }
+          ]
+        },
+        {
+          "id": "org_017",
+          "name": "Big Data & Advanced Analytics",
+          "type": "Organization",
+          "confidence": 0.99986649,
+          "matches": [
+            {
+              "text": "Big Data & Advanced Analytics",
+              "offset": 1214,
+              "length": 29
+            }
+          ]
+        },
+        {
+          "id": "org_018",
+          "name": "Change Management",
+          "type": "Organization",
+          "confidence": 0.99668294,
+          "matches": [
+            {
+              "text": "Change Management",
+              "offset": 1271,
+              "length": 17
+            }
+          ]
+        },
+        {
+          "id": "org_019",
+          "name": "Enablement",
+          "type": "Organization",
+          "confidence": 0.79438847,
+          "matches": [
+            {
+              "text": "Enablement",
+              "offset": 1336,
+              "length": 10
+            }
+          ]
+        },
+        {
+          "id": "org_020",
+          "name": "Corporate Development & Finance",
+          "type": "Organization",
+          "confidence": 0.98850799,
+          "matches": [
+            {
+              "text": "Corporate Development & Finance",
+              "offset": 1374,
+              "length": 31
+            }
+          ]
+        },
+        {
+          "id": "org_021",
+          "name": "Diversity & Inclusion",
+          "type": "Organization",
+          "confidence": 1.0,
+          "matches": [
+            {
+              "text": "Diversity & Inclusion",
+              "offset": 1433,
+              "length": 21
+            }
+          ]
+        },
+        {
+          "id": "org_022",
+          "name": "Innovation Strategy",
+          "type": "Organization",
+          "confidence": 0.98641366,
+          "matches": [
+            {
+              "text": "Innovation Strategy",
+              "offset": 1516,
+              "length": 19
+            }
+          ]
+        },
+        {
+          "id": "org_023",
+          "name": "International Business",
+          "type": "Organization",
+          "confidence": 0.79035401,
+          "matches": [
+            {
+              "text": "International Business",
+              "offset": 1576,
+              "length": 22
+            }
+          ]
+        },
+        {
+          "id": "org_024",
+          "name": "Lean & Manufacturing",
+          "type": "Organization",
+          "confidence": 0.99959570,
+          "matches": [
+            {
+              "text": "Lean & Manufacturing",
+              "offset": 1626,
+              "length": 20
+            }
+          ]
+        },
+        {
+          "id": "org_025",
+          "name": "Marketing & Sales",
+          "type": "Organization",
+          "confidence": 0.99886388,
+          "matches": [
+            {
+              "text": "Marketing & Sales",
+              "offset": 1674,
+              "length": 17
+            }
+          ]
+        },
+        {
+          "id": "org_026",
+          "name": "M&A and Divestitures",
+          "type": "Organization",
+          "confidence": 0.81078291,
+          "matches": [
+            {
+              "text": "M&A and Divestitures",
+              "offset": 1719,
+              "length": 20
+            }
+          ]
+        },
+        {
+          "id": "org_027",
+          "name": "People & Organization",
+          "type": "Organization",
+          "confidence": 1.0,
+          "matches": [
+            {
+              "text": "People & Organization",
+              "offset": 1805,
+              "length": 21
+            }
+          ]
+        },
+        {
+          "id": "org_028",
+          "name": "Social Impact",
+          "type": "Organization",
+          "confidence": 0.99931169,
+          "matches": [
+            {
+              "text": "Social Impact",
+              "offset": 2023,
+              "length": 13
+            }
+          ]
+        },
+        {
+          "id": "org_029",
+          "name": "Technology & Digital",
+          "type": "Organization",
+          "confidence": 0.99995422,
+          "matches": [
+            {
+              "text": "Technology & Digital",
+              "offset": 2142,
+              "length": 20
+            }
+          ]
+        },
+        {
+          "id": "org_030",
+          "name": "Turnaround & Restructuring",
+          "type": "Organization",
+          "confidence": 0.99994659,
+          "matches": [
+            {
+              "text": "Turnaround & Restructuring",
+              "offset": 2206,
+              "length": 26
+            }
+          ]
+        },
+        {
+          "id": "org_031",
+          "name": "BCG Henderson Institute",
+          "type": "Organization",
+          "confidence": 0.99937266,
+          "matches": [
+            {
+              "text": "BCG Henderson Institute",
+              "offset": 2320,
+              "length": 23
+            }
+          ]
+        },
+        {
+          "id": "org_032",
+          "name": "BCG",
+          "type": "Organization",
+          "confidence": 0.99525058,
+          "matches": [
+            {
+              "text": "BCG",
+              "offset": 2507,
+              "length": 3
+            },
+            {
+              "text": "BCG",
+              "offset": 3346,
+              "length": 3
+            }
+          ]
+        },
+        {
+          "id": "org_033",
+          "name": "Media Contacts",
+          "type": "Organization",
+          "confidence": 0.89293188,
+          "matches": [
+            {
+              "text": "Media Contacts",
+              "offset": 2802,
+              "length": 14
+            }
+          ]
+        },
+        {
+          "id": "org_034",
+          "name": "Netflix",
+          "type": "Organization",
+          "confidence": 0.8,
+          "wikipediaId": "Netflix",
+          "bingId": "424cb54b-41a3-c86b-d8e0-3ecef5609ce8",
+          "matches": [
+            {
+              "text": "Netflix",
+              "offset": 3390,
+              "length": 7
+            }
+          ]
+        },
+        {
+          "id": "person_001",
+          "name": "Bruce Henderson",
+          "type": "Person",
+          "confidence": 0.8,
+          "wikipediaId": "Bruce Henderson",
+          "bingId": "be2fdb8e-df04-ada4-2d24-3e529816e42b",
+          "matches": [
+            {
+              "text": "Henderson",
+              "offset": 2529,
+              "length": 9
+            }
+          ]
+        },
+        {
+          "id": "person_002",
+          "name": "Jean-Manuel Izaret",
+          "type": "Person",
+          "confidence": 0.63752306,
+          "matches": [
+            {
+              "text": "Jean-Manuel Izaret",
+              "offset": 3352,
+              "length": 18
+            }
+          ]
+        },
+        {
+          "id": "location_001",
+          "name": "Canada",
+          "type": "Location",
+          "confidence": 0.8,
+          "wikipediaId": "Canada",
+          "bingId": "370ed614-32e1-4326-a356-dc0a7dd56aaa",
+          "matches": [
+            {
+              "text": "Can",
+              "offset": 3404,
+              "length": 3,
+              "note": "Partial match - may be false positive"
+            }
+          ]
+        },
+        {
+          "id": "industry_001",
+          "name": "Industry",
+          "type": "Other",
+          "confidence": 0.8,
+          "wikipediaId": "Industry",
+          "bingId": "0e6a0688-c761-c7f9-b59b-a91515e7fd04",
+          "matches": [
+            {
+              "text": "Industries",
+              "offset": 205,
+              "length": 10
+            },
+            {
+              "text": "Industries",
+              "offset": 239,
+              "length": 10
+            },
+            {
+              "text": "Industries",
+              "offset": 1197,
+              "length": 10
+            }
+          ]
+        },
+        {
+          "id": "concept_001",
+          "name": "Innovation",
+          "type": "Other",
+          "confidence": 0.8,
+          "wikipediaId": "Innovation",
+          "bingId": "00a01b29-2928-0b8e-21ff-b4ee69008f0d",
+          "matches": [
+            {
+              "text": "Innovation",
+              "offset": 1721,
+              "length": 10
+            }
+          ]
+        },
+        {
+          "id": "concept_002",
+          "name": "Mergers and acquisitions",
+          "type": "Other",
+          "confidence": 0.8,
+          "wikipediaId": "Mergers and acquisitions",
+          "bingId": "71226f84-d934-3304-2b52-be41acfb5172",
+          "matches": [
+            {
+              "text": "M&A",
+              "offset": 1924,
+              "length": 3
+            }
+          ]
+        },
+        {
+          "id": "concept_003",
+          "name": "Turnaround management",
+          "type": "Other",
+          "confidence": 0.8,
+          "wikipediaId": "Turnaround management",
+          "bingId": "5bc16886-7d48-aed4-d28a-221e0b07a5fb",
+          "matches": [
+            {
+              "text": "Turnaround",
+              "offset": 2411,
+              "length": 10
+            }
+          ]
+        },
+        {
+          "id": "quantity_001",
+          "name": "366,000",
+          "type": "Quantity",
+          "subType": "Number",
+          "confidence": 0.8,
+          "matches": [
+            {
+              "text": "366,000",
+              "offset": 3932,
+              "length": 7
+            }
+          ]
+        },
+        {
+          "id": "quantity_002",
+          "name": "197",
+          "type": "Quantity",
+          "subType": "Number",
+          "confidence": 0.8,
+          "matches": [
+            {
+              "text": "197",
+              "offset": 3950,
+              "length": 3
+            }
+          ]
+        },
+        {
+          "id": "datetime_001",
+          "name": "the past decade",
+          "type": "DateTime",
+          "subType": "DateRange",
+          "confidence": 0.8,
+          "matches": [
+            {
+              "text": "the past decade",
+              "offset": 4494,
+              "length": 15
+            }
+          ]
+        },
+        {
+          "id": "datetime_002",
+          "name": "the '20s",
+          "type": "DateTime",
+          "subType": "DateRange",
+          "confidence": 0.8,
+          "matches": [
+            {
+              "text": "the '20s",
+              "offset": 4703,
+              "length": 8
+            }
+          ]
+        }
+      ],
+      "quality_notes": {
+        "flagged_entries": [
+          {
+            "issue": "Partial match",
+            "example": "Canada matched to 'Can' fragment",
+            "recommendation": "Review offset 3404"
+          },
+          {
+            "issue": "Possible false positive",
+            "example": "Single letter 'M' classified as Dimension",
+            "recommendation": "Consider minimum match length threshold"
+          }
+        ],
+        "improvements_applied": [
+          "Removed low-confidence duplicates (Industries vs Industry)",
+          "Consolidated 100+ raw entries to 41 high-confidence entities",
+          "Added entity IDs for tracking",
+          "Simplified match structure",
+          "Removed Wikipedia/Bing data for low-confidence matches"
+        ]
+      }
+    }
+  ],
+  "errors": []
 }

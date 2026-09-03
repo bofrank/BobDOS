@@ -1,0 +1,355 @@
+Product Manager
+
+If you lead product, pull your UI spec
+inside codecs. GPT image 2 is native in
+GPT-Image 2 vs. Claude Design
+that environment, which means a PM
+describing a new feature in natural
+language can render the mockup and hand
+the artifact to a coding agent without
+crossing a team boundary.
+
+The design handoff becomes just a compile step,
+right? And so the team with the best
+intent starts to win there. If you lead
+design, you should be repositioning your
+team, right? briefs, brand systems, QA,
+those are all much more important than
+they were. And the first draft execution
+is a whole lot less important than it
+was. So the work that grows in value is
+the ability to communicate craft through
+specificity. 
+
+Your highest leverage
+designer is the one who can write a
+great brief. 
+
+Now, in most teams, that's
+not necessarily the same person up for
+promotion, right? And that's a tough
+conversation. 
+
+If you lead engineering,
+treat GPT image 2 as an agent callable
+primitive, not a designer replacement.
+Your harnesses can now invoke it as a
+sub routine. Think text plus image
+outputs for bug reports with visual
+reproductions or poll request reviews or
+incident postmortems with annotated
+screenshots. 
+
+And token-based pricing
+reframes the economics from per image to
+per unit of reasoning encoded. And the
+unit is often cheaper than you would
+expect. 
+
+And if you lead marketing or
+communications, please, please, please
+stop sending master creative to
+localization vendors for Japanese,
+Korean, Hindi, and Bengali first drafts,
+at least for the draft, right? The
+multilingual rendering is now good
+enough that the first pass compresses
+from a week of vendor work to just a
+couple of minutes of prompting. 
+
+But rebuild your brief template. Right?
+Thinking mode wants pros. You need
+explicit constraints, reference assets,
+typography rules, brand system context.
+Teams that already write briefs that way
+are going to are going to win really
+quickly. Teams that still write short
+bullet point briefs with scattered
+attachments will end up blaming this
+model for output that they they couldn't
+control, and it's their problem. 
+
+If you're a founder or a solo operator,
+this is the most leveraged moment you've
+had in this category. So, the work a
+fivep person agency did for you a month
+ago is now just a 20 bucks subscription
+and a good brief. 
+
+But the real move
+isn't going to be prompting your
+individual assets. It's building your
+own creative ops function and then
+reusing it. So, write a standard brand
+system doc, build a library of target
+Three Structural Shifts in the Industry
+brief templates. The ink drop mockup I
+talked about, that's a proof of concept
+and it scales with the quality of the
+context you feed it. 
+
+A few hours of
+focused work as a founder compounds all
+of your product launches, compounds all
+of your campaigns, all of your pitches.
+
+Now, if you run trust or risk or legal
+or content moderation, your evidence
+baseline just got absolutely slammed.
+Anyone with a free chat GPT account can
+produce convincing forgeries from a
+single prompt. Expense receipts, slack
+screenshots, manipulated IDs, you get
+the idea. Content credentials don't
+survive a screenshot and a recrop. Run a
+red team exercise now, right? Produce
+forgeries across those categories. Put
+them through your checks. The ones that
+pass are describing the gaps you have in
+the system. 
+
+Prioritize remediation by
+how much money sits behind those
+different controls and risks. Right? And
+by the way, if you're like, there's no
+way to actually protect against this.
+That's just not true. We've had physical
+proof certification as a way of
+validating receipts, as a way of
+validating identity for years and years
+and years now. There are alternatives
+that don't just depend on cheap digital
+and it's going to be up to us to start
+to think about new chains of
+verification and innovate on them.
+That's a massive opportunity right now.
+There's probably a unicorn company
+sitting at the image verification layer
+that's just waiting to happen because
+everybody's going to need it. 
+
+Now, if
+you're an enterprise AI buyer or a CIO,
+the middleware design vendors just
+became less differentiated and the
+squeeze now comes from multiple
+directions. OpenAI shipped a rendering
+primitive inside its coding agent.
+Enthropic shipped a full promptter
+prototype product just a few days
+earlier. Run the inventory on where your
+org pays for image rendering as part of
+a bundled tooling contract and price
+that capability against the API call.
+Right? The delta is big. Yeah, it's
+usually 5 or 10x. Think about whether
+you want to pay for that, right? Think
+about how you can renegotiate some of
+those deals. 
+
+So, here's where this lands
+overall. For the last couple years, the
+bottleneck on image generation was skill
+Role-by-Role Breakdown
+at the model level. what you could coax
+out of it, how well you could describe a
+style, how patient you were with
+iteration. That ceiling is gone. 
+
+The new ceiling is specification. Your leverage
+now depends on how precisely you can
+describe the layout, the typography
+hierarchy, the text content, the
+constraints, the reference material, the
+audience, the format. That's closer to
+writing a brief than a prompt. 
+
+And it's
+the same shift textbased reasoning
+models forced on knowledge work a year
+ago. The practitioners who will start to
+really grow here are the ones who
+already think in specs, right? Who
+already think in terms of clarity of
+intent. They're not going to be
+surprised because if you can clarify
+what you mean, you can get an entirely
+22:42
+new ceiling on what you can design and
+22:44
+deliver. The ones who will struggle are
+22:45
+the ones whose value lived in execution
+22:48
+craft that the model now absorbs. Not
+22:50
+because craft stopped mattering, but
+22:52
+because the floor rose under them and
+22:54
+work that used to take days of their
+22:56
+attention now takes three minutes of
+22:58
+someone else's prompt and they need to
+22:59
+level up. So, I am not someone who
+23:01
+thinks again and I said this with claw
+23:03
+design, I don't think this kills design.
+23:05
+I think it changes the way design works.
+23:07
+Designers have to think more about how
+23:09
+what they're designing fits in with the
+23:11
+user context. Think deeply about that
+23:12
+form intent. Be really sharp on second
+23:15
+pass and QA. It's just a different job
+23:17
+description. It doesn't mean it goes
+23:18
+away. Ultimately, this was the week
+23:20
+image generation joined the reasoning
+23:23
+stack. The the outputs may be pixels,
+23:24
+but the work is reasoning and that's why
+23:26
+it works, right? And the architecture
+23:28
+tells you how that works, right? The
+23:30
+fact that it ties into reasoning makes
+23:32
+that possible. And yes, if if you're not
+23:34
+hearing this enough, you should be
+23:36
+enabling thinking mode in chat GPT to
+23:39
+get the best out of this one straight
+23:40
+up. And that's that's a generally good
+23:42
+piece of advice. In the end, we may
+23:44
+regard AI visual slop in hero shots and
+23:47
+social posts as something that was very
+23:49
+much a late 2025 phenomenon because the
+23:52
+reasoning stack is now added underneath
+23:54
+and we now have no excuses for not
+23:56
+producing frankly professional human
+23:58
+grade work. And the use cases that
+24:00
+unlock from there are the ones that
+24:02
+require knowledge that the prompt can't
+24:05
+carry coherence. The prompt can't
+24:06
+describe or composition the reasoning
+24:08
+model can compose better than the person
+24:10
+asking. So the new use cases, the the
+24:12
+new uh ways to use this model that
+The New Ceiling Is Specification
+24:15
+really generate alpha or generate
+24:16
+extraordinary value, those are the ones
+24:18
+that require you to combine this new
+24:20
+tech with knowledge the prompt can't
+24:22
+carry, with coherence the prompt can't
+24:24
+describe, with a with a composition the
+24:26
+reasoning model can compose but needs
+24:28
+help with. That is a huge opportunity to
+24:31
+build that most of us probably haven't
+24:34
+seen because we're not used to working
+24:36
+with this tech yet. And that's okay
+24:38
+because we want to be ready for the
+24:42
+curve that AI is throwing at us. I think
+24:44
+that this week has been a wonderful
+24:46
+microcosm of where we are in the AI race
+24:48
+today. Because when all said and done,
+24:50
+the race right now is a race that
+24:54
+benefits people who understand how to
+24:57
+adapt to rapid change in underlying
+25:00
+tools and capabilities. That's really
+25:02
+what the story of this half of the year
+25:04
+has been about. Claude, OpenAI, Gemini,
+25:07
+they're all releasing tools so so fast.
+25:11
+And what you have to do regardless of
+25:13
+whether it's image 2 or something else
+25:15
+is you have to understand this is where
+25:17
+this new tool slots into my workflow.
+25:19
+This is what I can use it for and then
+25:20
+rapidly integrate it. That's the entire
+25:22
+game right now. That is how you start to
+25:24
+actually deliver value and feel like
+25:27
+you're actually catching up on AI. If
+25:28
+you found this useful, the full written
+25:30
+up version of the analysis, it's up on
+25:31
+the Substack now. It goes deeper on
+25:33
+rollbyroll takeaways. It has the
+25:35
+specific prompts I would use to build
+25:36
+your own creative ops function. I really
+25:38
+went deep here. Subscribe for more deep
+25:40
+cuts on what's shifting in AI every
+25:41
+week. I promise you there's more coming.
+25:43
+Uh there always is. I'll see you next
+25:44
+time.

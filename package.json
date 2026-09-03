@@ -12,20 +12,20 @@
     "cheerio": "^1.0.0-rc.12",
     "core-js": "^2.6.5",
     "glob-parent": "^6.0.1",
-    "is-svg": "^4.4.0",
+    "is-svg": "^6.1.0",
     "normalize-url": "^6.0.1",
-    "postcss": "^8.4.31",
+    "postcss": "^8.5.23",
     "request": "^2.88.2",
-    "vue": "^2.6.10",
-    "ws": "^7.5.10"
+    "vue": "^3.0.0",
+    "ws": "^7.5.11"
   },
   "devDependencies": {
     "@vue/cli-plugin-babel": "^5.0.8",
     "@vue/cli-plugin-eslint": "^5.0.8",
     "@vue/cli-service": "^5.0.8",
     "babel-eslint": "^10.0.1",
-    "eslint": "^5.16.0",
-    "eslint-plugin-vue": "^5.0.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-vue": "^10.5.1",
     "vue-template-compiler": "^2.6.10"
   },
   "eslintConfig": {

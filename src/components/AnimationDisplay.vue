@@ -1,7 +1,7 @@
 <template>
-  <div class="particle" v-bind:style="{position:'relative',left:test+'px'}">
+  <div class="particle" :style="{ left: test + 'px' }">
     This is the animation.
-    <button v-on:click="show = !show">
+    <button @click="show = !show">
       Toggle
     </button>
     <transition name="fade">
@@ -15,14 +15,10 @@
         name: 'AnimationDisplay',
         data() {
             return {
-                show: true,
-                test: 1000,
-                numFrames: 100,
-                r : 100
-                //x : width/2 + r*cos(TWO_PI*t),
-                //y : height/2 + r*sin(TWO_PI*t)
-                // use https://www.w3schools.com/cssref/tryit.asp?filename=trycss3_animation-iteration-count
-            }
+              show: true,
+              test: 0,  // Consider starting at 0
+              // Remove: numFrames, r (unless you plan to use them)
+          }
         },
         methods: {
         }

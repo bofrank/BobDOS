@@ -11,6 +11,7 @@ A Vue.js application that scrapes website content and performs intelligent text 
   - Key phrase extraction
   - Entity recognition
   - Language detection
+  - Causal inference
 - **Responsive UI** - Clean, intuitive interface built with Vue.js
 - **Error Handling** - Graceful error management and loading states
 

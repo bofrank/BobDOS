@@ -176,7 +176,7 @@ GET /api/scrape?domain=example.com
 
 ### The Early Years: Pre‑1980 
 
-Automatic data gathering was mostly telemetry and remote sensing for physical signals, plus early IR systems for textual information, each designed to continuously or on demand pull data from out[...]
+Automatic data gathering was mostly telemetry and remote sensing for physical signals, plus early information-retrieval (IR) systems for textual information, each designed to continuously or on demand pull data from outside a central computing environment. These systems established the basic pattern later used by web crawlers: acquire information from distributed sources, normalize it into machine-readable form, and store or index it for analysis and retrieval.
 
 ### Early foundations
 

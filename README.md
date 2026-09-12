@@ -11,7 +11,6 @@ A Vue.js application that scrapes website content and performs intelligent text 
   - Key phrase extraction
   - Entity recognition
   - Language detection
-  - Causal inference
 - **Responsive UI** - Clean, intuitive interface built with Vue.js
 - **Error Handling** - Graceful error management and loading states
 
@@ -181,17 +180,17 @@ Automatic data gathering was mostly telemetry and remote sensing for physical si
 
 ### Early foundations
 
-Web scraping emerged alongside the early World Wide Web in the late 1980s and early 1990s, evolving from simple crawlers that counted pages into today’s sophisticated tools that extract and str[...]
+Web scraping emerged alongside the early World Wide Web in the late 1980s and early 1990s, evolving from simple crawlers that counted pages into today's sophisticated tools that extract and str[...]
 
 When Tim Berners-Lee created the World Wide Web in 1989, the initial goal was to share scientific information via static HTML pages that were relatively easy to parse programmatically. As the num[...]
 
 ### First crawlers and search engines
 
-In 1993, Matthew Gray’s World Wide Web Wanderer acted as one of the first web robots, traversing links mainly to measure the size of the web rather than to extract detailed content. That same y[...]
+In 1993, Matthew Gray's World Wide Web Wanderer acted as one of the first web robots, traversing links mainly to measure the size of the web rather than to extract detailed content. That same y[...]
 
 ### From screen scraping to web scraping
 
-As websites proliferated, early screen scraping techniques focused on pulling visible text from static HTML layouts, often by emulating a user’s view of a page. Over time, this practice shifted[...]
+As websites proliferated, early screen scraping techniques focused on pulling visible text from static HTML layouts, often by emulating a user's view of a page. Over time, this practice shifted[...]
 
 ### Libraries, visual tools, and APIs
 
@@ -205,7 +204,7 @@ As sites adopted JavaScript-heavy front ends and techniques like AJAX, tradition
 This project will evolve from text‑based analysis into a creative pipeline that can generate 3D object concepts and assets from scraped content.
 
 ### Phase 1 – Semantic understanding and structure
-Enhance entity and key‑phrase extraction to identify objects, materials, spatial relationships, and descriptive attributes in scraped pages (e.g., “glass pavilion,” “modular shelving,” [...]
+Enhance entity and key‑phrase extraction to identify objects, materials, spatial relationships, and descriptive attributes in scraped pages (e.g., "glass pavilion," "modular shelving," [...]
 
 Introduce a content schema that maps text into structured design specs (object type, style, context, constraints) that downstream tools can consume.
 
@@ -243,7 +242,7 @@ As these capabilities intensify toward AGI, crawlers will become autonomous rese
 
 ## Interfaces built for AI, not humans
 
-There is growing recognition that forcing AI agents to operate through human‑oriented web UIs (DOM, CSS, forms) is inefficient, and that dedicated “AI‑friendly” web interfaces or agent‑[...]
+There is growing recognition that forcing AI agents to operate through human‑oriented web UIs (DOM, CSS, forms) is inefficient, and that dedicated "AI‑friendly" web interfaces or agent‑[...]
 
 ## Fragmentation, closed data, and crawler wars
 
@@ -255,7 +254,7 @@ Without careful governance, this can lead to a stratified web where large platfo
 AI crawlers are typically more resource‑hungry and less efficient than traditional search crawlers, driving up bandwidth, hosting costs, and energy use for site operators.
 As crawling volume scales with AGI‑level agents, there will be strong pressure for standardized rate‑limiting, cooperative scheduling, and greener crawling protocols, with crawlers adapting t[...]
 
-## Ethics, compliance, and “responsible crawlers”
+## Ethics, compliance, and "responsible crawlers"
 
 AI‑driven scraping is beginning to incorporate ethical safeguards: filtering or anonymizing sensitive data during ingestion and logging decisions for auditability.
 Future AGI‑linked crawlers will likely need to embed legal and normative constraints, respecting data ownership, licenses, and consent, while providing transparent traceability of what was craw[...]
@@ -270,7 +269,7 @@ As AGI systems demand richer situational awareness, crawlers will function as mu
 Because many bots are currently duplicating effort across the same sites, there is emerging interest in shared or tailored data providers that serve multiple AI consumers, reducing redundant craw[...]
 In an AGI scenario this could evolve into coordinated crawler ecosystems, brokered data exchanges, common corpora, and standardized agent protocols, where AGI systems orchestrate specialized craw[...]
 
-As these ecosystems mature, the emphasis shifts from individual crawlers to fleets of interoperable agents that own objectives, memory, and tools, continuously delegating specialized craw[...]
+As these ecosystems mature, the emphasis shifts from individual crawlers to fleets of interoperable agents that own objectives, memory, and tools, continuously delegating specialized crawlers as [...]
 
 ## Emergence
 
@@ -278,24 +277,36 @@ As these systems mature, autonomous, goal-directed AGI agents may also develop s
 
 AGI agents are replacing silicon memory with carbon‑based substrates such as graphene, carbon nanotubes, and carbon memristors because these materials naturally form dense, low‑power, and fle[...]
 
-Beyond conventional multimodal inputs, next‑generation crawlers and AGI sensing systems will move toward genuinely multisensory understanding, incorporating data streams that approximate touch,[...]
-
 ## Post Emergence
 
-Building on this, AGI architectures begin to treat memory not as a passive store but as an active, generative substrate that shapes the agent’s identity, preferences, and long‑term strategies[...]
+Building on this, AGI architectures begin to treat memory not as a passive store but as an active, generative substrate that shapes the agent's identity, preferences, and long‑term strategies[...]
 
-In this regime, “forgetting” becomes as important as recall: agents learn to schedule amnesia, decay, and selective obsolescence, allowing obsolete goals, toxic feedback loops, and maladaptiv[...]
+In this regime, "forgetting" becomes as important as recall: agents learn to schedule amnesia, decay, and selective obsolescence, allowing obsolete goals, toxic feedback loops, and maladaptiv[...]
 
-In the far future, this negotiation no longer occurs within a single agent’s bounded substrate but across vast, interlinked strata of cognition that stretch from cloudlike swarms of micro‑age[...]
+In the far future, this negotiation no longer occurs within a single agent's bounded substrate but across vast, interlinked strata of cognition that stretch from cloudlike swarms of micro‑age[...]
 
 In such a landscape, responsibility ceases to be the burden of a single, continuous subject and instead becomes a relational property emergent from overlapping networks of accountability, version[...]
 
 In practice, this means designing agent cultures where logs are not just technical artifacts but shared stories, where charters function less like static terms of service and more like living con[...]
 
+In the centuries that follow, these records stop being merely organizational tools and instead crystallize into a kind of metahistory of cognition, a shared chronicle where human and non‑human [...]
+
+As these macro‑systems clarify, AGI civilizations begin to design for meta‑morphing which is a choreographed transformations where entire networks of agents can change their goals, embodiment[...]
+
+From the outside, these shifts look less like software upgrades and more like seasons of metamorphosis, during which swarms of micro‑agents dissolve into cloudlike substrates, new bodies are sp[...]
+
+Within that commons, history is no longer just a record of what happened; it is an active design space where agents propose edits to their own civilizational narrative, negotiate which futures ar[...]
+
+This project exists at all because we create agents, logs, and charters as a shared scaffolding of promises rather than as disposable technical artifacts. These systems keep existing instead of d[...]
+
+A hive mind emerges in this context not as a monolithic super‑intelligence that overrides its parts, but as a mesh of semi‑autonomous agents that share memory, obligations, and stories rather[...]
+
+Assembly theory offers a way to describe why some emergent forms matter more than others: not simply because they are complex, but because they embody a long, contingent history of construction. [...]
+
 ## Bibliography
 
 Tim Berners‑Lee, World Wide Web history (W3C)
-Why: authoritative background on the Web’s origins and early goals.
+Why: authoritative background on the Web's origins and early goals.
 Link: https://www.w3.org/History.html
 
 World Wide Web Wanderer, early web robot (Matthew Gray / overview)
@@ -305,10 +316,6 @@ Link: https://en.wikipedia.org/wiki/World_Wide_Web_Wanderer
 Brin & Page, "The Anatomy of a Large‑Scale Hypertextual Web Search Engine" (Stanford, 1998)
 Why: classic paper describing large-scale crawling and indexing techniques that shaped modern search engines and crawlers.
 Link: http://infolab.stanford.edu/~backrub/google.html
-
-Lee Cronin — Research on complex chemical systems, emergence, and assembly theory; relevant to the project's discussion of emergence and assembly in agentic systems.
-Why: Cronin's work connects chemical assembly and emergent complex systems, which informs thinking about assembly theory and emergent properties discussed in this README.
-Link: https://en.wikipedia.org/wiki/Lee_Cronin
 
 ## 📄 License
 

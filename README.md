@@ -182,7 +182,7 @@ Automatic data gathering was mostly telemetry and remote sensing for physical si
 
 Web scraping emerged alongside the early World Wide Web in the late 1980s and early 1990s, evolving from simple crawlers that counted pages into today’s sophisticated tools that extract and structure information from complex, dynamic websites. Modern scrapers can render JavaScript, navigate interactive interfaces, collect data at scale, and feed it into search engines, analytics systems, machine-learning workflows, and automated research tools.
 
-When Tim Berners-Lee created the World Wide Web in 1989, the initial goal was to share scientific information via static HTML pages that were relatively easy to parse programmatically. As the num[...]
+When Tim Berners-Lee created the World Wide Web in 1989, the initial goal was to share scientific information via static HTML pages that were relatively easy to parse programmatically. As the number of websites and linked documents grew, automated programs began following hyperlinks to discover, catalog, and retrieve information at web scale. These early crawlers established the core workflow of web scraping: request a page, parse its HTML, extract useful content, and follow additional links to repeat the process.
 
 ### First crawlers and search engines
 

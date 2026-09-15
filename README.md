@@ -186,7 +186,7 @@ When Tim Berners-Lee created the World Wide Web in 1989, the initial goal was to
 
 ### First crawlers and search engines
 
-In 1993, Matthew Gray's World Wide Web Wanderer acted as one of the first web robots, traversing links mainly to measure the size of the web rather than to extract detailed content. That same y[...]
+In 1993, Matthew Gray's World Wide Web Wanderer acted as one of the first web robots, traversing links mainly to measure the size of the web rather than to extract detailed content. That same year, the World Wide Web Worm began indexing page titles and URLs so people could search a growing public directory of sites. By 1994, WebCrawler expanded the model by indexing the full text of pages, helping establish the search-engine pattern that still underpins large-scale web crawling today.
 
 ### From screen scraping to web scraping
 

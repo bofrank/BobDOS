@@ -190,7 +190,7 @@ In 1993, Matthew Gray's World Wide Web Wanderer acted as one of the first web ro
 
 ### From screen scraping to web scraping
 
-As websites proliferated, early screen scraping techniques focused on pulling visible text from static HTML layouts, often by emulating a user's view of a page. Over time, this practice shifted[...]
+As websites proliferated, early screen scraping techniques focused on pulling visible text from static HTML layouts, often by emulating a user's view of a page. Over time, this practice shifted toward **web scraping**: accessing a page’s underlying HTML and document structure directly, then using selectors, parsers, and scripts to extract specific fields such as titles, links, prices, tables, and metadata. This approach was generally more reliable and efficient than screen-based methods because it worked with the page’s machine-readable source rather than its visual presentation. As websites became more interactive, scraping tools also evolved to handle sessions, forms, pagination, asynchronous requests, and JavaScript-rendered content.
 
 ### Libraries, visual tools, and APIs
 

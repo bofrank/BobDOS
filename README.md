@@ -194,7 +194,7 @@ As websites proliferated, early screen scraping techniques focused on pulling vi
 
 ### Libraries, visual tools, and APIs
 
-In the early 2000s, tools like the Python library BeautifulSoup simplified parsing of HTML, making it much easier for developers to navigate document structures and extract data systematically. A[...]
+In the early 2000s, tools like the Python library BeautifulSoup simplified parsing of HTML, making it much easier for developers to navigate document structures and extract data systematically. Alongside code-based libraries, visual scraping tools made extraction more accessible to non-programmers, while public APIs offered a cleaner, officially supported way to retrieve structured data from many platforms. Together, these approaches broadened web data collection beyond search engines and specialist developers, enabling use in research, price monitoring, journalism, business intelligence, and automation.
 
 ### Modern era: dynamic content and advanced scrapers
 

@@ -198,7 +198,7 @@ In the early 2000s, tools like the Python library BeautifulSoup simplified parsi
 
 ### Modern era: dynamic content and advanced scrapers
 
-As sites adopted JavaScript-heavy front ends and techniques like AJAX, traditional scrapers struggled with content that only appeared after client-side execution. In response, developers turned t[...]
+As sites adopted JavaScript-heavy front ends and techniques like AJAX, traditional scrapers struggled with content that only appeared after client-side execution. In response, developers turned to headless browsers and browser-automation frameworks such as Selenium, Puppeteer, and Playwright, which can load pages, execute JavaScript, wait for asynchronous requests, and interact with interfaces much like a real user. Scraping also became more specialized: tools began managing cookies, authentication, rate limits, proxies, anti-bot defenses, and structured data formats such as JSON embedded in pages or returned by network APIs. These capabilities made it possible to extract information from modern web applications, although they also increased the technical, computational, and ethical complexity of collecting data at scale.
 
 ## 🚀 Roadmap: From Web Pages to 3D Objects
 This project will evolve from text‑based analysis into a creative pipeline that can generate 3D object concepts and assets from scraped content.

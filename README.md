@@ -204,7 +204,7 @@ As sites adopted JavaScript-heavy front ends and techniques like AJAX, tradition
 This project will evolve from text‑based analysis into a creative pipeline that can generate 3D object concepts and assets from scraped content.
 
 ### Phase 1 – Semantic understanding and structure
-Enhance entity and key‑phrase extraction to identify objects, materials, spatial relationships, and descriptive attributes in scraped pages (e.g., "glass pavilion," "modular shelving," [...]
+Enhance entity and key‑phrase extraction to identify objects, materials, spatial relationships, and descriptive attributes in scraped pages (e.g., “glass pavilion,” “modular shelving,” “cantilevered concrete stair,” or “soft ambient lighting”), then preserve those relationships as structured, reusable metadata.
 
 Introduce a content schema that maps text into structured design specs (object type, style, context, constraints) that downstream tools can consume.
 

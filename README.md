@@ -214,7 +214,7 @@ Connect to image generation models via external APIs to turn each design brief i
 Build UI flows to let users review, curate, and tag these images, creating a feedback loop that improves prompts and object definitions over time.
 
 ### Phase 3 – 3D geometry generation
-Integrate 3D‑capable AI tools or libraries (e.g., text‑to‑3D or image‑to‑3D pipelines) to convert curated briefs and reference images into meshes, point clouds, or parametric descriptio[...]
+Integrate 3D‑capable AI tools or libraries (e.g., text‑to‑3D or image‑to‑3D pipelines) to convert curated briefs and reference images into meshes, point clouds, or parametric descriptions. Add validation and post-processing steps for geometry cleanup, scale normalization, material assignment, and topology optimization so outputs are usable in downstream design and visualization workflows.
 
 Standardize exports to common formats (GLTF/GLB, OBJ, STL, USDC) so generated assets can be used directly in DCC tools, game engines, or web viewers.
 

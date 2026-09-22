@@ -238,7 +238,7 @@ They no longer just collect URLs and text; they perform semantic extraction, ent
 ## Autonomy and research grade crawling
 
 AI‑enhanced scrapers use NLP and pattern detection to adapt to changing page layouts and identify relevant entities and relationships, approximating the behavior of a human researcher at scale.
-As these capabilities intensify toward AGI, crawlers will become autonomous research agents: setting their own hypotheses, deciding which sources to query, and orchestrating API calls and browser[...]
+As these capabilities intensify toward AGI, crawlers will become autonomous research agents: setting their own hypotheses, deciding which sources to query, and orchestrating API calls and browser[......]
 
 ## Interfaces built for AI, not humans
 

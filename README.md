@@ -242,7 +242,7 @@ As these capabilities intensify toward AGI, crawlers will become autonomous rese
 
 ## Interfaces built for AI, not humans
 
-There is growing recognition that forcing AI agents to operate through human‑oriented web UIs (DOM, CSS, forms) is inefficient, and that dedicated "AI‑friendly" web interfaces or agent‑[...]
+There is growing recognition that forcing AI agents to operate through human‑oriented web UIs (DOM, CSS, forms) is inefficient, and that dedicated "AI‑friendly" web interfaces or agent‑[......]
 
 ## Fragmentation, closed data, and crawler wars
 

@@ -1,6 +1,6 @@
 # ArtIntelligence
 
-A Vue.js application that scrapes website content and performs intelligent text analysis using Azure Cognitive Services. Discover random websites, extract meaningful insights, and analyze content w[...]
+A Vue.js application that scrapes website content and performs intelligent text analysis using Azure Cognitive Services. Discover random websites, extract meaningful insights, and analyze content w[.....]
 
 ## ✨ Features
 

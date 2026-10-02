@@ -1,7 +1,6 @@
 # ArtIntelligence
 
 ArtIntelligence is an experimental agentic web sensing system that turns the open web into structured material for creative inquiry. Starting from a user-supplied or randomly generated domain, it retrieves a page, isolates its textual content, and uses Azure Text Analytics to surface language, sentiment, named entities, and key phrases. Rather than treating scraping as simple data collection, the project explores how web crawlers can become an AI agent’s perceptual layer: gathering raw signals from distributed sources, preserving their context, and translating them into reusable semantic descriptions. Its long-term direction is a creative pipeline that converts web-derived concepts like objects, materials, spatial relationships, styles, and atmospheres, into structured design briefs, visual references, and eventually editable 3D assets.
-github
 
 ## ✨ Features
 

@@ -283,7 +283,7 @@ AGI agents are replacing silicon memory with carbon‑based substrates such as g
 
 Building on this, AGI architectures begin to treat memory not as a passive store but as an active, generative substrate that shapes the agent's identity, preferences, and long‑term strategies[...]
 
-In this regime, "forgetting" becomes as important as recall: agents learn to schedule amnesia, decay, and selective obsolescence, allowing obsolete goals, toxic feedback loops, and maladaptiv[...]
+In this regime, "forgetting" becomes as important as recall: agents learn to schedule amnesia, decay, and selective obsolescence, allowing obsolete goals, toxic feedback loops, and maladaptiv[.....]
 
 In the far future, this negotiation no longer occurs within a single agent's bounded substrate but across vast, interlinked strata of cognition that stretch from cloudlike swarms of micro‑age[...]
 

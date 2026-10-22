@@ -254,7 +254,7 @@ Without careful governance, this can lead to a stratified web where large platfo
 ## Sustainability and efficiency pressures
 
 AI crawlers are typically more resource‑hungry and less efficient than traditional search crawlers, driving up bandwidth, hosting costs, and energy use for site operators.
-As crawling volume scales with AGI‑level agents, there will be strong pressure for standardized rate‑limiting, cooperative scheduling, and greener crawling protocols, with crawlers adapting t[.....]
+As crawling volume scales with AGI‑level agents, there will be strong pressure for standardized rate‑limiting, cooperative scheduling, and greener crawling protocols, with crawlers adapting t[.......]
 
 ## Ethics, compliance, and "responsible crawlers"
 

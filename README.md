@@ -260,7 +260,8 @@ As crawling volume scales with AGI‑level agents, there will be strong pressure
 ## Ethics, compliance, and "responsible crawlers"
 
 AI‑driven scraping is beginning to incorporate ethical safeguards: filtering or anonymizing sensitive data during ingestion and logging decisions for auditability.
-Future AGI‑linked crawlers will likely need to embed legal and normative constraints, respecting data ownership, licenses, and consent, while providing transparent traceability of what was craw[.....]
+
+Future AGI‑linked crawlers will likely need to embed legal and normative constraints, respecting data ownership, licenses, and consent, while providing transparent traceability of what was crawled, under which permissions, and for what purpose. These constraints could guide the entire data lifecycle, from collection and storage to sharing and reuse, with mechanisms for honoring retention limits, consent withdrawal, and deletion requests. When permissions are ambiguous or applicable rules conflict, agents should pause, seek clarification, or escalate to human review rather than treat technical accessibility as authorization. The goal would be to make **accountability** a core architectural requirement, supported by auditable records that allow affected people and organizations to understand, challenge, and correct a crawler’s actions.
 
 ## Multi‑modal, multi‑lingual web sensing
 

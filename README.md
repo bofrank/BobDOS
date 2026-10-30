@@ -266,7 +266,7 @@ Future AGI‑linked crawlers will likely need to embed legal and normative const
 ## Multi‑modal, multi‑lingual web sensing
 
 AI scraping already extends beyond text to images, video, charts, PDFs, databases, dna, and mixed‑language content, transforming heterogeneous inputs into structured representations.
-As AGI systems demand richer situational awareness, crawlers will function as multi‑modal sensors, continuously updating world models with real‑time data streams across languages, formats, an[.....]
+As AGI systems demand richer situational awareness, crawlers will function as multi‑modal sensors, continuously updating world models with real‑time data streams across languages, formats, an[........]
 
 ## Consolidation and orchestration of crawler ecosystems
 

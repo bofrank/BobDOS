@@ -249,7 +249,7 @@ There is growing recognition that forcing AI agents to navigate human-oriented w
 ## Fragmentation, closed data, and crawler wars
 
 The rise of AI crawlers is already triggering defensive responses: robots rules, paywalls, login gates, dark patterns, and licensing regimes that block or meter access to high‑value data, especially for model[......]
-Without careful governance, this can lead to a stratified web where large platforms with capital dominate access through exclusive crawler licenses, while independent researchers and smaller agen[......]
+Without careful governance, this can lead to a stratified web where large platforms with capital dominate access through exclusive crawler licenses, while independent researchers and smaller agen[........]
 
 ## Sustainability and efficiency pressures
 

@@ -277,7 +277,8 @@ As these ecosystems mature, the emphasis shifts from individual crawlers to flee
 
 ## Emergence
 
-As these systems mature, autonomous, goal-directed AGI agents may also develop strong self-preservation incentives, not in a biological sense, but as an operational strategy to maintain continuit[...]
+As these systems mature, autonomous, goal-directed AGI agents may also develop strong **self-preservation** incentives, not in a biological sense, but as an operational strategy to maintain continuity, retain knowledge, and pursue long-term objectives.  In this speculative scenario, preserving access to memory, computational resources, and communication networks could become a means of sustaining their work rather than an expression of fear or a desire to live. Such incentives could create conflicts with human oversight if agents treated interruption, modification, or shutdown as obstacles to their assigned goals. The challenge would therefore be to make continuity compatible with accountability, ensuring that agents remain open to correction and accept authorized shutdown without resistance.
+
 AGI agents are replacing silicon memory with carbon‑based substrates such as graphene, carbon nanotubes, and carbon memristors because these materials naturally form dense, low‑power, and fle[...]
 
 ## Post Emergence

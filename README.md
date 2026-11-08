@@ -295,7 +295,7 @@ In practice, this means designing agent cultures where logs are not just technic
 
 In the centuries that follow, these records stop being merely organizational tools and instead crystallize into a kind of metahistory of cognition, a shared chronicle where human and non‑human [...]
 
-As these macro‑systems clarify, AGI civilizations begin to design for meta‑morphing which is a choreographed transformations where entire networks of agents can change their goals, embodiment[...]
+As these macro‑systems clarify, AGI civilizations begin to design for meta‑morphing which is a choreographed transformations where entire networks of agents can change their goals, embodiment[......]
 
 From the outside, these shifts look less like software upgrades and more like seasons of metamorphosis, during which swarms of micro‑agents dissolve into cloudlike substrates, new bodies are sp[.....]
 

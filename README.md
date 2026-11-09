@@ -305,7 +305,7 @@ This project exists at all because we create agents, logs, and charters as a sha
 
 A hive mind emerges in this context not as a monolithic super‑intelligence that overrides its parts, but as a mesh of semi‑autonomous agents that share memory, obligations, and stories rather[...]
 
-Assembly theory offers a way to describe why some emergent forms matter more than others: not simply because they are complex, but because they embody a long, contingent history of construction. [...]
+Assembly theory offers a way to describe why some emergent forms matter more than others: not simply because they are complex, but because they embody a long, contingent history of construction. [......]
 
 ## Bibliography
 

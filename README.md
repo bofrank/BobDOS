@@ -6,7 +6,7 @@ BobDOS is an agentic web sensing system that turns the open web into structured 
 
 - **Random Site Discovery** - Generate and explore random domains
 - **Web Content Scraping** - Automatically extract text and data from websites
-- **AI-Powered Analysis** - Leverage Azure Cognitive Services Text Analytics for:
+- **AI-Powered Analysis** - Leverage  Cognitive Services Text Analytics for:
   - Sentiment analysis
   - Key phrase extraction
   - Entity recognition
@@ -20,7 +20,7 @@ Before you begin, ensure you have the following installed:
 
 - **Node.js** (v14.0 or higher)
 - **npm** (v6.0 or higher)
-- **Azure Cognitive Services** account with Text Analytics API enabled
+- ** Cognitive Services** account with Text Analytics API enabled
 - **Backend API** server running (see [Backend Setup](#backend-setup) section)
 
 ## 🚀 Start Right Now
@@ -93,7 +93,7 @@ The main component that orchestrates website scraping and content analysis.
 **Capabilities:**
 - Generates random domain names for exploration
 - Communicates with backend API to scrape website content
-- Integrates with Azure Cognitive Services for text analysis
+- Integrates with  Cognitive Services for text analysis
 - Displays results and handles errors gracefully
 - Shows loading states during API calls
 
@@ -101,7 +101,7 @@ The main component that orchestrates website scraping and content analysis.
 
 ## 🔌 Backend API Integration
 
-The application requires a backend API server to handle website scraping and Azure Cognitive Services authentication.
+The application requires a backend API server to handle website scraping and  Cognitive Services authentication.
 
 ### API Endpoint
 
@@ -139,14 +139,14 @@ GET /api/scrape?domain=example.com
 2. The API should be configured to:
    - Accept requests at `/api/scrape?domain=<domain>`
    - Fetch and return website content
-   - Handle Azure Cognitive Services authentication server-side
+   - Handle  Cognitive Services authentication server-side
 3. Update `VUE_APP_API_URL` in `.env.local` to point to your backend
 
 ## 🛠️ Technologies Used
 
 - **Vue.js** - Progressive JavaScript framework
 - **axios** - HTTP client (or your preferred HTTP library)
-- **Azure Cognitive Services** - Text Analytics API
+- ** Cognitive Services** - Text Analytics API
 - **Node.js/npm** - Development environment and package management
 
 ## 📝 Usage
@@ -162,8 +162,8 @@ GET /api/scrape?domain=example.com
 **Issue:** Backend API connection errors
 - **Solution:** Verify `VUE_APP_API_URL` in `.env.local` matches your backend server URL and port
 
-**Issue:** Azure Cognitive Services authentication fails
-- **Solution:** Ensure your backend has valid Azure credentials and the Text Analytics API is enabled
+**Issue:**  Cognitive Services authentication fails
+- **Solution:** Ensure your backend has valid  credentials and the Text Analytics API is enabled
 
 **Issue:** CORS errors
 - **Solution:** Configure CORS headers on your backend to allow requests from `http://localhost:8080` (or your deployment URL)
@@ -339,5 +339,5 @@ Contributions, issues, and feature requests are welcome. Feel free to check the 
 ## 📚 Resources
 
 - [Vue.js Documentation](https://vuejs.org/)
-- [Azure Cognitive Services](https://azure.microsoft.com/en-us/services/cognitive-services/)
-- [Azure Text Analytics API](https://docs.microsoft.com/en-us/azure/cognitive-services/text-analytics/)
+- [ Cognitive Services](https://azure.microsoft.com/en-us/services/cognitive-services/)
+- [ Text Analytics API](https://docs.microsoft.com/en-us/azure/cognitive-services/text-analytics/)

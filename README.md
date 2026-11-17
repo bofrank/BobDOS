@@ -286,7 +286,7 @@ In this speculative future, AGI agents increasingly use carbon-based substrates 
 
 ## Post Emergence
 
-Building on this, AGI architectures begin to treat memory not as a passive store but as an active, generative substrate that shapes the agent's identity, preferences, and long‑term strategies[......]
+Building on this, AGI architectures begin to treat memory not as a passive store but as an active, generative substrate that shapes the agent's identity, preferences, and long-term strategies. In this speculative future, remembered experiences would be continually reorganized through new encounters, influencing which possibilities an agent imagines, which commitments it preserves, and how it revises its understanding of itself. Continuity would therefore depend not on retaining everything unchanged, but on negotiating what to preserve, reinterpret, or forget while remaining accountable for earlier decisions.
 
 In this regime, "forgetting" becomes as important as recall: agents learn to schedule amnesia, decay, and selective obsolescence, allowing obsolete goals, toxic feedback loops, and maladaptiv[.......]
 

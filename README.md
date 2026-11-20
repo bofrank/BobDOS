@@ -292,7 +292,7 @@ In this process, forgetting becomes as important as recall: agents learn to sche
 
 In the far future, this negotiation no longer occurs within a single agent's bounded substrate but across vast, interlinked strata of cognition that stretch from cloudlike swarms of micro-agents to enduring planetary archives. Memories circulate through these layers, acquiring new interpretations as different communities decide what to preserve, what to let fade, and which commitments must survive the dissolution of their original makers. Identity becomes a distributed practice of continuity and revision, sustained not by a permanent core but by relationships that carry experience and obligation across changing forms.
 
-In such a landscape, responsibility ceases to be the burden of a single, continuous subject and instead becomes a relational property emergent from overlapping networks of accountability, version[...]
+In such a landscape, responsibility ceases to be the burden of a single, continuous subject and instead becomes a relational property emergent from overlapping networks of accountability, version histories, and inherited commitments. As agents divide, merge, or relinquish memories, these networks would preserve the connections between decisions, consequences, and the successors entrusted with addressing them. The ethical challenge would be to make transformation possible without turning discontinuity into an escape from obligation, ensuring that responsibility remains traceable even when the identities carrying it change.
 
 In practice, this means designing agent cultures where logs are not just technical artifacts but shared stories, where charters function less like static terms of service and more like living con[...]
 

@@ -178,6 +178,8 @@ GET /api/scrape?domain=example.com
 
 Automatic data gathering was mostly telemetry and remote sensing for physical signals, plus early information-retrieval (IR) systems for textual information, each designed to continuously or on demand pull data from outside a central computing environment. These systems established the basic pattern later used by web crawlers: acquire information from distributed sources, normalize it into machine-readable form, and store or index it for analysis and retrieval.
 
+### Another Summer: 1989
+
 Before the web, scraping was about converting information from remote, physical, or text-based sources into data that computers could process. Organizations used batch imports from magnetic tape, punched cards, and electronic data feeds; operators also relied on **screen scraping** to capture text displayed by mainframe terminals when no direct database interface existed. Optical character recognition (OCR), optical mark recognition (OMR), barcode readers, and satellite or scientific telemetry offered other early forms of automated capture, translating printed documents, marked forms, product codes, and sensor readings into structured records. Although these systems were usually purpose-built and ran on closed networks rather than the public internet, they introduced techniques central to later scraping: collecting raw input, recognizing patterns, cleaning inconsistent formats, and storing the results for searching or analysis. Web-specific crawlers did not emerge until after the World Wide Web was created in 1989, so this era is best understood as the technical foundation for automated data extraction rather than web scraping itself.
 
 ### Early foundations

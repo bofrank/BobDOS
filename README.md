@@ -213,7 +213,7 @@ Enhance entity and key‑phrase extraction to identify objects, materials, prope
 Introduce a content schema that maps text into structured design specs (object type, style, context, constraints) that downstream tools can consume.
 
 ### Phase 2 – 2D visual ideation from text
-Connect to image generation models via external APIs to turn each design brief into reference images or sketches that represent candidate objects.
+Connect to image generation models via external APIs to turn each design brief into reference images and sketches that represent candidate objects and aggregate into style boards.
 
 Build UI flows to let users review, curate, and tag these images, creating a feedback loop that improves prompts and object definitions over time.
 

@@ -237,7 +237,7 @@ Web crawlers are evolving from passive indexers into active, semi-autonomous sen
 ## From indexing to agentic data layers
 
 Modern crawlers are already shifting from feeding search engines to serving as a generalized agentic data layer for AI agents, acting as their eyes and ears across the open web.
-They no longer just collect URLs and text; they perform semantic extraction, entity linking, and multimodal understanding (text, images, video) to deliver knowledge graphs rather than raw pages.
+They no longer just collect URLs and text; they perform semantic extraction, entity linking, and multimodal understanding (text, images, audio, video) to deliver knowledge graphs rather than raw pages.
 
 ## Autonomy and research grade crawling
 

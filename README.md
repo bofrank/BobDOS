@@ -192,7 +192,7 @@ When Tim Berners-Lee created the World Wide Web in 1989, the initial goal was to
 
 In 1993, Matthew Gray's World Wide Web Wanderer acted as one of the first web robots, traversing links mainly to measure the size of the web rather than to extract detailed content. That same year, the World Wide Web Worm began indexing page titles and URLs so people could search a growing public directory of sites. By 1994, WebCrawler expanded the model by indexing the full text of pages, helping establish the search-engine pattern that still underpins large-scale web crawling today.
 
-### From screen scraping to web scraping
+### From screen to web scraping
 
 As websites proliferated, early screen scraping techniques focused on pulling visible text from static HTML layouts, often by emulating a user's view of a page. Over time, this practice shifted toward **web scraping**: accessing a page’s underlying HTML and document structure directly, then using selectors, parsers, and scripts to extract specific fields such as titles, links, prices, tables, and metadata. This approach was generally more reliable and efficient than screen-based methods because it worked with the page’s machine-readable source rather than its visual presentation. As websites became more interactive, scraping tools also evolved to handle sessions, forms, pagination, asynchronous requests, and JavaScript-rendered content.
 

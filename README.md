@@ -2,7 +2,7 @@
 
 BobDOS is an agentic web sensing system that turns the open web into structured material for creative inquiry. Starting from a user-supplied or randomly sourced domain, it retrieves a page, isolates its textual content, and uses Text Analytics to surface language, sentiment, named entities, and key phrases. Rather than treating scraping as simple data collection, the project explores how web crawlers can become an AI agent’s perceptual layer: gathering signals from distributed sources, preserving their context, and translating them into reusable semantic descriptions. Its long-term direction is a creative workflow that converts web-derived data like objects, materials, spatial relationships, styles, atmospheres, and meanings, into structured design specs, visual references, and eventually editable 3D objects that extend the agents experience of the physical universe.
 
-## ✨ Features
+## Features
 
 - **Random Site Discovery** - Generate and explore random domains
 - **Web Content Scraping** - Automatically extract text and data from websites
@@ -14,7 +14,7 @@ BobDOS is an agentic web sensing system that turns the open web into structured 
 - **Responsive UI** - Clean, intuitive interface built with Vue.js
 - **Error Handling** - Graceful error management and loading states
 
-## 📋 Prerequisites
+## Prerequisites
 
 Before you begin, ensure you have the following installed:
 
@@ -73,7 +73,7 @@ Lint and fix files:
 npm run lint
 ```
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 src/
@@ -84,7 +84,7 @@ src/
 └── ...
 ```
 
-## 📦 Core Components
+## Core Components
 
 ### ScrapeSite.vue
 
@@ -325,19 +325,19 @@ Brin & Page, "The Anatomy of a Large‑Scale Hypertextual Web Search Engine" (St
 Why: classic paper describing large-scale crawling and indexing techniques that shaped modern search engines and crawlers.
 Link: http://infolab.stanford.edu/~backrub/google.html
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 👤 Author
+## Author
 
 [bofrank](https://github.com/bofrank)
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, issues, and feature requests are welcome. Feel free to check the [issues page](https://github.com/bofrank/ArtIntelligence/issues).
 
-## 📚 Resources
+## Resources
 
 - [Vue.js Documentation](https://vuejs.org/)
 - [ Cognitive Services](https://azure.microsoft.com/en-us/services/cognitive-services/)

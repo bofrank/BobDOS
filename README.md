@@ -220,7 +220,7 @@ Build UI flows to let users review, curate, and tag these images, creating a fee
 ### Phase 3 – 3D geometry generation
 Integrate 3D‑capable AI tools or libraries (e.g., text‑to‑3D or image‑to‑3D pipelines) to convert curated briefs and reference images into nurbs, meshes, point clouds, or parametric descriptions. Add validation and post-processing steps for geometry cleanup, scale normalization, material assignment, and topology optimization so outputs are usable in downstream design and visualization workflows.
 
-Standardize exports to common formats (GLTF/GLB, OBJ, STL, USDC) so generated assets can be used directly in DCC tools, game engines, or web viewers.
+Standardize exports to common formats (GLTF/GLB, OBJ, STL, USDC, FBX) so generated assets can be used directly in DCC tools, game engines, or web viewers.
 
 ### Phase 4 – Interactive 3D workspace
 Add an in‑browser 3D viewer using Three.js to inspect, rotate, and combine generated objects alongside the original scraped content and analysis.

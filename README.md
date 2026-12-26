@@ -45,6 +45,7 @@ Create a `.env.local` file in the project root and configure the following varia
 ```env
 VUE_APP_API_URL=http://localhost:3000
 VUE_APP_AZURE_ENDPOINT=https://<your-region>.api.cognitive.microsoft.com/
+VUE_APP_AZURE_KEY=<your-subscription-key>
 ```
 
 ### Development Server

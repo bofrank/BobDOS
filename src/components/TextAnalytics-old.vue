@@ -31,7 +31,11 @@
             get_entities: function() {
 
                 let https = require('https');
-                const subscription_key = "28dd4057bf51403aa028d42d5cfbf19b";
+                const subscription_key = process.env.VUE_APP_AZURE_KEY;
+                if (!subscription_key) {
+                    alert('Azure subscription key is not configured. Please set VUE_APP_AZURE_KEY in your .env.local file');
+                    return;
+                }
                 const endpoint = "https://artintelligence.cognitiveservices.azure.com/";
                 let path = '/text/analytics/v2.1/entities';
 
